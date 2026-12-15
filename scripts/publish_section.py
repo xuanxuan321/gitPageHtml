@@ -262,6 +262,8 @@ def main() -> int:
                     [sys.executable, str(repo_root / "scripts" / "generate_manifest.py")],
                     cwd=repo_root,
                     check=True,
+                    capture_output=True,
+                    text=True,
                 )
 
                 files_to_add = [
