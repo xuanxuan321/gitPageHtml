@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "latest": "2026-12-15",
+  "totalIssues": 1,
+  "updatedAt": "2026-12-15T14:54:33Z",
+  "dates": [
+    {
+      "date": "2026-12-15",
+      "sections": {
+        "trends": true,
+        "x": true,
+        "release": true
+      },
+      "counts": {
+        "trends": 12,
+        "x": 10,
+        "release": 55
+      }
+    }
+  ]
+}

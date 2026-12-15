@@ -1,0 +1,290 @@
+{
+  "date": "2026-12-15",
+  "fetchedAt": "2026-12-15 08:01 CST",
+  "platforms": [
+    "AIbase 日报",
+    "36氪",
+    "Product Hunt",
+    "GitHub Trending",
+    "小红书",
+    "抖音",
+    "YouTube",
+    "X (Twitter)"
+  ],
+  "editorialLead": "今天全网 AI 圈被两股浪潮彻底引爆——**一边是 C 端个人级 Agent 全面开战**（Google 免费推出持续对话+后台干活的 Gemini Agent，OpenAI 同日用 GPT-6.3 Astra 与提速 10 倍控电脑的 Skydive 正面迎击，腾讯 CodeBuddy 今日更名 WorkBuddy Code 5.0 落地）；**另一边是“去冗余、高可控、可编程”的工程提效大爆发**（HeyGen 开源 Hyperframes 用 HTML 剪视频狂揽 10 万星，Context-Mode 帮 Agent 狂省 99% 上下文单日暴涨 1500+ 星，以及全网热议“个人共享记忆 Harness”与“单模型+多进程架构”）。",
+  "topPick": {
+    "title": "《免费个人管家上线！Google 新版 Gemini Agent 杀疯了：会自己看邮件、打电话订座、还能自动结账？》",
+    "reason": "12 月 14 日刚刚官宣、今天（12 月 15 日）正值全网发酵最高峰，X 单帖浏览破 174 万、YouTube 4 小时破 5.4 万、36氪同步快讯，且与同日 OpenAI Skydive 形成天然“神仙打架”对比叙事，兼具大众好奇心与专业工作流拆解深度，今天出片最容易抢占第一波爆款流量。",
+    "sourceLabel": "Google Gemini Agent 官方发布",
+    "sourceUrl": "https://x.com/i/status/2132521556450701476"
+  },
+  "items": [
+    {
+      "order": 1,
+      "categoryKey": "feature",
+      "categoryName": "AI 新功能速递",
+      "title": "Google 正式上线免费个人版 Gemini Agent：单一持续对话 + 主动后台干活",
+      "difficulty": "🟢 零代码小白即用",
+      "fact": "当地时间 12 月 14 日，Google 正式推出面向个人用户的全新免费 **Gemini Agent**（率先在美、加、澳、韩的 Android、iOS、Web、macOS 和 Windows 端推送，Gemini Live 代理能力同步覆盖 190+ 国家与地区）。它打破了传统“一问一答”的聊天窗口模式，将所有日常事务整合进一条持续存在的对话线程（支持打字与语音无缝切换），不仅直连 Gmail、Calendar、Drive 和 Photos，能在清晨主动发送个性化简报与账单/日程冲突提醒，还在后台配有云端虚拟机与可接管浏览器，能同时上网比价、给商家打电话订位，并调起 Google Pay 结账（关键操作需一键或语音确认）。",
+      "audience": "日常办公族 / 海外软件重度用户 / AI 工具尝鲜者 / 效率博主",
+      "painPoint": "以往的 AI 只是“你问一句才答一句”的被动工具，看腻了聊天框还得自己复制粘贴去网页比价、订餐、核对邮件日程。",
+      "value": "“免费 + 谷歌全家桶免配置直连 + 会自己打电话下单”，直接把科幻电影里的 Jarvis 搬进日常工作流，话题极具破圈传播力，天然适合做成对比测评或“AI 替我过一天”的实测视频。",
+      "titleSuggestions": [
+        "《免费个人管家上线！Google 新版 Gemini Agent 杀疯了：会自己看邮件、打电话订座、还能自动结账？》",
+        "《别再用“一问一答”的 AI 了！Gemini Agent 实测：清晨主动汇报日程，关闭手机后台照样替你干活》"
+      ],
+      "hook": "以后早上醒来，不用自己翻日历和未读邮件了——你的 AI 已经连夜替你排好优先级，甚至连商家电话都帮你打完了！",
+      "outline": "痛点引入（传统 AI 不找它就不动） → Gemini Agent 4 大杀手锏拆解（单线程持续记忆、主动晨间简报、后台云端虚拟机代购/电联、Live 画面接管） → 与 OpenAI Skydive / 手机智能体对比 → 行动号召（评论区留言“开启地区与实操避坑”）。",
+      "gettingStarted": "目前在美、加、澳、韩区域免费逐步灰度推送，更新客户端后可从左侧菜单「Agent」标签页进入；国内用户可先通过官方演示片段与 Gemini Live 代理能力进行场景解读与工作流预演。",
+      "platformHeat": "X 平台 @GeminiApp 官方贴浏览量 **174.4 万+**（点赞 16,350）、Google 高管 @joshwoodward 贴浏览 **54.5 万+**；YouTube 博主 Paul J Lipsky 发布 4 小时播放 **5.4 万+**；36氪今晨快讯同步报道。",
+      "sources": [
+        { "label": "X 官方发布原帖", "url": "https://x.com/i/status/2132521556450701476" },
+        { "label": "36氪中文快讯", "url": "https://36kr.com/newsflashes/4112717700924933?f=rss" }
+      ]
+    },
+    {
+      "order": 2,
+      "categoryKey": "feature",
+      "categoryName": "AI 新功能速递",
+      "title": "OpenAI 双弹齐发：GPT-6.3 Astra 与 Mac 语音实时控电脑界面 Skydive",
+      "difficulty": "🟢 零代码小白即用",
+      "fact": "12 月 14 日，OpenAI 连续祭出两项重磅更新：一方面推出全新 **GPT-6.3 Astra** 模型，原生强化音视频理解与 **24 小时持续执行模式**，在前端视觉交互与跨文档排查中甚至会在未明确要求时主动生成分步演示视频辅助说明（API 定价延续输入 $8/1M tokens、缓存 $0.40/1M、输出 $40/1M）；另一方面推出电脑交互界面 **Skydive**，率先向 Mac 版 ChatGPT 桌面端推送，支持用户用语音或文字实时操控电脑，操作速度较此前电脑使用能力提升 **10 倍以上**。",
+      "audience": "Mac 用户 / 电商与自媒体创作者 / 全栈开发者 / AI 会员付费群体",
+      "painPoint": "过去 Computer Use 类功能卡顿慢如蜗牛、音视频分析成本高且多轮长任务容易中途断线。",
+      "value": "“10 倍提速语音控电脑 + 原生音视频理解 + 24 小时不间断运行”，直接回应了“我的 GPT 终于回来了”的用户情绪，极易引爆评论区关于“ChatGPT vs Gemini Agent”的阵营大讨论。",
+      "titleSuggestions": [
+        "《OpenAI 连夜反击！GPT-6.3 Astra + Skydive 齐发：Mac 上动动嘴控电脑快了 10 倍？》",
+        "《24 小时连轴转 + 原生看懂音视频！实测 GPT-6.3 Astra 到底强在哪，值不值得续费？》"
+      ],
+      "hook": "前脚 Google 刚发免费个人 Agent，后脚 OpenAI 直接把 Mac 控电脑速度拉高 10 倍——这波神仙打架，打工人终于成最大赢家！",
+      "outline": "热点快报（Astra + Skydive 同日落地） → 两大核心突破实测（音视频理解与演示视频生成、Skydive 语音控屏速度） → API 价格与会员性价比分析 → 行动号召（投票选出你更看好 Skydive 还是 Gemini Agent）。",
+      "gettingStarted": "Skydive 率先面向非欧洲经济区、英国、瑞士的 Mac 版 ChatGPT 桌面端用户逐步推送，升级桌面端即可体验；API 开发者可直接调用 GPT-6.3 Astra 接口（注意官方同步加强了高风险网络操作限制）。",
+      "platformHeat": "小红书单篇解读《Openai彻底杀死了比赛，我的GPT回来了！》收获 **1.3 万点赞、5,484 收藏、531 评论**；AIbase 日报与 36氪快讯双端重点报道。",
+      "sources": [
+        { "label": "AIbase GPT-6.3 Astra 深度报道", "url": "https://www.aibase.com/zh/news/32872" },
+        { "label": "36氪 Skydive 快讯", "url": "https://36kr.com/newsflashes/4112689301309192?f=rss" }
+      ]
+    },
+    {
+      "order": 3,
+      "categoryKey": "feature",
+      "categoryName": "AI 新功能速递",
+      "title": "腾讯 CodeBuddy 今日正式更名 WorkBuddy Code 5.0：长任务与人机协作全面升级",
+      "difficulty": "🟡 低门槛配置",
+      "fact": "12 月 14 日，腾讯宣布腾讯云 AI 代码助手 CodeBuddy 正式更名为 **WorkBuddy Code**，并于今天（12 月 15 日）同步发布 **5.0 版本**（今晚 19 点“腾讯 AI 发布间”还将直播实测从 0 到 1 打造小应用）。WorkBuddy Code 5.0 意在全面打通研发与日常办公智能体边界，主打更稳定的长任务执行、更灵活的人机协作机制、更完善的自动化验证以及全新的 AI 研发工作台。",
+      "audience": "国内非技术人员 / 职场打工人 / 中小研发团队 / 国产 AI 工具学习者",
+      "painPoint": "海外 Coding Agent 存在网络、支付与合规门槛，国内用户急需一款开箱即用、能稳稳跑完长任务且兼顾办公与写代码的国产主力工作台。",
+      "value": "背靠大厂生态与国内直连优势，“CodeBuddy 更名 WorkBuddy”意味着定位从单纯“写代码”跃迁为“职场全能工作搭子”，天然契合国内职场人与编程小白的刚需。",
+      "titleSuggestions": [
+        "《腾讯王炸升级！CodeBuddy 更名 WorkBuddy Code 5.0 今日上线，普通人也能从 0 手搓小应用了？》",
+        "《不用折腾海外账号！今天发布的 WorkBuddy 5.0 实测：长任务执行与人机协作到底好不好用？》"
+      ],
+      "hook": "今天刚刚发布的国产 AI 办公+编程大杀器，直接把名字从 Code 改成了 Work——这意味着以后写代码不再只是程序员的事了！",
+      "outline": "发布日热点切入（12.15 正式更名+5.0落地） → 为什么从 Code 改名 Work（打通办公与研发 Agent） → 长任务与自动化验证核心亮点拆解 → 国内用户零门槛上手建议（CTA）。",
+      "gettingStarted": "今天（12 月 15 日）5.0 版本同步上线，可结合今晚 19 点官方直播的“从 0 到 1 做小应用”实测案例同步跟练，适合作为国产 AI 编程入门首选。",
+      "platformHeat": "AIbase 日报头条榜前排收录；小红书平台既有“WorkBuddy 系统干货”爆款教程单篇点赞已达 **4.5 万**，生态基本盘极强。",
+      "sources": [
+        { "label": "AIbase 官方新闻详情", "url": "https://www.aibase.com/zh/news/32879" }
+      ]
+    },
+    {
+      "order": 4,
+      "categoryKey": "tool",
+      "categoryName": "新颖实用 AI 工具",
+      "title": "PixVerse V7：登顶 Product Hunt 今日榜首的旗舰级 AI 视频模型",
+      "difficulty": "🟢 零代码小白即用",
+      "fact": "今日（12 月 15 日）空降 Product Hunt 榜单第 1 名的旗舰级 AI 视频生成模型 **PixVerse V7**，官方定位为“A flagship AI video model for fast, precise production（为高速、精准制作而生的旗舰 AI 视频模型）”。在当前全网热议 AI 视频进入 45 秒长镜头与多素材一致性竞速的窗口期，PixVerse V7 聚焦出片速度与画面动作的精准控制，大幅降低影视广告与短视频创作者的抽卡返工率。",
+      "audience": "短视频博主 / 电商视觉设计师 / AI 漫剧与微短剧创作者",
+      "painPoint": "传统 AI 视频生成等待时间长、主体动作易崩坏、提示词控制精度不够，导致商业接单成本居高不下。",
+      "value": "Product Hunt 日榜冠军自带全球开发者与设计师背书，结合国内近期“AI 视频门槛被踏平”的流量东风，非常适合做“海外榜首新品 vs 国产视频模型”的横向对比测评。",
+      "titleSuggestions": [
+        "《今天登顶海外热榜第一！PixVerse V7 到底凭什么让无数视频博主连夜换工具？》",
+        "《AI 视频彻底告别“抽卡时代”？实测今日榜首 PixVerse V7，精准控镜太丝滑了！》"
+      ],
+      "hook": "刚上线就冲上全球新品榜第一！这可能是我今年见过出片最快、手指和动作最不崩的 AI 视频工具！",
+      "outline": "Product Hunt 榜首背景引入 → 3 组典型提示词实测（高速运镜、人物表情动作、电商商品展示） → 速度与可控性优缺点总结 → 免费试用入口指路（CTA）。",
+      "gettingStarted": "通过 Product Hunt 页面可直接跳转官网体验网页端生成，建议用同一个产品图或人物分镜与手头常用模型做同题对比，效果最直观。",
+      "platformHeat": "Product Hunt 今日新品榜单 **Rank #1**。",
+      "sources": [
+        { "label": "Product Hunt - PixVerse V7", "url": "https://www.producthunt.com/products/pixverse" }
+      ]
+    },
+    {
+      "order": 5,
+      "categoryKey": "tool",
+      "categoryName": "新颖实用 AI 工具",
+      "title": "Searchlight：Mac 全局搜索 + 一键检索 Codex 与 Claude 历史对话",
+      "difficulty": "🟢 零代码小白即用",
+      "fact": "今日登上 Product Hunt 榜单第 3 名的 Mac 效率神器 **Searchlight**，不仅能快速搜索 Mac 上的应用程序和本地文件，更创新性地打通了 **Codex 与 Claude 的本地历史对话线程（Threads）检索**。只要输入一个关键词或报错信息，就能毫秒级定位你几天前甚至几周前让 AI 写过的那段脚本、架构方案或排查结论。",
+      "audience": "Mac 办公族 / Claude Code 与 Codex 重度用户 / 独立开发者",
+      "painPoint": "每天开几十个 AI 会话窗口，事后想找回“之前那个很好用的指令或代码片段”却只能挨个点开历史记录翻到怀疑人生。",
+      "value": "极度垂直且真实的高频刚需痛点！产品形态小而美，30 秒就能演示清楚“搜文件+搜 AI 聊天记录”的爽感，极易获得科技圈、程序员和效率党点赞收藏。",
+      "titleSuggestions": [
+        "《AI 用多了找不到历史方案？这个 Mac 神器一秒搜遍你所有的 Claude 和 Codex 对话！》",
+        "《用完回不去！Mac 上的这个“聚光灯”替代品，竟然直接把 AI 记忆库打通了》"
+      ],
+      "hook": "千万别说你没遇到过：上周让 Claude 写了一段神级代码，今天想复用却怎么也翻不到在哪个对话里了！",
+      "outline": "共鸣痛点（AI 聊天记录成信息黑洞） → Searchlight 实战演示（同时搜 App、本地文件、Codex/Claude Threads） → 与传统 Spotlight / Raycast 的差异点 → 获取方式与避坑（CTA）。",
+      "gettingStarted": "专为 macOS 打造，安装后授权读取本地目录及 Codex/Claude 会话记录路径即可开启全局快捷键秒搜。",
+      "platformHeat": "Product Hunt 今日新品榜单 **Rank #3**。",
+      "sources": [
+        { "label": "Product Hunt - Searchlight", "url": "https://www.producthunt.com/products/searchlight-3" }
+      ]
+    },
+    {
+      "order": 6,
+      "categoryKey": "tool",
+      "categoryName": "新颖实用 AI 工具",
+      "title": "Aymu：给 AI 接入专业网页设计区块库，彻底消除“AI 味廉价感”",
+      "difficulty": "🟡 低门槛配置",
+      "fact": "针对全网吐槽已久的“所有 AI 生成的网站看起来都像一个模子刻出来的（AI slop）”痛点，海外团队推出了 **Aymu**。它为你的 AI 编程工具提供经过专业设计师打磨的网页与高审美组件区块库，支持三大核心场景：一键消除现有网页的“AI 廉价模板味”、对老旧网站进行专业重设计（Redesign），以及从零构建高转化率落地页。",
+      "audience": "Vibe Coding 玩家 / 独立开发者 / 建站接单自由职业者 / 产品经理",
+      "painPoint": "用 AI 一句话生成的网站虽然能跑，但配色全是蓝紫渐变、排版千篇一律，一眼假，根本拿不出手做商业展示或接单交付。",
+      "value": "“Remove AI slop（去 AI 味）”本身就是最近半年开发者与设计圈的最大流量密码，视觉对比前后反差极强，非常适合做成图文前后对比或 1 分钟重构网站短视频。",
+      "titleSuggestions": [
+        "《别再做“一眼 AI 味”的廉价网页了！接入这个设计库，让 AI 手搓出高级感官网》",
+        "《64 万人围观的网页去 AI 味神器！一行思路把土味落地页改成顶级大厂风》"
+      ],
+      "hook": "为什么你用 AI 做的网站，客户看一眼就知道是 AI 糊出来的？因为你缺了这层专业设计底座！",
+      "outline": "展示典型“AI 味重”的模板页面 → 引入 Aymu 的核心理念（专业设计区块喂给 AI） → 实战前后对比演示（同一需求，接入前 vs 接入后） → 独立开发建站变现建议（CTA）。",
+      "gettingStarted": "可通过 X 原贴及关联主页接入其设计区块资源，配合 Claude Code、Cursor 等前端生成工具使用，在提示词中指定调用专业组件规范即可显著提升成片质感。",
+      "platformHeat": "X 平台发布即爆火，单条推文收获 **64.7 万+ 浏览量**。",
+      "sources": [
+        { "label": "X 发布原帖", "url": "https://x.com/i/status/2132275016196821197" }
+      ]
+    },
+    {
+      "order": 7,
+      "categoryKey": "tip",
+      "categoryName": "实用 AI 提效技巧",
+      "title": "不写代码！用一个纯文本文件夹给 7 个 AI 搭建“共用记忆（个人 Harness）”",
+      "difficulty": "🟢 零代码小白即用",
+      "fact": "很多用户在 GPT、Claude、Gemini 等多个 AI 之间来回切换时，每天都在重复复制“我是谁、我在做什么项目、我的偏好是什么”，越用越混乱。抖音实操博主分享了一套零代码解决方案——**用一个只放纯文本的本地文件夹搭建“个人 Harness”**：结构极其克制，只需 **1 个总入口 + 1 本台账 + 4 本手册 + 1 个收件箱**。不管今天换哪个 AI 干活，只需把文件夹接上去，AI 就能直接继承上一个 AI 的进度继续推进。",
+      "audience": "跨平台重度 AI 用户 / 超级个体 / 自媒体创作者 / 知识工作者",
+      "painPoint": "各个大模型记忆不互通，买了一堆会员却像雇了 7 个互相不说话的失忆实习生，上下文切换成本极高。",
+      "value": "完全不需要写代码、不用部署复杂数据库，一个普通电脑文件夹就能解决跨模型记忆难题，“1 总入口 + 1 台账 + 4 手册 + 1 收件箱”的骨架极度清晰好抄，收藏转发率天然拉满。",
+      "titleSuggestions": [
+        "《不写一行代码！我用一个普通文件夹，让 GPT、Claude、Gemini 共享同一套记忆！》",
+        "《别再每次打开 AI 都从头自我介绍了！教你 5 分钟搭一套“个人 Harness”共用大脑》"
+      ],
+      "hook": "在 GPT、Claude、Gemini 之间来回切，是不是每次都要重新交代一遍背景？我直接停下项目，用 1 个纯文本文件夹把 7 个 AI 的脑子连到了一起！",
+      "outline": "多模型失忆痛点引入 → 揭秘文件夹目录架构（总入口/台账/手册/收件箱各管什么） → 第一步怎么从“写一份我是谁文档”开始 → 引导评论区领取目录模板（CTA）。",
+      "gettingStarted": "无需任何编程基础，在本地建好结构化 Markdown/TXT 目录（或配合 Obsidian），先写清楚个人简介（我是谁）、工作原则与当前台账，使用桌面端 Agent 或上传关键文档即可跨模型复用。",
+      "platformHeat": "抖音单条实操视频收获 **6,531 点赞**，精准踩中“个人 Harness”与跨 AI 共享记忆热门赛道。",
+      "sources": [
+        { "label": "抖音原视频", "url": "https://www.douyin.com/video/7713565172245220623" }
+      ]
+    },
+    {
+      "order": 8,
+      "categoryKey": "tip",
+      "categoryName": "实用 AI 提效技巧",
+      "title": "6.3 Astra 接入电商实战：利用原生音视频理解跑通“脚本→素材→成片”",
+      "difficulty": "🟢 零代码小白即用",
+      "fact": "伴随着 GPT-6.3 Astra 刚发布的原生音视频理解能力，已有电商实操博主迅速将其接入日常带货与内容生产流：通过直接向模型投喂参考商品视频与音频素材，让 AI 原生理解画面节奏、卖点话术与情绪起伏，从而一口气串联起“爆款脚本拆解 → 镜头素材匹配 → 成品视频输出”的流程化提效闭环。",
+      "audience": "电商运营 / 带货短视频博主 / 中小商家 / 信息流投手",
+      "painPoint": "以往用文本大模型写带货脚本，模型“看不懂视频画面、听不懂口播节奏”，写出来的文案和实拍素材严重脱节，剪辑团队返工不断。",
+      "value": "将最热的新模型（6.3 Astra）第一时间嫁接到最直接的搞钱场景（电商带货视频），既有“追新热点”的流量，又有“真实商业提效”的干货厚度。",
+      "titleSuggestions": [
+        "《刚出的 GPT-6.3 Astra 怎么直接拿来赚钱？手把手教你接入电商，从脚本到成片全提效！》",
+        "《别只拿新模型聊天了！原生看懂视频的 6.3 Astra，已经开始替电商团队批产爆款素材了》"
+      ],
+      "hook": "别人还在研究新模型怎么对话，做电商的已经用它的原生音视频理解能力，把带货视频流程压缩成一条流水线了！",
+      "outline": "为什么带货视频最需要原生音视频理解 → 实战工作流拆解（输入对标视频+产品素材 → AI 提取分镜与痛点话术 → 产出可拍/可剪清单） → 实操注意事项 → 行动号召（CTA）。",
+      "gettingStarted": "关键在于把完整参考短视频直接喂给支持原生音视频理解的 GPT-6.3 Astra，要求其按秒输出“画面要素 + 口播情绪 + 转化钩子”，再对接自己的产品卖点做二创。",
+      "platformHeat": "抖音刚发布即收获 **237 点赞**，属于第一时间将 12 月 14 日新版模型落地到电商业务的一线跟进案例。",
+      "sources": [
+        { "label": "抖音实操原视频", "url": "https://www.douyin.com/video/7718434333324856618" }
+      ]
+    },
+    {
+      "order": 9,
+      "categoryKey": "tip",
+      "categoryName": "实用 AI 提效技巧",
+      "title": "Agent 防降智与省 Token 秘籍：删掉冗余 AGENTS.md + 省 40%~80% Token 提示词",
+      "difficulty": "🟡 低门槛配置",
+      "fact": "很多用户习惯给自己的 Coding Agent 或对话助手塞进长达数千字的“超级系统提示词”或臃肿的 `AGENTS.md`，结果却发现 AI 不仅变笨了，Token 账单还飙升。近期 X 与小红书同步走红的提效实操指出：第一要**果断删掉冗余的 `AGENTS.md` 指令防止上下文污染降智**；第二要配合**高信噪比压缩型 Prompt**（明确要求按需读取、精简过程输出、禁止重复确认），实测可省下 **40%~80% 的 Token 消耗**并显著提升执行速度。",
+      "audience": "Claude Code / Codex / Antigravity / Cursor 用户及自建 Agent 玩家",
+      "painPoint": "明明抄了一堆“神级长提示词”，结果 AI 反而忽略核心要求、跑得慢吞吞，甚至没干两件事额度就见底了。",
+      "value": "反常识且立竿见影（“别再堆提示词了，删掉反而更聪明更省钱！”），精准击中所有花钱用 AI 的用户的钱包痛点，极易引发高收藏率。",
+      "titleSuggestions": [
+        "《别再乱抄长提示词了！删掉冗余规则 + 这段压缩指令，让你的 Agent 省 80% Token 还不降智》",
+        "《为什么你的 Coding Agent 越用越笨、额度掉得飞快？90% 的人都踩了“指令过载”的坑》"
+      ],
+      "hook": "是不是觉得 AI 越用越傻、Token 烧得越来越快？把你那份几百行的提示词删掉一半，它反而瞬间清醒了！",
+      "outline": "反常识现象引入（提示词越长 AI 越容易注意力分散） → 3 条 `AGENTS.md / CLAUDE.md` 瘦身原则 → 省 Token 实战技巧与开源技能包对照 → 行动号召（收藏自查自己的配置）。",
+      "gettingStarted": "定期检查项目根目录下的 `AGENTS.md` / `CLAUDE.md`，剔除与当前任务无关的背景废话和重复约束，只保留“目录约定、核心命令、禁区红线”，效果立竿见影。",
+      "platformHeat": "X 平台 @boss_leo_liu 相关合集贴收获 **33.8 万+ 浏览、2,517 点赞**；小红书同主题笔记《这段提示词发给你的Agent，节省80%token》点赞 202 但 **收藏高达 553（收藏/点赞比超 2.7 倍）**。",
+      "sources": [
+        { "label": "X 平台原帖", "url": "https://x.com/i/status/2130271276753457356" },
+        { "label": "小红书高收藏笔记", "url": "https://www.xiaohongshu.com/search_result/6b18bcc9000000000202ef81?xsec_token=AB4qoxMZdkfFug7rPSV5ui4xVSY7EKUvAVhTXqlrzOfJY=&xsec_source=" }
+      ]
+    },
+    {
+      "order": 10,
+      "categoryKey": "agent",
+      "categoryName": "AI 编程与 Agent 落地",
+      "title": "HeyGen 开源 Hyperframes：写 HTML 就能用 Claude Code / Codex 剪视频出 MP4",
+      "difficulty": "🟡 低门槛配置",
+      "fact": "由知名 AI 视频公司 HeyGen 开源的视频编辑框架 **heygen-com/hyperframes** 登顶今日 GitHub Trending 总榜。它的核心理念极其硬核又优雅——**“Write HTML, render MP4”**：用户既可以用免费 Studio 应用，也可以直接让 **Claude Code、Codex** 等 Coding Agent 通过编写 HTML 来剪辑自有实拍素材，或 1:1 创作、复刻任何带有高级动效的视频并直接渲染为 MP4 成品。",
+      "audience": "AI 自媒体团队 / 技术型内容创作者 / 自动化视频 SaaS 独立开发者",
+      "painPoint": "传统剪辑软件无法被 AI Agent 精确操控，而纯靠生成式视频模型又难以保证文字排版、UI 动效和品牌规范的 100% 精准。",
+      "value": "直接把“前端代码能力”等价转化为“专业视频剪辑与动效生产力”！对于想做批量化知识科普视频、产品演示视频或搭建视频生成 SaaS 的人来说，这就是现成的开源核武器。",
+      "titleSuggestions": [
+        "《10 万星登顶 GitHub 第一！HeyGen 开源 Hyperframes：用 Claude Code 写 HTML 直接剪出大片 MP4》",
+        "《视频剪辑也要被 Coding Agent 颠覆了？开源神器 Hyperframes 让 AI 像写网页一样做动效》"
+      ],
+      "hook": "以后剪视频可能真不用打开剪映或 PR 了！HeyGen 刚刚开源了一个 10 万星项目，让 AI 写几行 HTML 直接渲染出带丝滑动画的 MP4！",
+      "outline": "GitHub 榜首震撼数据引入 → 揭秘“Write HTML, render MP4”底层逻辑 → 演示如何用 Claude Code 自动剪辑/复刻一条视频 → 自媒体矩阵与 SaaS 商业变现想象空间（CTA）。",
+      "gettingStarted": "项目基于 TypeScript 构建，本地拉取仓库即可运行免费 Studio 应用，或直接把仓库接入 Claude Code / Codex，通过自然语言描述转场、字幕样式与素材时间轴来生成视频。",
+      "platformHeat": "GitHub Trending 今日总榜 **Rank #1**，累计 **104,099 Stars**、9,918 Forks，单日暴涨 **+1,514 Stars**。",
+      "sources": [
+        { "label": "GitHub - heygen-com/hyperframes", "url": "https://github.com/heygen-com/hyperframes" }
+      ]
+    },
+    {
+      "order": 11,
+      "categoryKey": "agent",
+      "categoryName": "AI 编程与 Agent 落地",
+      "title": "Context-Mode 爆火开源：沙盒 + SQLite 帮 Coding Agent 减少 99% 上下文占用",
+      "difficulty": "🟡 低门槛配置",
+      "fact": "今日 GitHub Trending 增速最猛的开源插件 **mksglu/context-mode**，是一款完全免费、本地运行且零遥测（Zero telemetry）的 Coding Agent 减负神器。它通过沙盒隔离执行与本地 **SQLite FTS5** 全文检索机制，把动辄上万行的终端日志、测试输出和搜索结果拦在主对话上下文窗口之外，实现**进入上下文的字节数减少 99%**。目前已兼容 Claude Code、Codex、Pi、OMP、OpenCode、Gemini CLI、Copilot CLI 等多达 **11 款**主流编程智能体。",
+      "audience": "使用 Claude Code / Codex / Gemini CLI 等终端 Agent 的开发者与 Vibe Coding 创业者",
+      "painPoint": "跑一次编译测试或抓一次日志，工具返回几万 Token 直接把上下文窗口撑爆，导致 Agent 瞬间遗忘前文、输出降智且 API 费用暴涨。",
+      "value": "完美呼应“省 Token 防降智”的全网痛点，从底层工程插件角度给出了标准解法，单日 1,527 Stars 的恐怖增速证明了开发者社区对它的极度认可。",
+      "titleSuggestions": [
+        "《单日暴涨 1500 星！这个免费开源插件帮 Claude Code 和 Codex 狂省 99% 上下文空间》",
+        "《Vibe Coding 总是聊几句就降智？快装上 Context-Mode，用本地 SQLite 锁死垃圾输出！》"
+      ],
+      "hook": "每次让 AI 跑个测试，满屏报错日志直接把上下文塞爆、API 费翻倍？今天 GitHub 涨星最快的就是解决这个痛点的神器！",
+      "outline": "展示工具输出撑爆上下文的惨状 → 拆解 Context-Mode 原理（沙盒执行 + SQLite FTS5 按需检索） → 兼容 11 款主流 Agent 的安装演示 → 实测前后 Token 消耗对比（CTA）。",
+      "gettingStarted": "JavaScript 编写，纯本地运行无隐私泄露风险，按照 GitHub README 为你常用的 Claude Code、Codex 或 Gemini CLI 挂载该插件即可生效。",
+      "platformHeat": "GitHub Trending **Rank #2**，累计 **40,298 Stars**、2,723 Forks，单日新增 **+1,527 Stars**（今日全榜最高日增）。",
+      "sources": [
+        { "label": "GitHub - mksglu/context-mode", "url": "https://github.com/mksglu/context-mode" }
+      ]
+    },
+    {
+      "order": 12,
+      "categoryKey": "agent",
+      "categoryName": "AI 编程与 Agent 落地",
+      "title": "Agent 架构范式之争：别再搞“多 Bot 模拟公司”了，未来是“单模型 + 共享 Skills + 多进程”",
+      "difficulty": "🔴 进阶开发 / 架构思维",
+      "fact": "X 平台一篇探讨 AI Agent 底层产品架构的长推文引发了开发圈激烈共鸣。作者尖锐指出，当前流行的“多 Bot 分工（产品 Bot、设计 Bot、研发 Bot 外加一个主 Bot 管它们）”其实是在把 AI 拖回人类公司最笨重低效的跨部门沟通陷阱。由于顶级模型本身就能写代码、做设计、写文案，真正高效的 Agent 并行架构应当是**“一个顶级模型 + 一套共享 Skills + 多个按任务隔离的独立 Session（多进程）”**——例如用 Claude Code 时，一个 Session 做重构、一个独立 Session 做 Code Review、第三个修 Bug，任务完成即销毁进程，让 Agent 像操作系统一样按需调度算力。",
+      "audience": "Agent 产品经理 / AI 工作流搭建者 / 一人公司技术负责人 / 高阶 AI 用户",
+      "painPoint": "跟风搭了一堆“虚拟员工 Bot 团队”，结果每天光在调试 Bot 之间的上下文交接和角色人设打架上就耗尽精力，实际产出反而不如单窗口。",
+      "value": "极具认知升级感的“行业方法论纠偏”，推翻了目前市面上 80% 卖“AI 虚拟公司”课程的伪命题，非常适合做成高互动的深度观点视频或长文，引发行业从业者转发讨论。",
+      "titleSuggestions": [
+        "《40 万人围观反思：为什么我劝你别再花钱搭“AI 虚拟公司”了？多 Bot 分工从头就错了！》",
+        "《拆解顶级高手的 Agent 架构：不是多员工，而是“单模型 + 共享 Skills + 多进程并行”》"
+      ],
+      "hook": "全网都在教你雇一个‘AI 设计总监+AI 程序员+AI 财务’组成虚拟公司？清醒点，你正在花钱给 AI 制造人类公司最蠢的沟通内耗！",
+      "outline": "戳破“多 Bot 模拟公司”幻觉 → 深度对比“多 Bot（按岗位）”vs“多进程（按任务 Session 隔离）”四大本质区别 → Claude Code 多 Session 并行实战案例 → 总结未来 Agent 操作系统的终极形态（CTA）。",
+      "gettingStarted": "落地时无需维护多套人设 Prompt，只需沉淀好可复用的团队/个人 `Skills` 规范，并在执行复杂任务时多开独立干净的 Session 分别负责执行、测试与独立 Review 即可。",
+      "platformHeat": "X 平台长推收获 **42.5 万+ 浏览量、2,373 点赞**，评论区引发大量 Agent 开发者深度讨论。",
+      "sources": [
+        { "label": "X 原推文链接", "url": "https://x.com/i/status/2130897804314775695" }
+      ]
+    }
+  ]
+}

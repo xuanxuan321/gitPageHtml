@@ -1,0 +1,126 @@
+{
+  "date": "2026-12-15",
+  "generatedAt": "2026-12-15 08:03 CST",
+  "streams": [
+    {
+      "key": "following",
+      "title": "Following 关注流精选",
+      "totalScanned": 60,
+      "timeSpan": "2026-12-14 16:30 UTC ~ 23:26 UTC（北京时间 12-15 00:30 ~ 07:26）",
+      "overviewIntro": "整体由三大厂同日重磅发布与工程实践解析主导：",
+      "themes": [
+        {
+          "title": "OpenAI Skydive 刷屏",
+          "detail": "ChatGPT macOS 桌面版与 Codex 推出实时视频流+语音驱动的桌面控制功能 Skydive（告别传统截图循环，速度提升 10x~26x），同时 ChatGPT 将 Chat 与 Work 合并为单界面，除 Instant 纯文本聊天外，高推理/生图/Skydive 均与 Codex 共用同一份 Token 额度。"
+        },
+        {
+          "title": "Google 新版 Gemini Agent",
+          "detail": "左侧新增 Agent 标签，单条长对话统筹日常任务、后台云端浏览器虚拟机运行、每日简报及 Gmail/日历/Drive/Google Pay 联动，Gemini Live 同步升级为挂断后仍可后台执行。"
+        },
+        {
+          "title": "Anthropic / Claude 生态",
+          "detail": "消费端推出 iOS/Android 主屏幕自定义 Widgets 测试版；开发者侧公开了 Claude Docs 上线前用 Claude 进行两周 \"Chaos Loop\" 压测并自动修复 bug 的工程实践。"
+        },
+        {
+          "title": "开源与模型动态",
+          "detail": "DeepSeek 发布 V4.1-Flash-1214（MIT 开源，支持并行工具调用把 DeepSWE 单任务耗时从 47 分钟压到 21 分钟，新增后台电脑操作并支持挂载到 Codex / Claude Code / Cursor）；此外还有 GPT-6.3 Astra 3D 网页案例、Chrome 原生 CSS 滚动触发器 `timeline-trigger`、Orca 登顶 GitHub 前 50 等讨论。"
+        }
+      ],
+      "picks": [
+        {
+          "handle": "@ClaudeDevs",
+          "title": "用 Chaos Loop 加固 Claude Docs 上线",
+          "url": "https://x.com/ClaudeDevs/status/2132616929240309832",
+          "summary": "Claude Docs 从单节点 POC 到上线 6 天产生 460 万文档，核心是发布前让 Claude 连续两周高频锤击 staging 环境并自动修 bug。",
+          "reason": "高度契合你的 Harness Engineering 与自动化验证信号研究，是“计划→执行→验证→沉淀”在真实高并发生产中的极佳案例。"
+        },
+        {
+          "handle": "@build",
+          "title": "围绕 Agent 重构 SDLC 指南",
+          "url": "https://x.com/build/status/2132587857533690062",
+          "summary": "《Reinventing the SDLC around superintelligence》，直指“Agent 写出大部分代码但工程师仍在逐行 Review”的瓶颈，系统探讨 Codebase 即记忆、Agent 可自运行的验证路径、机械检查与人类判断边界。",
+          "reason": "直接对应你在做的 Worktree 并行与自动化验收体系。"
+        },
+        {
+          "handle": "@dotey",
+          "title": "Open Artifacts 批注协作 & MCP / Skill / Artifacts 概念边界",
+          "url": "https://x.com/dotey/status/2132536226469015818",
+          "summary": "Open Artifacts 新增画框/箭头/编号截图批注让 Agent 修改；引用贴明确界定 MCP（工具调用标准）、Skill（领域技能）与 Artifacts（本地优先、所见即所得与人机协作）。",
+          "reason": "概念边界极其清晰，既能指导 Agent 工具链选型，也适合拆解为“Agent 产出物为什么需要独立本地层”的科普内容。"
+        },
+        {
+          "handle": "@dotey",
+          "title": "GPT-6.3 Astra《Afterlight》浏览器 3D 引擎与“防糊弄验证法”",
+          "url": "https://x.com/dotey/status/2132532523557122376",
+          "summary": "Codex DX 负责人用 three.js + 自研引擎做出照片级废墟泳池网页，重点分享了如何用“固定镜头把地板改红、只看背光墙是否泛红”的物理对照实验，防止 AI 拿假贴图糊弄。",
+          "reason": "既有惊艳的浏览器视觉 Demo，又有硬核的“人在回路分步验收、防持续模式空烧 Token”实操，非常适合自媒体做“消除信息差”揭秘。"
+        },
+        {
+          "handle": "@dotey",
+          "title": "OpenAI Skydive 深度去魅与额度/安全实测限制",
+          "url": "https://x.com/dotey/status/2132572492434682273",
+          "summary": "客观拆解 Skydive 的代价与边界——与 Codex 共用周额度（Pro 100 全周只够 5 小时、Pro 500 最快档仅 2.7 小时）、OSWorld 2.1 未公开准确率分数、红队测试仍有 6 个问题可完全复现，并对比 DeepSeek / Claude / Gemini 各自电脑操作路线。",
+          "reason": "帮你第一时间避开和 Codex 抢额度的坑，同时也是高传播度的“大厂新品冷静测评”选题。"
+        }
+      ]
+    },
+    {
+      "key": "foryou",
+      "title": "For You 算法流精选",
+      "totalScanned": 51,
+      "timeSpan": "2026-12-14 00:23 UTC ~ 23:40 UTC（北京时间 12-14 08:23 ~ 12-15 07:40）",
+      "overviewIntro": "除同步反映 Skydive、Gemini Agent、Claude Widgets 和 Grok Bot 建全栈应用（内置托管/数据库/登录）的“大厂同日大混战”外，算法流里还有大量中文开发者与 AI 创作者的一线实测与避坑反馈：",
+      "themes": [
+        {
+          "title": "工具实测与避坑",
+          "detail": "Antigravity 后台日志重写烧 SSD Bug 预警、DeepSeek V4.1-Flash 接入 Claude Code 缓存实测、Gemini 账号封禁申诉经验。"
+        },
+        {
+          "title": "工作流与 Skill 生态",
+          "detail": "围绕 Harness/Loop/Graph 架构的开源工具合集、HTML 转轮播图 Skill、AI 复刻 YouTube 频道画风 Skill、自媒体“低粉黑马”选题 Agent 工作流，以及针对“狂暴提示词”的硬约束反思。"
+        },
+        {
+          "title": "多模态与端侧小模型",
+          "detail": "GPT-6.3 Astra 3D 生物建模翻车实录（对比建筑与生物的恐怖谷边界）、Seedance 2.5 分镜技巧、Fish Realtime-1 Mini / OpenHer 开源全双工语音数字人，以及 120M~4B 端侧垂直小模型合集。"
+        }
+      ],
+      "picks": [
+        {
+          "handle": "@awefar_ai",
+          "title": "Antigravity 后台日志狂写 SSD Bug 预警与规避",
+          "url": "https://x.com/awefar_ai/status/2132270092004286973",
+          "summary": "揭露 Antigravity 后台任务日志（LogProgress）采用每秒全量重写而非追加的 Bug，遇到大行 JSON 搜索会狂烧硬盘写入量（v2.40.0 仍存在），并给出排查 `~/.gemini/antigravity/brain` 与 `rg` 限制单行长度的止血方案。",
+          "reason": "极高价值的日常工具保命避坑贴，同时也是绝佳的“开发者硬核踩坑”短内容素材。"
+        },
+        {
+          "handle": "@LunarResearcher",
+          "title": "Harness / Loop / Graph 三层架构与 16 个开源生态项目",
+          "url": "https://x.com/LunarResearcher/status/2132467008906141969",
+          "summary": "引用 @0xjmori 对 Agent 外围三层架构（Harness、Loop、Graph）的拆解，并盘点 16 个开源项目（含 160.8K Star 的代码知识图谱 graphify、124.7K Star 的 Addy Osmani 工程规范 agent-skills、5.8K Star 的图文生成 RedInk 等）。",
+          "reason": "框架视角与你的 Harness 研究一致，且清晰标出了 Star 数，方便你按 >1000 Star 的质量门槛做筛选验证。"
+        },
+        {
+          "handle": "@Dlife2026",
+          "title": "DeepSeek V4.1-Flash-1214 外网实测边界与 Claude Code 缓存技巧",
+          "url": "https://x.com/Dlife2026/status/2132620346553725080",
+          "summary": "补充了官方没明说的实测细节——OpenRouter 飙到 190 tok/s、前缀缓存拉到 99% 时挂载 Claude Code 成本极低（$0.003/M）、权重对比证实是基于 1017 的深度 RL 升级，并指出 OSWorld 83.3 分是在断网离线子集跑出的测试条件；引用贴另附 4 个端侧小模型（含严格 JSON 提取与隐私脱敏）。",
+          "reason": "符合你“看重真实边界、关注国内可用低成本工程方案”的偏好。"
+        },
+        {
+          "handle": "@li9292",
+          "title": "自媒体“低粉黑马爆款选题”5 步 Agent 工作流",
+          "url": "https://x.com/li9292/status/2132443274216382768",
+          "summary": "用 Agent 接免费多平台数据接口，只抓“正在上涨”的词 → 拉 Top30 算历史播放中位数剔除大 V 噪音 → 定位暴涨 50 倍的低粉黑马 → 让 Codex 现场生成可交互网页筛选看板。",
+          "reason": "直接赋能你的 AI 自媒体选题找对标，且“小号 50 倍黑马+AI 现场搭看板”本身就是一个完整直观的实战教程剧本。"
+        },
+        {
+          "handle": "@szw666888",
+          "title": "戳破“狂暴提示词”包装，补齐防 AI 敷衍的两条硬约束",
+          "url": "https://x.com/szw666888/status/2132319678999724183",
+          "summary": "针对近期爆火的“6 句狂暴式提示词”泼冷水——只靠凶狠语气只会把 AI 逼成“嘴上自我检讨大师”，必须接上“亮出真实运行输出/测试实证”和“严禁为了交差删测试降标准”两条硬规矩。",
+          "reason": "完美契合你对提示词包装的质疑精神与 Harness 约束理念，可直接改编为一条犀利且干货十足的短视频/图文选题。"
+        }
+      ]
+    }
+  ]
+}

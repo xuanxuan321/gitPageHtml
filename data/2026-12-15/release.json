@@ -1,0 +1,94 @@
+{
+  "date": "2026-12-15",
+  "checkedAt": "2026-12-15 08:02 CST",
+  "filterNote": "仅关注新功能，已过滤 Bug 修复与常规优化增强",
+  "tools": [
+    {
+      "key": "antigravity-2",
+      "name": "Antigravity 2.0",
+      "from": "2.40.0",
+      "to": "2.40.1",
+      "note": "本周期版本更新仅包含常规优化与问题修复，无新功能。",
+      "features": []
+    },
+    {
+      "key": "antigravity-cli",
+      "name": "Antigravity CLI",
+      "from": "1.5.16",
+      "to": "1.5.30",
+      "features": [
+        "[v1.5.30] 为官方第一方 Marketplace 插件和组织托管插件中的本地 MCP 服务器新增自动回退至 CLI 内置 Python 运行时的支持（当 PATH 中没有可用的 `python3` 或 `python` 时启用，跳过未安装的 Windows Store 别名和未配置的 macOS CLT shim，仍优先使用 PATH 中的 Python）。",
+        "[v1.5.29] 在 `/diff` 搜索中新增 `f:` 和 `-f:` 文件路径过滤器（支持不区分大小写的子串及 `*/?` 通配符匹配），可在 All Changes 和 Per Turn 视图中单独使用或与内容查询组合使用。",
+        "[v1.5.29] 在全屏 transcript 模式下新增 `c` 快捷键，可将当前聚焦的提示词复制到剪贴板并显示 \"Copied prompt\" 确认提示。",
+        "[v1.5.29] 为对话中输出的本地 HTML `<agent-embed>` 产物小组件新增内联 Markdown 渲染，静态报告和表格可直接显示在终端中（交互式小组件回退显示 \"Interactive widget\" 提示及可点击的 `file://` 链接）。",
+        "[v1.5.29] 在插件 `auth.json` 的提供方配置项中新增 `additionalAllowedUnauthenticatedHTTPHosts`，使沙箱内的插件 CLI 可访问精确匹配或通配符重定向主机（如 `*.sharepoint.com`）而无需转发凭据或关闭策略执行。",
+        "[v1.5.28] 新增顶层 `agy login`（支持 `--no-browser`、`--status`）和 `agy logout` 子命令，无需打开交互式 TUI 即可在 Shell 中直接完成登录、检查认证状态（已登录退出码 0，否则 1）以及清除已保存的 OAuth 凭据。",
+        "[v1.5.28] 在支持的终端中新增 OSC 9;4 终端进度条指示器，当会话需要用户关注时进行提示（可通过 `AGY_CLI_OSC94=on|off` 覆盖）。",
+        "[v1.5.28] 在 `/config` 中新增可选的多选设置 Usage Indicators（`settings.json` 中的 `usageIndicators`，默认关闭），提供 Context window（`\"context\"`）、Model quota（`\"quota\"`）和 Quota reset time（`\"reset\"`）三项指标。",
+        "[v1.5.28] 为 Gemini Enterprise、Vertex AI 按量付费和 ADC 会话新增 Orchestrator 规划器与执行器模型选择，从账号已启用的模型目录中动态解析可用角色。",
+        "[v1.5.28] 在 `--remote-agent` 会话中新增实时 `/swarm board` 和活动项 swarm 托盘支持，增量追踪远程沙箱看板且后台轮询不唤醒已停止的沙箱。",
+        "[v1.5.28] 在 `agy acp` 中新增按轮次（per-turn）分叉会话功能：为 `agent_message_chunk` 和 `agent_thought_chunk` 附加基于步骤键的 `messageId`，并在 `session/fork` 中支持 `_meta.jetbrains.air.fork`（`messageId`）。",
+        "[v1.5.27] 在 `agy acp` 中新增多模态音频、视频和 PDF 提示词支持：在 `initialize` 声明 `promptCapabilities.audio`，在 `session/prompt` 支持内联 audio 内容块及内嵌 `audio/*`、`video/*` 和 `application/pdf` 资源。",
+        "[v1.5.26] 在 `agy acp` 默认单进程模式下新增 HTTP MCP 服务器支持（`mcpCapabilities.http`），按会话隔离 URL 或请求头不同的同名服务器，并将显式 Authorization 头与共享 OAuth 令牌存储隔离。",
+        "[v1.5.26] 在 `--remote-agent` 会话中新增 `/credentials`（别名 `/creds`）斜杠命令及对话内凭据提示渲染，支持列出、添加、轮换（`r`）和删除（`d`）云端凭据而不将密钥存入历史记录。",
+        "[v1.5.26] 在 `--remote-agent` 会话中新增 `/resume` 和 `@conversation:` 补全的远程会话搜索功能，断线后自动重连摘要流并在切换至已有会话时预热远程环境。",
+        "[v1.5.26] 在 `run_workflow` Python 脚本的 `agent()` 句柄上新增只读 `conversation_id` 属性，方便并发工作流将子代理映射到其子会话 ID。",
+        "[v1.5.25] 新增在 tmux（3.3+ 且开启 `set -g allow-passthrough on`）中通过 `AGY_CLI_GRAPHICS=kitty` 启用的 Kitty 图形协议透传，支持本地和 SSH 下内联显示产物图片、图表、数学公式及 `/swarm board` 图片。",
+        "[v1.5.25] 在 `--remote-agent` 会话中通过 `/projects` 创建或编辑云端项目时，新增可选的 Setup Script 步骤，支持预览、编辑 `setup.sh` 或清除脚本。",
+        "[v1.5.25] 在 `agy acp` 中新增 `autoReview` 元数据（通过 `agentCapabilities._meta.antigravity.autoReview` 声明并附加到 `tool_call` 通知与 `session/request_permission` 请求），区分自动批准与升级确认的工具调用。",
+        "[v1.5.24] 新增 `/theme` 斜杠命令，可直接打开带实时预览的 Color Scheme 选择器，或通过 `/theme <scheme>` 配合 Tab 补全立即切换配色方案。",
+        "[v1.5.24] 在 `--remote-agent` 会话中新增语音听写支持（`/voice`、`/record` 及听写快捷键）。",
+        "[v1.5.24] 为 Rex 终端模拟器新增 Kitty 图形协议（内联图片）和 24 位真彩色支持（含未设置 `COLORTERM` 的 SSH 环境及 `/swarm board`）。",
+        "[v1.5.23] 在 `/config` 的 Color Scheme 中新增 `adaptive` 选项（`colorScheme: \"adaptive\"`），当终端背景变化时可在 `lightColorScheme` 与 `darkColorScheme` 间自动切换。",
+        "[v1.5.23] 在 `agy acp` 中新增标准 ACP `session/fork` 方法支持（`initialize` 中声明 `sessionCapabilities.fork`），可将现有会话分叉为可立即接收提示词的新活动会话。",
+        "[v1.5.23] 在 `--remote-agent` 会话中新增 `!` bash 模式支持，在全新远程沙箱终端中运行命令并支持流式输出与取消。",
+        "[v1.5.22] 新增 `agy usage` 子命令，无需启动会话即可从命令行查询账号配额，支持 `--output-format`（`text`/`json`/`stream-json`）和 `--json`。",
+        "[v1.5.21] 为 `/diff` 及按 `f` 打开的文件编辑全屏 diff 新增鼠标支持：点击标签/文件/提交/行/折叠分隔符、滚轮或拖拽滚动、开启 Copy on Select 时拖拽选择纯净代码（按住 Shift 拖拽使用终端原生选择）。",
+        "[v1.5.21] 为 `hooks.json` 中的 `PostToolUse` 钩子新增返回 `overwriteResult` 的支持（可在模型看到前替换或脱敏工具输出），并使 Agent Plugins `PostToolUse` 返回的 `additional_context` 生效。",
+        "[v1.5.20] 新增 `agy conversations compact` 命令，通过去重重复轮次元数据压缩空闲会话并保留原文件备份，支持 `--dry-run`、`--yes`、`--undo` 和 `--delete-backups`。",
+        "[v1.5.19] 新增 `agy conversations list` 查看已保存会话及磁盘占用，以及 `agy conversations clean`（支持 `--dry-run`、`--older-than`、`--keep-recent`、`--min-size` 或指定 ID）清理旧会话或过大会话及子代理。",
+        "[v1.5.19] 新增 transcript 模式：全屏模式下空输入框按两次 Esc 浏览会话，支持 `/` 搜索及 `[` / `]` 在提示词间跳转。",
+        "[v1.5.19] 新增快速回溯会话方式：在 transcript 模式按 `r` 回到指定提示词并加载到输入框编辑重发（不改动本地文件）；行内模式空输入框按两次 Esc 打开相同的纯对话回溯选择器。",
+        "[v1.5.17] 在 full screen (altscreen) 渲染模式下，为提示词输入框新增鼠标定位光标和文本选择功能（点击定位、拖拽/双击选词、`Ctrl+C` 复制、`Ctrl+X` 剪切，Vim 模式下支持进入字符可视模式）。"
+      ]
+    },
+    {
+      "key": "openai-ecosystem",
+      "name": "OpenAI 生态",
+      "from": "2026-12-12",
+      "to": "2026-12-14",
+      "features": [
+        "[2026-12-14] Chat 与 Work 合并至同一界面：用户可在同一 ChatGPT 对话中提问、创建文件并在网页执行操作；可从 Instant 起步并在复杂任务时自动切换至更高推理级别，或在消息框手动选择级别。该更新面向 Web、桌面端及移动端的 Plus、Pro 和 Business 用户逐步推送，且 ChatGPT 与 Codex 现共享使用额度（Instant 纯文本回复不计入额度）。",
+        "[2026-12-14] ChatGPT Mac 桌面端推出 Skydive：可使用 Skydive 通过语音或文本控制 Mac，并在 ChatGPT 执行过程中进行引导。"
+      ]
+    },
+    {
+      "key": "claude-code",
+      "name": "Claude Code",
+      "from": "v2.1.346",
+      "to": "v2.1.347",
+      "features": [
+        "新增 `/eval-builder`（面向付费 Claude 计划的测试版），用于在历史 Pull Request 上测试 `/code-review`，评估修改 `REVIEW.md` 是否有效。",
+        "新增在 auto mode 拦截操作导致 Claude 停止时弹出的允许提示；对于终端命令，可按 `ctrl+x y` 始终允许或 `ctrl+x o` 仅允许一次。",
+        "在 VS Code 和后台会话中新增提示（逐步推送中），当对话将在与启动时不同的账号或组织下继续前进行确认。",
+        "在 macOS、Linux 和 WSL 上新增保护检查，拒绝执行 `rm` 删除主目录、整个磁盘或顶级系统目录（即使在脚本中也不允许；自托管 runner 或临时配置目录除外）。",
+        "为使用 API Key 或 Console 账号登录的用户新增 `/desktop` 与 `claude --desktop`，`/desktop` 在将会话复制到 Claude Desktop 前会先进行确认。",
+        "新增通过设备管理进行的企业登录支持：在托管设置中配置 `inferenceIdpOidc` 和 `ANTHROPIC_BASE_URL` 后，用户无需 `apiKeyHelper` 脚本即可通过身份提供商登录。",
+        "在 Bedrock、Vertex、Foundry 及其他云平台上新增来自 MCP 服务器的技能支持（测试版，不适用于 `claude -p`），需管理员在托管设置中将 `disableDirectMcpSkills` 设为 `false`。",
+        "在分叉（forks）、VS Code 与 Claude Desktop 的子代理，以及 Bedrock、Vertex 和 Foundry 上的这两个应用中新增 MCP 任务（长耗时工具调用）支持；可通过 `CLAUDE_CODE_DISABLE_MCP_TASKS=1` 关闭。",
+        "新增 Enterprise Admin Console 登录过期前最后 7 天的提醒：启动时显示、`claude -p` 输出至 stderr，并在 `claude auth status` 中以日期展示。",
+        "为通过 HTTP 导出的 OpenTelemetry 新增在无法连接收集器时的重试机制，并支持在端点中使用 IPv6 地址和 `user:password@`。",
+        "为 Claude 的 Artifact 工具新增搜索功能，使其可按标题查找用户的产物（artifacts）。",
+        "新增警告提示：当移除插件市场或运行 `claude plugin prune` 无法删除插件已保存的选项或密钥时发出警告。",
+        "为 `/logout` 和 `claude auth logout` 新增警告，列出未能撤销登录的 MCP 服务器名称。",
+        "[Self-hosted runner] 新增无需重启即可轮换密钥的支持：orchestrator 会从 `--environment-secret-file` 读取新密钥。",
+        "[Self-hosted runner] 在 Linux 上新增低内存日志警告和两个 `/metrics` 指标，并在 `GET /healthz` 中新增 `connected` 和 `last_error` 字段以显示 runner 未轮询的原因。",
+        "[VSCode] 新增 \"Show older messages\" 按钮，可在重新打开已压缩会话或超长会话时显示更早的消息。",
+        "[VSCode] 为新版界面新增 `claudeCode.transcriptWidth` 设置（`narrow`、`medium` 或 `wide`），且新版界面默认会使用更宽的标签页空间。",
+        "[VSCode] 在新版界面的对话历史中新增删除按钮（anthropics/claude-code#91945），并新增提示词缓存剩余分钟数显示（anthropics/claude-code#115157）。",
+        "[Claude Code on the web] 为 Team 和 Enterprise 计划新增 Owner 设置，可关闭个人云环境，使成员仅可在与组织共享的云环境中启动新会话。",
+        "[Claude Code on the web] 在云端会话中新增 \"Download all\" 按钮，方便一次性下载 Claude 发送的多个文件。"
+      ]
+    }
+  ]
+}
