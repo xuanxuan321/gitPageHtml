@@ -1,0 +1,130 @@
+{
+  "date": "2026-12-16",
+  "generatedAt": "2026-12-16 08:05 CST",
+  "streams": [
+    {
+      "key": "following",
+      "title": "Following 关注流精选",
+      "totalScanned": 56,
+      "timeSpan": "2026-12-15 15:50 UTC ~ 23:59 UTC（北京时间 12-15 23:50 ~ 12-16 07:59）",
+      "overviewIntro": "过去 8 小时关注流聚焦“多智能体规模化工程、编程工具链升级与企业级生态打通”三大主线：",
+      "themes": [
+        {
+          "title": "AI 编程工具链与 Evals 闭环",
+          "detail": "`Codex CLI 0.178.0` 默认切换为 GPT-6.3 Astra，新增 `/goal` 持久化模式（支持 Tab 随时纠偏）和 `/status` 月度额度 70%/85% 预警；`Claude Code` 上线桌面与网页端语音对话测试版，并推出 `/claude-api build-eval` 与 `/claude-api hillclimb` 帮助开发者建立自动评测与迭代闭环；`@ChromiumDev` 亦转发推荐聚焦现代前端规范的 `Modern Web Guidance` Skill。"
+        },
+        {
+          "title": "多 Agent 协同与底层 Harness 架构",
+          "detail": "Anthropic 研究院披露其内部 Agent 工时自 2025 年底以来暴涨约 500 倍，研究员中位数同时调度最多 10 个 Agent、38% 运行于百级以上集群；`@poteto` 分享了专为 Agent 集群打造、内置确定性回放与 `Argus` 内部状态透视层的 Rust 游戏引擎 `Talos Engine`，直观印证“环境可观测性与确定性验证”对 Agent 效率的倍增效应。"
+        },
+        {
+          "title": "大厂平台商业化与 MCP 生态演化",
+          "detail": "`Google Antigravity` 正式向 Google Workspace 团队账号开放（免 GCP 配置，支持 Gemini Team 配额或预付按量计费）；`ChatGPT Business` 额度直接打通 `Devin`；OpenAI 披露 ChatGPT/Codex 插件突破 2.5 万个，开始每日/按需自动扫描托管 MCP 服务并热更新工具；Anthropic 则全量上线 Salesforce 集成、将 Claude Science 并入主应用、推出 Max 个人主页并新增桌面端隐私遮罩 `Broadcast mode`。"
+        },
+        {
+          "title": "多模态能力边界、安全与演示去魅",
+          "detail": "Google DeepMind 发布音乐模型 `Lyria 4`（支持先列结构大纲、局部段落重绘与基于纯器乐录音编曲，API 每次 $0.10）；OpenAI 展示 `GPT-6 Cyber` 在高负载 NGINX 服务器上的动态自适应漏洞利用能力；针对外网热传的 `GPT-6.3 Astra` 碎纸片复原与“摇骰子视频预测”，`@dotey` 拆解了后者“先知结果再反向生成动画”的演示水分。"
+        }
+      ],
+      "picks": [
+        {
+          "handle": "@AnthropicAI",
+          "title": "Anthropic 内部 Agent 团队研究：工时暴增 500 倍与百级集群协同",
+          "url": "https://x.com/AnthropicAI/status/2132907661876142081",
+          "summary": "Anthropic 研究院报告指出，自 2025 年底以来内部 AI Agent 工作时长增长约 500 倍：研究员中位数同时与最多 10 个 Agent 协作，38% 的 Agent 在 100 个以上的团队中运行，内部 99% 公开消息均由 Agent 发送或接收，并同步探讨了安全与权限风险。",
+          "reason": "为你研究 Harness Engineering 与 Git Worktree 多会话并行提供了极稀缺的一手大规模实证基准，重点可对照其多 Agent 任务拆解与安全隔离经验。"
+        },
+        {
+          "handle": "@ClaudeDevs",
+          "title": "用 Claude Code 搭建 Evals 并实现指标自动爬坡（Hill Climb）",
+          "url": "https://x.com/ClaudeDevs/status/2132891939620225367",
+          "summary": "官方详述了如何利用 Claude Code 构建评估集（Evals）并持续优化迭代，在接入 Claude API 的项目中可直接调用 `/claude-api build-eval` 与 `/claude-api hillclimb` 两条命令，同时梳理了 5 类常见评测失效问题的修复手段。",
+          "reason": "高度契合你“建立自动化验证信号”与 Compound Engineering 理念，把原本依赖人工盯盘的 Agent 改写为可量化、可回归的工程闭环。"
+        },
+        {
+          "handle": "@poteto",
+          "title": "AI 原生引擎 Talos Engine：用“确定性 + 可观测性”为 Agent 提速 2~3 倍",
+          "url": "https://x.com/poteto/status/2132930086185877951",
+          "summary": "引用 Rust 游戏引擎 Talos 的发布长文：传统引擎围绕人类 UI 设计导致 Agent 验证极慢，Talos 专为 Agent 集群打造确定性仿真、亚秒级编译、无渲染 CPU 多实例并发以及 `Argus` 内部状态透视层，使 Agent 同任务速度提升 2~3 倍且 Token 消耗减半。",
+          "reason": "极佳的 Harness 架构样本——证明决定 Agent 工程上限的关键在于执行底座的确定性回放与细粒度状态反馈，很适合拆解为“为什么换个执行框架能省一半 Token”的深度科普。"
+        },
+        {
+          "handle": "@OpenAIDevs",
+          "title": "ChatGPT/Codex 插件破 2.5 万，托管 MCP 支持自动扫描免审核热更新",
+          "url": "https://x.com/OpenAIDevs/status/2132935818641809690",
+          "summary": "OpenAI 宣布插件数量两个月从 5,000 增至 25,000+ 并上线数据分析；对于已上架插件，平台新增每日或按需自动扫描 Hosted MCP Server，通过校验的工具变动可免重新提审直接生效，而元数据与 Skills 变更仍需重新提交 ZIP。",
+          "reason": "清晰揭示了“远端 Hosted MCP 工具层”与“本地 Skill/元数据规范层”在工程分发与治理上的边界差异，对你梳理 Skills 与 MCP 取舍及跟进 Codex 生态非常实用。"
+        },
+        {
+          "handle": "@dotey",
+          "title": "戳破 GPT-6.3 Astra“视频预测摇骰子”演示的信息差",
+          "url": "https://x.com/dotey/status/2132919690213441783",
+          "summary": "针对外网流传的“GPT-6.3 Astra 仅看视频动作就能预判骰子点数”案例，@dotey 指出其实际操作逻辑更像是先录制完摇骰结果，再让模型根据已知结果反向模拟生成视频，相当于“知道开奖号码后补一段摇奖动画”。",
+          "reason": "精准呼应你“辨别真实能力与演示包装”的内容立场，很适合改编为一条短平快、观点犀利的“AI 爆款 Demo 去魅”短视频。"
+        }
+      ]
+    },
+    {
+      "key": "foryou",
+      "title": "For You 算法流精选",
+      "totalScanned": 52,
+      "timeSpan": "2026-12-15 00:42 UTC ~ 23:29 UTC（北京时间 12-15 08:42 ~ 12-16 07:29）",
+      "overviewIntro": "过去 24 小时算法流除混杂约两成体育/国际新闻外，AI 圈热点主要集中在 Google/Antigravity 密集发新与缺陷修复、新型 X 算法引流套路预警及提示词工程反思：",
+      "themes": [
+        {
+          "title": "Antigravity 与 Google 开发者生态高频迭代",
+          "detail": "`Antigravity v2.41.0` 正式发布，官方确认已修复此前引发热议的后台日志狂写 SSD Bug，同时带来手动刷新用量、Overview 浏览器启动器、4 个合作插件及 Widget `Add to Chat`；Google 同步向 Workspace 开放 Antigravity 付费计划，并发布多模态决策模型 `Gemini Decision 2`（输入 $0.10/1M、输出免费）、`Nano Banana 3` 分层/可编辑 SVG 能力与 `Google Flow` 长流程创作 Agent。"
+        },
+        {
+          "title": "灰度额度玩法与安全/封号边界",
+          "detail": "中文区密集传播“Google AI 会员每年 $120/$1200 API 赠金直连 Antigravity”、逆向工具 `gemini-app2api v1.16.1`（新增文生视频/音乐/GIF 及 MCP App 面板，作者明确提示 Google 对 agy 封号严厉）以及“Google Fi 漏洞白嫖 Ultra 30TB”等操作帖。"
+        },
+        {
+          "title": "Agent 实战反思与信息差诈骗预警",
+          "detail": "一方面有开发者总结 `GPT-6.3 Astra` 沿用旧版 `AGENTS.md` 会降效、未设定量完成标准开 `Persistent mode` 会空烧额度；另一方面 `@dingyi` 揭露近期利用 X 算法“复制链接权重暴涨至 20”而兴起的“假做垃圾 Skill 诱导复制链接下载”套路。"
+        },
+        {
+          "title": "多模态与前端建站/视频出圈案例",
+          "detail": "`可灵 4.5 (Kling 4.5)` 凭借黑白漫画分镜直出高张力动漫打斗片段在中文圈刷屏；`@poteto` 转发 `Grok Bot` 内置托管/数据库/登录一键部署全栈应用；`@zarazhangrui` 的“个人网站即新简历”继续发酵。"
+        }
+      ],
+      "picks": [
+        {
+          "handle": "@_mohansolo",
+          "title": "Antigravity v2.41.0 紧急发布：正式修复后台日志狂写 SSD Bug",
+          "url": "https://x.com/_mohansolo/status/2132740550780686522",
+          "summary": "Antigravity 核心成员确认今日上线的 `2.41.0` 已修复后台过度写盘问题；引用贴 `@NullNekoAI` 实测此前 2.40.0 版本仅 8B/s 日志就能引发 ~388KB/s 全量重写、并每 1 秒刷新 protobuf 摘要（日耗约 30GB 写入），提醒留意 `~/.gemini/antigravity/brain` 体积。",
+          "reason": "昨天“烧硬盘预警”的官方闭环跟进——既是日常使用 Antigravity 的必看升级提醒，也能作为“AI IDE 后台落盘机制与工程排查”的优质技术续集。"
+        },
+        {
+          "handle": "@googledevs",
+          "title": "Gemini Decision 2 发布：输出零费用、专攻 Agent 路由与 256K 上下文判别",
+          "url": "https://x.com/googledevs/status/2132957631488925981",
+          "summary": "Google 发布决策专用模型 `gemini-decision-2`，支持文本、图片、音视频与 PDF 及 256K 上下文，单次前向返回经过校准的置信度分数，Artificial Analysis Decision Index 提升 13 分，定价保持输入 $0.10/1M Tokens、输出 $0，主打高速 Agent 路由与工具选择。",
+          "reason": "对你的全栈 AI Chat 与 Harness 编排很有实战价值：将意图路由、工具触发与安全门控拆给低成本高校准的专用决策模型，比让主力大模型硬扛更稳更省。"
+        },
+        {
+          "handle": "@0xMovez",
+          "title": "GPT-6.3 Astra 提示词适配教训（及“复制链接领模板”引流样本）",
+          "url": "https://x.com/0xMovez/status/2132862813362131384",
+          "summary": "原帖用“泄露 12 套电影级动效提示词 + 复制本帖链接免费获取”方式引流；其引用的 `@0xCodez` 则给出关键实战提醒：沿用 GPT-6.2 的旧 `AGENTS.md` 规范反而会拖累 6.3 Astra 表现，且若“完成标准”不可量化，开启 `Persistent mode` 会迅速空烧额度。",
+          "reason": "一条推文同时具备两个维度：既验证了不同代际模型对 `AGENTS.md` 与约束条件的敏感差异，又本身就是下条 `@dingyi` 揭秘帖的活体样本。"
+        },
+        {
+          "handle": "@dingyi",
+          "title": "警惕 X 平台最新流量骗局：假借免费 AI Skills 诱导“复制推文链接”",
+          "url": "https://x.com/dingyi/status/2132686843401630118",
+          "summary": "提醒近期因 X 算法把“复制链接”权重拉高至 20，大量营销号开始批量炮制劣质或空壳 AI Skills，设置“必须复制本推文链接到某网页才能下载”的门槛来刷爆推文权重。",
+          "reason": "高度契合你“消除 AI 信息差、帮普通人避坑”的账号主线，结合 For You 流中随处可见的同类引流贴，极易做成一条立意清晰、群众喜闻乐见的避坑选题。"
+        },
+        {
+          "handle": "@googledevs",
+          "title": "Nano Banana 3 演示：图像分层控制、API 遮罩重绘与实时可编辑 SVG",
+          "url": "https://x.com/googledevs/status/2132660846056935861",
+          "summary": "Google DeepMind 团队在 Release Notes 第 38 期现场演示 Nano Banana 3 新特性：支持工作流中的逐层图像控制、Gemini API 内的局部遮罩编辑，以及直接生成可实时编辑的矢量 SVG 输出。",
+          "reason": "“分层可控 + 原生可编辑 SVG”直击前端开发与网页设计刚需，既有直观的视觉表现力，也适合做“AI 生成可真正二改的前端矢量资产”实操教程。"
+        }
+      ]
+    }
+  ]
+}

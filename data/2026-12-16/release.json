@@ -1,0 +1,65 @@
+{
+  "date": "2026-12-16",
+  "checkedAt": "2026-12-16 08:02 CST",
+  "filterNote": "仅关注新功能，已过滤 Bug 修复与常规优化增强",
+  "tools": [
+    {
+      "key": "antigravity-2",
+      "name": "Antigravity 2.0",
+      "from": "2.40.1",
+      "to": "2.41.1",
+      "features": [
+        "[v2.41.1] 在 Select plan 页面、Account 设置、模型选择器及配额通知卡片中新增手动刷新套餐与配额控制项，并在套餐更新时发送通知。",
+        "[v2.41.1] 在 Overview 面板中新增内置浏览器启动入口（与 Review、Files、Terminal 和 Plugins 并列）。",
+        "[v2.41.1] 支持在新建对话界面通过右上角开关直接打开侧边栏。",
+        "[v2.41.1] 支持在对话消息的内联交互式小组件中选中文本，并通过 **Add to Chat** 引用到下一条提示词中。",
+        "[v2.41.1] 打开无法预览的本地二进制或 Office 文件时，在 Download 旁新增 **Reveal** 按钮，支持直接在系统文件管理器中打开。",
+        "[v2.41.1] 当输入框上传文件或文件夹超出限制时新增提示弹窗，说明具体限制并提供直接使用 Google Drive 插件继续的选项。",
+        "[v2.41.1] 在内置浏览器导航、脚本、下载及浏览器自动化 MCP 服务器中强制执行企业组织浏览器 URL 白名单，用户授予的权限无法覆盖该策略。",
+        "[v2.41.1] 在 MCP Store 中新增组织白名单状态徽章显示，方便企业用户查看哪些 MCP 服务器已被管理员批准或阻止。",
+        "[v2.41.1] 为企业用户在 Appearance 设置中启用上下文窗口用量指示器选项，支持在输入框中显示用量。",
+        "[v2.41.1] 在 Marketplace 新增 4 个合作伙伴插件：Firecrawl、Obsidian、Bird 和 Solve Intelligence (EU)。"
+      ]
+    },
+    {
+      "key": "antigravity-cli",
+      "name": "Antigravity CLI",
+      "from": "1.5.30",
+      "to": "1.5.30",
+      "note": "本周期无新版本发布，当前最新版本仍为 1.5.30。",
+      "features": []
+    },
+    {
+      "key": "openai-ecosystem",
+      "name": "OpenAI 生态",
+      "from": "2026-12-14",
+      "to": "2026-12-15",
+      "features": [
+        "[2026-12-15] [Codex CLI 0.178.0] 未配置模型的合规个人与企业账号新建对话默认使用 **GPT-6.3 Astra**；可在当前线程选择 **Try in this thread** 切换模型而不修改已保存的默认设置。",
+        "[2026-12-15] [Codex CLI 0.178.0] 在支持的对话中可先单独运行 `/goal` 再发送任务；使用 `/persistent` 切换 Persistent 模式，并通过 `Tab` 引导当前轮次（即使处于休眠状态也可引导）。",
+        "[2026-12-15] [Codex CLI 0.178.0] Windows 用户现可通过实验性 `/agents` 集成打开云端对话；在云端对话中输入 `$` 可选择已上传的技能、内置 ChatGPT 技能或已安装插件中的技能。",
+        "[2026-12-15] [Codex CLI 0.178.0] 在本地对话中可通过 `/statusline` 直接选择自定义 MCP 页脚，无需开启实验性设置或重启 Codex。",
+        "[2026-12-15] [Codex CLI 0.178.0] `/status` 支持显示受支持的提供方与网关的月度消费金额，并在达到消费限额的 70% 和 85% 时发出警告。",
+        "[2026-12-15] [Codex CLI 0.178.0] `codex exec --json` 现会输出此前遗漏的工具调用、hook 提示词和子代理活动记录，并对警告信息进行标记以便脚本区分警告与错误。"
+      ]
+    },
+    {
+      "key": "claude-code",
+      "name": "Claude Code",
+      "from": "v2.1.347",
+      "to": "v2.1.348",
+      "features": [
+        "为 `UserPromptSubmit` 钩子的输入新增 `attachments` 字段，包含随提示词发送的图片与文档（每张图片均附带文件路径）。",
+        "在全屏模式下新增选择文本与打开链接的快捷键：在空输入框按 `Shift+Left` 可显示光标以开始选择文本，按 `Ctrl+]` 可打开光标下的链接。",
+        "新增 `CLAUDE_CODE_RESTORE_CONFIG_FROM_BACKUP` 环境变量：设置后，`claude -p` 在 `~/.claude.json` 损坏时会从最新完好的备份恢复而不会直接退出。",
+        "当托管钩子无法运行、超时或返回无效 JSON 但 `claude -p` 继续执行时，新增向 `stderr` 输出警告（Windows 端仅在终端文本输出模式下生效）。",
+        "在屏幕阅读器模式的权限提示中新增备注输入字段（选中选项后按 `Tab` 即可输入）。",
+        "[Windows] 新增保护检查，拒绝直接在 Git Bash 命令中输入的删除主目录 `rm` 操作（不限制脚本、`bash -c` 或 PowerShell 中的调用）。",
+        "[Self-hosted runner] 新增 orchestrator 指标，用于展示所有 `spawn-runner` 钩子槽位均被占用的情况以及未能上报给 Anthropic 的失败次数。",
+        "[VSCode] 在 auto 或 bypass permissions 模式下，将 Claude 通过 Bash 命令修改的文件也纳入 Review Session Changes（仅限 Git 仓库）。",
+        "[Claude Code on the web] 为部分云端与 Remote Control 会话新增 **Copy conversation** 按钮（当长会话常规复制遗漏部分消息时提供）。",
+        "[Claude Code on the web] 为部分云端会话新增 `/memory` 命令，用于查看该会话已加载的 `CLAUDE.md` 文件。"
+      ]
+    }
+  ]
+}

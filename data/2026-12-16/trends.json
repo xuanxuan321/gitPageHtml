@@ -1,0 +1,335 @@
+{
+  "date": "2026-12-16",
+  "fetchedAt": "2026-12-16 08:01 CST",
+  "platforms": [
+    "AIbase 日报",
+    "36氪",
+    "Product Hunt",
+    "GitHub Trending",
+    "小红书",
+    "抖音",
+    "YouTube",
+    "X (Twitter)"
+  ],
+  "editorialLead": "今天全网 AI 圈呈现出鲜明的**“端侧本地化执行 + 工业级长视频与工程可控化”**两大趋势——产品侧，**DeepSeek V4.1-Flash-1214** 全量上线并行工具调用与屏幕代理、美团 AI 浏览器 **Tabbit 2.0“页问”**把 Codex CLI 搬进本地、**可灵 4.5 Preview** 开放 45 秒长叙事与 480p 低价试错；工具与工程侧，**“为 AI 原生重造软件”**（给 Agent 配独立邮箱的 Postmote、1.7MB 极简版 Blender Sculta）与**“重视 Harness 护栏与可控 Skills”**（Matt Pocock 工程技能库、Google Cloud 生产级 Agent 四梯队架构）正成为社区最高频的讨论焦点。",
+  "topPick": {
+    "title": "《开源大模型开始“写代码训练自己”？DeepSeek V4.1-Flash 全量上线，工具调用快到飞起！》",
+    "reason": "DeepSeek 在国内具备国民级流量基数，本次 V4.1-Flash-1214 直接全量切换官网/APP/API 并同步开源，小白可零门槛即时体验；同时兼具“并行工具调用大幅提速、自主看懂屏幕操控键鼠、开始编写底层算子实现递归自我改进”三大硬核看点，无论做实测还是做趋势解读，都是今日最易出爆款的头号选题。",
+    "sourceLabel": "AIbase - DeepSeek V4.1-Flash-1214 报道",
+    "sourceUrl": "https://www.aibase.com/zh/news/32897"
+  },
+  "items": [
+    {
+      "order": 1,
+      "categoryKey": "feature",
+      "categoryName": "AI 新功能速递",
+      "title": "DeepSeek 上线 V4.1-Flash-1214：并行工具调用提速 + 模型开始“写代码训练自己”",
+      "difficulty": "🟢 零代码小白即用",
+      "fact": "12 月 14 日，DeepSeek 正式上线新模型 **V4.1-Flash-1214**，官方网页端、APP 与 API 全量无缝切换（调用方式不变），权重同步在 Hugging Face 与 ModelScope 开源。该版本由英伟达与昇腾 950DT 联合训练完成，核心引入**并行工具调用机制**压缩 Agent 等待时间，在 DeepSWE v1.1 与 Terminal-Bench 4.1 中端到端耗时显著优化；同时支持后台自主看懂屏幕、连续执行键鼠操作（兼容 DeepSeek Harness `0.3.0-rc2`、Codex、Claude Code 与 OpenCode），官方更披露模型已开始编写底层算子与分布式基础设施代码，初步展现“递归自我改进”能力。",
+      "audience": "国内 AI 重度用户 / Coding Agent 开发者 / 科技科普与测评博主",
+      "painPoint": "以往开源模型在多步工具调用时串行等待过久、屏幕操控代理弱，导致复杂长程 Agent 任务耗时冗长。",
+      "value": "国民级品牌 DeepSeek 叠加上“全量免费切换即用 + 并行工具调用加速 + 递归自我改进写底层算子”三大硬核看点，天然自带破圈话题度，非常适合做大众零门槛实测与技术解读。",
+      "titleSuggestions": [
+        "《开源大模型开始“写代码训练自己”？DeepSeek V4.1-Flash 全量上线，工具调用快到飞起！》",
+        "《不用换号直接免费用！DeepSeek V4.1-Flash-1214 实测：看懂屏幕操控电脑到底有多强？》"
+      ],
+      "hook": "DeepSeek 又悄悄把全网网页端和 APP 升级了——这一次更狠的是，它不仅学会了自己看屏幕操作电脑，甚至已经开始写代码“训练自己”了！",
+      "outline": "全量切换热点引入 → 3 大核心升级拆解（并行工具调用提速、自主屏幕键鼠代理、递归自我改进算子） → 接入 Claude Code / Codex 实操演示 → 行动号召（评论区分享你的实测题）。",
+      "gettingStarted": "普通用户打开 DeepSeek 官网或 APP 即可无感体验；开发者测试屏幕代理与加速能力需将 DeepSeek Harness 升级至 `0.3.0-rc2`，或在 Codex / Claude Code 中接入对应接口。",
+      "platformHeat": "AIbase 日报头条榜重点收录，发布即引发国产开源社区与 Agent 开发者广泛实测讨论。",
+      "sources": [
+        {
+          "label": "AIbase 官方新闻详情",
+          "url": "https://www.aibase.com/zh/news/32897"
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "categoryKey": "feature",
+      "categoryName": "AI 新功能速递",
+      "title": "可灵开放 Kling 4.5 Preview（即梦同步上线）：45 秒直出 + 1.6 万词叙事 + 支持 MCP/CLI",
+      "difficulty": "🟢 零代码小白即用",
+      "fact": "可灵 AI 宣布面向会员开放旗舰视频模型 **Kling 4.5 Preview** 抢先体验（字节即梦 AI 同步上线该预览版），并向企业与开发者开放 API、原生支持 **MCP 和 CLI 调用**。本次更新将单次最长生成时长推升至 **45 秒直出**，文本提示词上限暴涨至 **16,000 tokens**，可统筹镜头顺序、复杂运镜与角色对手戏情绪；同时新增最低仅 **0.11 元/秒** 的 **480p 样片试错模式**（1080p 最低 0.57 元/秒），并新增 18 种外语及粤普、川渝话、闽南话、上海话等方言口型同步。",
+      "audience": "AI 漫剧与微短剧团队 / 短视频博主 / 电商视觉设计师 / 自动化工作流开发者",
+      "painPoint": "以往 AI 视频只能生成 5~10 秒碎片镜头，写不了长脚本、抽卡试错成本高，且方言配音口型僵硬、难以接入自动化 Agent。",
+      "value": "“45 秒一镜到底长叙事 + 1.6 万词导演级脚本 + 480p 一毛一秒低价试错 + 原生 MCP/CLI”，既有肉眼可见的成片对比冲击力，又能衍生“用 Coding Agent 批量剪短剧”的新玩法。",
+      "titleSuggestions": [
+        "《45 秒直出 + 能说川渝和粤语！可灵 4.5 预览版炸裂上线，1 毛钱一秒先跑样片太香了》",
+        "《即梦也上线了！实测 Kling 4.5 1.6 万字长叙事提示词，AI 短剧终于不用 5 秒一拼接了》"
+      ],
+      "hook": "做 AI 视频最怕抽卡烧钱还只有 5 秒？今天上线的可灵 4.5 直接干到了单次 45 秒直出，甚至还能用 1.6 万字剧本一次控镜！",
+      "outline": "45 秒长视频样片开场冲击 → 4 大核心升级拆解（1.6 万词叙事、480p 低价试错流、18 种语言+方言对白、MCP/CLI 接入） → 可灵 4.5 vs PixVerse V7 横向对比 → 行动号召（评论区领长叙事提示词模板）。",
+      "gettingStarted": "直接在可灵 AI 或即梦 AI 界面选择 Kling 4.5 Preview 即可体验，建议先用 **480p 样片模式**低成本验证运镜与节奏，满意后再切 1080p 出正片；开发者可通过官方 MCP/CLI 接入自动化管线。",
+      "platformHeat": "AIbase 日报头版双报道聚焦，占领 AI 视频创作与国产模型生态合作热门话题榜。",
+      "sources": [
+        {
+          "label": "AIbase 可灵 4.5 详情",
+          "url": "https://www.aibase.com/zh/news/32904"
+        },
+        {
+          "label": "AIbase 即梦上线报道",
+          "url": "https://www.aibase.com/zh/news/32907"
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "categoryKey": "feature",
+      "categoryName": "AI 新功能速递",
+      "title": "美团发布 AI 浏览器 Tabbit 2.0“页问”：内置 Codex CLI 本地干活 + 零代码造应用",
+      "difficulty": "🟡 低门槛配置",
+      "fact": "12 月 15 日，美团正式上线旗下 AI 浏览器 **Tabbit 2.0**（启用中文名“页问”），将 AI 执行环境从云端延伸至本地：底层引入基于 Apache-2.0 协议的 **Codex CLI** 作为执行引擎，打通自研网页控制接口（Tabbit CLI）与本地系统沙箱权限，让 AI 能直接复用浏览器已登录的网页状态、在本地处理大体积音视频与表格（相比“Codex + Chrome”更省 Token 更稳定）。同时推出零代码工具**“妙用”**，一句话即可在本地构建带独立后台与持久化存储的桌面微应用，并发布适配 deepin、openKylin、Ubuntu 等系统的全功能 Linux 客户端。",
+      "audience": "职场办公族 / 运营与数据分析师 / 零代码工具玩家 / Linux 开发者",
+      "painPoint": "云端 AI 浏览器处理大文件上传慢、有隐私顾虑且频繁需要重新扫码登录；普通人想做个带后台数据存储的小工具又不会配本地环境。",
+      "value": "大厂把 `Codex CLI` 直接塞进国产浏览器并做成零门槛图形化沙箱，既能安全复用登录态帮打工人批量填表抓数据，又能一句话造带存储的本地小应用，差异化卖点极其鲜明。",
+      "titleSuggestions": [
+        "《美团把 Codex 塞进浏览器了？实测 Tabbit 2.0“页问”：本地自动干活 + 一句话造桌面应用！》",
+        "《告别网页端反复登录和传大文件！这款国产 AI 浏览器 2.0 版直接接管本地工作流》"
+      ],
+      "hook": "别的 AI 浏览器还在网页里帮总结摘要，美团今天发布的 Tabbit 2.0 已经把 Codex 引擎塞进本地浏览器，直接复用你的登录态替你干活了！",
+      "outline": "云端 AI 浏览器痛点引入 → “页问”2.0 两大王炸实测（本地任务模式处理授权目录文件、零代码“妙用”生成本地微应用） → 沙箱安全性与多账号隔离亮点 → 下载体验指路（CTA）。",
+      "gettingStarted": "官网已开放下载，“本地任务模式”率先面向专业版会员开放并逐步下放标准版；使用本地文件读写时仅授权指定工作目录即可兼顾效率与隐私安全。",
+      "platformHeat": "AIbase 日报前排重点收录，引发国产端侧 AI 生产力入口与 Linux 客户端群体高度关注。",
+      "sources": [
+        {
+          "label": "AIbase 官方报道",
+          "url": "https://www.aibase.com/zh/news/32909"
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "categoryKey": "tool",
+      "categoryName": "新颖实用 AI 工具",
+      "title": "Claude Widgets：一句话在手机桌面生成“会后台自动刷新”的专属 AI 小组件",
+      "difficulty": "🟢 零代码小白即用",
+      "fact": "今日登上 Product Hunt 榜单第 4 名的 **Claude Widgets**，是 Anthropic 为手机端推出的全新 Beta 功能：用户无需写代码，只需在手机端 Claude 对话框里用自然语言描述需求（如“帮我做一个下次会议倒计时+议程备忘小组件”或“项目上线倒计时+待办清单”），Claude 就能直接设计并在你的 iOS / Android 主屏幕上生成个性化交互卡片。每个组件支持连接 1 个外部应用或指定网站数据源，并在后台每 **15~60 分钟自动静默刷新**。",
+      "audience": "iPhone / Android 效率党 / 职场人士 / 独立开发者 / Claude 订阅用户",
+      "painPoint": "手机桌面装了一堆小组件 App 却都要手动配置、样式死板且信息分散，真正想要“只盯自己关心的几个动态指标”反而很难定制。",
+      "value": "“Vibe Coding 正式侵入手机主屏幕！”可视化极强、截图和录屏效果极佳，非常适合做成 30 秒高颜值桌面改造短视频或图文清单，天然具备高点赞与转发属性。",
+      "titleSuggestions": [
+        "《别再下第三方桌面插件了！Claude 新功能：一句话给你生成会自己刷新的手机小组件》",
+        "《今天冲上全球热榜！我让 Claude 给手机桌面手搓了 3 个实用微应用，还能自动联网更新》"
+      ],
+      "hook": "以前大家都在电脑上让 AI 写网页，现在 Claude 直接把这一套搬到了你的手机主屏幕上——动动嘴就能定制一个每 15 分钟自动刷新的桌面小组件！",
+      "outline": "展示炫酷手机桌面成品 → 演示如何用一句话让 Claude 生成会议/倒计时/习惯追踪 Widget → 后台静默刷新机制与系统版本门槛说明 → 适合定制的 5 个神仙点子清单（CTA）。",
+      "gettingStarted": "目前作为 Beta 功能面向 Claude Pro / Max / Ultra 用户开放（需 iOS 26.4+ 或 Android 12+）；注意若超过 7 天未打开主 App，后台自动刷新会暂停，且刷新会计入套餐额度。",
+      "platformHeat": "Product Hunt 今日新品榜单 **Rank #4**，海外科技媒体 TechCrunch、MacRumors 同步聚焦报道。",
+      "sources": [
+        {
+          "label": "Product Hunt - Claude Widgets",
+          "url": "https://www.producthunt.com/products/claude"
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "categoryKey": "tool",
+      "categoryName": "新颖实用 AI 工具",
+      "title": "Postmote：给你的 AI Agent 分配独立专属邮箱，自动收验证码与跑通注册流",
+      "difficulty": "🟡 低门槛配置",
+      "fact": "今日夺得 Product Hunt 榜单第 2 名的开发者工具 **Postmote**，精准解决了无数 Agent 玩家头疼的盲区——**“Give your AI agent its own email inbox（给你的 AI Agent 配一个独立电子邮箱）”**。借助 Postmote，每个 Agent 都可以拥有隔离的专属收件箱，自主接收注册验证码、点击 Magic Link（魔法登录链接）、处理订阅账单与自动化回复，而完全无需暴露你的个人私人邮箱；支持通过单句 Prompt、CLI、API 或 **MCP** 无缝接入现有智能体。",
+      "audience": "Claude Code / OpenClaw / n8n 玩家 / 自动化测试工程师 / 独立开发者",
+      "painPoint": "让 Agent 自动化注册网站或跑业务流时，一遇到“请输入邮箱验证码”就卡死，把私人主邮箱授权给 AI 又极度担心隐私泄露和垃圾邮件轰炸。",
+      "value": "切口极小却精准卡在“AI Agent 身份独立化”的刚需咽喉上，与同日上榜的 Stoic Browser 等隔离工作区形成黄金搭档，且提供免费额度（可创建最多 3 个独立邮箱），拿来实测演示非常吸睛。",
+      "titleSuggestions": [
+        "《别再把私人邮箱交给 AI 了！今日热榜第 2 神器 Postmote：给每个 Agent 发一个独立邮箱》",
+        "《AI 自动化一遇邮箱验证码就卡死？接入这个免费 MCP 工具，让它自己收码注册干活！》"
+      ],
+      "hook": "让 AI 替你全自动干活最尴尬的一幕是什么？就是它刚打开网站，弹出一个“请输入邮箱验证码”把进程卡死了——今天榜二这个工具直接帮它配了专属邮箱！",
+      "outline": "展示 Agent 遇验证码卡死名场面 → 引入 Postmote 独立邮箱隔离方案 → 演示通过 MCP 让 Agent 自己读验证码完成流程 → 免费 3 邮箱额度获取与安全建议（CTA）。",
+      "gettingStarted": "免费版即可申领最多 3 个独立 Agent 邮箱，官方原生提供 MCP 与 CLI 接入文档，几分钟即可挂载到 Claude Code 或自建工作流中。",
+      "platformHeat": "Product Hunt 今日新品榜单 **Rank #2**。",
+      "sources": [
+        {
+          "label": "Product Hunt - postmote",
+          "url": "https://www.producthunt.com/products/postmote"
+        }
+      ]
+    },
+    {
+      "order": 6,
+      "categoryKey": "tool",
+      "categoryName": "新颖实用 AI 工具",
+      "title": "Sculta：专为 AI Agent 打造的 1.7MB 极简版 Blender，无需独显且省 71% Token",
+      "difficulty": "🟡 低门槛配置",
+      "fact": "近期在 X 平台与 GitHub 圈爆火的开源项目 **wrong-nebula/sculta**，是一款完全用纯 Rust 编写、专为 AI Agent 量身定制的极简无头（Headless）3D 建模引擎。它砍掉了人类设计师用不到但极度拖慢 AI 的繁杂 GUI 与底层脚本包袱，原生可执行文件仅 **1.7MB**（WASM 版本不到 1MB，比 Blender 缩小 **530 倍**），启动与导出提速 **77~89 倍**、峰值内存仅 6~14MB、平均 Token 消耗降至 Blender 的 **29%**。更关键的是它独创了 `box | bevel | shell | cut` 语义管道语法与安全事务回滚，无需 GPU 即可生成 PNG 预览与带尺寸的 SVG 蓝图，并原生提供 **MCP Server（`sculta-mcp`）** 与 STEP/GLB/STL/OBJ 导出。",
+      "audience": "3D 打印与 CAD 爱好者 / 工业设计从业者 / MCP 与 Agent 开发者",
+      "painPoint": "以前让 AI 调 Blender Python 脚本建模，动辄几百 MB 内存启动慢、顶点索引幻觉多、改错一步全盘崩坏，普通轻薄本根本带不动。",
+      "value": "“从让 AI 学人类软件，变成专门为 AI 重新设计软件！”这个范式转变极具前瞻性，加上“缩小 530 倍、提速 80 倍、零显卡出 3D 模型”的炸裂对比数据，科普与实测视频都极易出爆款。",
+      "titleSuggestions": [
+        "《体积缩小 530 倍、不用显卡也能跑！有人专门给 AI 造了个 1.7MB 的极简版 Blender》",
+        "《为什么 AI 写 Blender 代码总崩？因为人类软件不适合 AI！开源神器 Sculta 狂省 71% Token》"
+      ],
+      "hook": "过去我们总逼着 AI 去学人类用的复杂软件，结果现在已经有狠人反过来了——专门给 AI Agent 重新造了一个只有 1.7MB、连显卡都不需要的 3D 建模引擎！",
+      "outline": "Blender 对 AI 的 3 大不友好痛点 → Sculta 破局思路（纯 Rust + 语义管道语言 + 事务回滚 + 原生 MCP） → 接入 Claude Code / Cursor 一句话生成 3D 零件预览演示 → 总结“AI 原生软件”新趋势（CTA）。",
+      "gettingStarted": "项目采用 GPL-3.0 协议开源，拉取仓库后即可通过 `sculta-mcp` 接入 Claude Code、Cursor 或 Codex，直接用自然语言生成可导出 3D 打印（STL/3MF）或 CAD（STEP）的几何模型（注意其聚焦结构件/网格建模，非艺术雕刻或动画）。",
+      "platformHeat": "GitHub 开源短短几天即斩获 **18,000+ Stars**；X 平台中文推荐帖收获 **19 万+ 浏览、3,162 点赞**。",
+      "sources": [
+        {
+          "label": "GitHub - wrong-nebula/sculta",
+          "url": "https://github.com/wrong-nebula/sculta"
+        },
+        {
+          "label": "X 热门拆解原帖",
+          "url": "https://x.com/i/status/2131998512246325695"
+        }
+      ]
+    },
+    {
+      "order": 7,
+      "categoryKey": "tip",
+      "categoryName": "实用 AI 提效技巧",
+      "title": "“语音碎碎念 5 分钟 + 让 AI 反向追问”：彻底告别提示词焦虑的懒人神技",
+      "difficulty": "🟢 零代码小白即用",
+      "fact": "一条由抖音博主“再花点时间”拆解的实操技巧收获 **1.7 万点赞**（灵感源自知名主播 xQc 对着 AI 语音狂喷三分钟直接做出游戏）：写高质量提示词其实**不怕你说得乱，只怕你说得太少、太干瘪**。这套零门槛懒人方法只需 3 步：第一步打开手机/电脑语音输入，对着 AI 像聊天一样把需求、背景、吐槽和细节碎碎念 3~5 分钟；第二步命令 AI“用专业行话把我的需求重新整理复述一遍”；第三步加上一句“把你没听懂或有歧义的地方反问我”，答完追问再动手生成。",
+      "audience": "所有 AI 小白用户 / 产品经理 / 自由职业者 / 厌倦背诵复杂 Prompt 模板的打工人",
+      "painPoint": "网上收藏了几十套“结构化提示词公式”，一到自己干活还是盯着空白输入框半天憋不出一句话，打字慢、背景交代不全导致 AI 瞎猜返工。",
+      "value": "极度反焦虑、零门槛、3 秒就能听懂并马上试一次！直接把“写作文式提示词”降维成“微信发语音聊需求”，完播率与转发率天然极高。",
+      "titleSuggestions": [
+        "《别再背什么万能提示词公式了！对着 AI 语音唠嗑 5 分钟，出活比你敲半小时字还好》",
+        "《提示词不怕乱，就怕少！学会“语音碎碎念 + AI 反问法”，小白也能一次把需求喂饱》"
+      ],
+      "hook": "谁跟你说用 AI 必须套“角色+背景+约束”格式打字的？真正的高手，早就改成对着麦克风碎碎念 3 分钟、让 AI 自己整理完再反问你了！",
+      "outline": "戳破“提示词格式焦虑” → 现场演示对着语音输入法口语吐槽一段乱七八糟的需求 → 展示两句关键收尾指令（行话复述 + 歧义追问） → 对比前后生成质量（CTA）。",
+      "gettingStarted": "任意对话 AI（豆包、DeepSeek、ChatGPT、Claude）配合系统自带语音输入或微信语音转文字即可使用，核心收尾句模板：“请用专业术语把我的想法重述一遍确认边界，如果有你没听懂或需要我补充的细节，先列问题问我，确认后再执行。”",
+      "platformHeat": "抖音单条实操视频收获 **1.7 万+ 点赞**，评论区大量用户共鸣“终于不用硬憋结构化提示词了”。",
+      "sources": [
+        {
+          "label": "抖音原视频",
+          "url": "https://www.douyin.com/video/7719446264311516435"
+        }
+      ]
+    },
+    {
+      "order": 8,
+      "categoryKey": "tip",
+      "categoryName": "实用 AI 提效技巧",
+      "title": "花 1.5 美分让 AI 看完 160 段视频！用 Gemini Decisions API 零输出清理废片、审发票与查合同",
+      "difficulty": "🟡 低门槛配置",
+      "fact": "X 平台宝玉（@dotey）深度拆解了一条爆火海外实战案例：开发者利用 Google 新推出的快速多模态决策模型 `gemini-decision-1`（特点是**0 输出 Token**，直接针对每个检查项输出校准后的 Yes/No 或打分），一次性扫完 **160 段实拍视频、完成 1,440 次视觉判断**，总花费仅 **1.5 美分**（把 5.8TB、4.6 万个无法检索的素材按每 TB 不到 1 美元变成可查询数据库）。更实用的是，不会写代码的普通人也能直接把文件夹交给 **Claude Code 或 Codex**，用一句自然语言批量执行“相册废片清理、报销发票核验、客服录音质检、合同自动续约条款排查”。",
+      "audience": "自媒体素材管理员 / 财务与法务人员 / 客服主管 / 个人知识库折腾党",
+      "painPoint": "海量视频素材、上万张手机照片、成百份发票 PDF 和客服录音全靠人工肉眼拖进度条核对，耗时极长且用传统大模型逐个生成长文本总结成本太高。",
+      "value": "将前沿多模态 API（0 输出 Token 省钱黑科技）直接翻译成 5 个普通打工人秒懂的搞钱与省时间场景（清废片、审发票、查合同、查后厨监控、质检录音），并附带直接可抄的自然语言提示词！",
+      "titleSuggestions": [
+        "《1.5 美分让 AI 帮你看完 160 段视频！不会写代码也能用这招批量清理废片、审核发票》",
+        "《把 5.8TB 废料变成秒搜数据库只花了几块钱？揭秘 Google 零输出 Token 的 AI 筛片大法！》"
+      ],
+      "hook": "硬盘里存了几万张照片和几 TB 视频找不到想要的镜头？国外有人花了 1.5 美分、相当于一毛钱人民币，直接让 AI 看完了 160 段视频还打好了全套标签！",
+      "outline": "1.5 美分扫 160 段视频震撼数据引入 → 揭秘核心原理（多模态二元打分、0 输出 Token 降维省钱） → 5 大接地气高频应用场景 → 送出免代码交给 Claude Code / Codex 的万能指令模板（CTA）。",
+      "gettingStarted": "Google AI Studio 提供免费试用额度；非技术人员可先用 20 个文件小批量试跑，直接对 Claude Code / Codex 下达指令：“用 Gemini Decisions API 对文件夹内每个文件回答这 10 个是/否问题，把结果放进表格，拿不准的标出来让我核对，先跑 20 个看成本。”",
+      "platformHeat": "X 平台中文深度拆解收获 **6.6 万+ 浏览、687 点赞**，原推案例引发大量媒体归档与运营团队热议。",
+      "sources": [
+        {
+          "label": "X @dotey 拆解帖",
+          "url": "https://x.com/i/status/2130395451685851206"
+        },
+        {
+          "label": "X @timourxyz 原案例",
+          "url": "https://x.com/timourxyz/status/2130049568788427189"
+        }
+      ]
+    },
+    {
+      "order": 9,
+      "categoryKey": "tip",
+      "categoryName": "实用 AI 提效技巧",
+      "title": "5 分钟用开源 Orca 搭“跨模型 AI 团队”：一张图自动跑通 PRD、长图、宣传片与官网",
+      "difficulty": "🟡 低门槛配置",
+      "fact": "抖音博主“阿基拉Akira”分享的一条多工具联动教程收获 **1.8 万点赞**：针对单一大模型无法同时把文档、美学设计、中文生图和代码都做到顶尖的现状，使用免费开源工具 **Orca**，只需 5 分钟就能把 **Claude（逻辑与文案）、Codex（代码建站）、Gemini（审美与多模态）和即梦（中文商品图与视频）** 编排成一个自动化协作团队。用户只需投喂 1 张产品图和 1 句话需求，系统便会按流程自动分工跑完 PRD 需求文档、详情页长图、15 秒宣传片与上线官网，彻底告别多窗口来回复制粘贴。",
+      "audience": "电商运营 / 独立产品创作者 / 一人公司创业者 / 营销策划人员",
+      "painPoint": "每天在 Claude、Gemini、即梦、代码编辑器之间来回切换十几个标签页，“人工充当复制粘贴搬运工”，流程极度割裂。",
+      "value": "“只给一张图+一句话，全自动产出产品全套宣发物料+官网”，视觉结果极其震撼且工具开源免费，在电商与一人公司受众中极易引爆收藏。",
+      "titleSuggestions": [
+        "《5 分钟搭一支 AI 流水线团队！只给 1 张产品图，自动生成文档、宣传片和产品官网》",
+        "《别再充当 AI 复制粘贴工具人了！用免费开源 Orca 把 Claude、Gemini 和即梦串起来干活》"
+      ],
+      "hook": "每次做个新产品，都要在 Claude 写文案、即梦生图、Codex 写网页之间复制粘贴到吐？我花了 5 分钟用免费开源工具，把它们直接编成了一支自动接力的 AI 团队！",
+      "outline": "展示“人工切窗口搬运”崩溃日常 → 揭示各模型最强分工定位 → 演示 Orca 5 分钟配置与一张产品图跑通全套物料的成片效果 → 引导领取实操文档（CTA）。",
+      "gettingStarted": "核心思维是“各取所长、自动接力”——逻辑文档交 Claude、代码交 Codex、视觉创意与中文素材交 Gemini 与即梦，通过开源编排工具统一串联上下游上下文产物。",
+      "platformHeat": "抖音单条教程收获 **1.8 万+ 点赞**，精准切中“多模型协同生产”高频痛点。",
+      "sources": [
+        {
+          "label": "抖音原视频",
+          "url": "https://www.douyin.com/video/7714212915049467176"
+        }
+      ]
+    },
+    {
+      "order": 10,
+      "categoryKey": "agent",
+      "categoryName": "AI 编程与 Agent 落地",
+      "title": "BitterSecurity/Decepticon 登顶 GitHub 今日总榜：开源自主红队渗透测试 Agent",
+      "difficulty": "🔴 进阶开发 / 架构思维",
+      "fact": "今日登顶 GitHub Trending 总榜第 1 名的 **BitterSecurity/Decepticon**，是一个面向安全授权测试的**自主红队渗透测试 AI Agent（Autonomous Hacking Agent for Red Team）**，单日暴涨 **+1,685 Stars**（累计已达 **15,979 Stars**）。项目摒弃了“跑个 nmap 扫描器就写报告”的玩具套路，通过 LiteLLM、PostgreSQL、Neo4j、LangGraph 构建多阶段推理与沙箱环境，并按需挂载 BloodHound CE、Sliver C2、Ghidra 等专业安全工具；团队目前不仅在全量向 Rust 重构与开发跨平台桌面端，还把原本收费的 Web 工作台直接开源为**免费自托管 Docker 镜像**，支持实时围观 Agent 规划与操作浏览器和终端。",
+      "audience": "网络安全工程师 / 渗透测试人员 / 企业安全团队 / 复杂垂直领域 Agent 架构师",
+      "painPoint": "安全攻防极度依赖专家经验与多工具协同，市面上多数“AI 安全助手”停留在表面脚本拼接，缺乏真实可观测的沙箱工作台与图谱记忆。",
+      "value": "GitHub 今日总榜第一自带极强技术权威性，且“把原本收费的 Web 工作台免费开源 + 终端/浏览器/逆向工具全打通的 Agent 架构”非常值得做深度工程拆解（提醒合规授权边界）。",
+      "titleSuggestions": [
+        "《今天登顶 GitHub 全球第一！这个开源“AI 红队专家”把原本收费的沙箱工作台全免费了》",
+        "《不只是跑扫描写报告！拆解 1.5 万星开源项目 Decepticon：垂直行业 Agent 的工作台该怎么设计？》"
+      ],
+      "hook": "今天冲上 GitHub 榜首的不是聊天机器人，而是一个自带浏览器、终端和逆向引擎的自主红队安全 Agent——而且作者把原本收费的 Web 工作台直接免费开源了！",
+      "outline": "GitHub Rank #1 热点引入 + 合规授权声明 → 拆解其 4 大技术看点（LangGraph+Neo4j 记忆图谱、沙箱隔离、按需加载专业工具、可视化的 Web 回放工作台） → 给垂类 Agent 创业者的启示（CTA）。",
+      "gettingStarted": "需本机安装 Docker 与 Docker Compose v2，运行官方安装脚本后执行 `decepticon onboard` 配置模型 Key 即可启动本地核心服务与终端 CLI（务必严格仅在授权靶场或自有环境中使用）。",
+      "platformHeat": "GitHub Trending 今日总榜 **Rank #1**，累计 **15,979 Stars**、2,858 Forks，单日新增 **+1,685 Stars**。",
+      "sources": [
+        {
+          "label": "GitHub - BitterSecurity/Decepticon",
+          "url": "https://github.com/BitterSecurity/Decepticon"
+        }
+      ]
+    },
+    {
+      "order": 11,
+      "categoryKey": "agent",
+      "categoryName": "AI 编程与 Agent 落地",
+      "title": "Matt Pocock 开源 `mattpocock/skills`：拒绝失控的 Vibe Coding，一天新增近千星",
+      "difficulty": "🟡 低门槛配置",
+      "fact": "知名 TypeScript 大神 Matt Pocock 将自己日常做真实工程开发时沉淀在 `.agents` 目录下的工作流全部开源为 **mattpocock/skills**，今日继续稳居 GitHub Trending 榜单并单日新增 **+953 Stars**。针对当前部分重型 Agent 框架（如 GSD、BMAD、Spec-Kit）“强行接管全流程导致人类失去控制权、出错后极难排查”的通病，Matt Pocock 坚持打造**小巧、易魔改、可自由组合且不绑定特定模型**的工程级 Skills。目前已支持 Claude Code、Codex、GitHub Copilot、Gemini CLI、Cursor 等主流工具一键安装（`npx skills@latest add mattpocock/skills`）。",
+      "audience": "使用 Claude Code / Codex / Cursor 的全栈开发者 / Vibe Coding 进阶玩家",
+      "painPoint": "用重型框架自动写大型项目时看似省事，结果需求理解一旦偏航或出现深层 Bug，开发者根本不知道 AI 改了什么、无从下手救火。",
+      "value": "“True Engineering, not just Vibe Coding”精准踩中当下开发者从“图一乐”走向“真实交付代码”的集体痛点，直接抄一线大神的 `.agents` 技能目录是最受程序员欢迎的干货类型。",
+      "titleSuggestions": [
+        "《别再盲目追求“全自动 Vibe Coding”了！TypeScript 大神开源日常实战 Skills，一天暴涨近千星》",
+        "《为什么重型 Agent 框架反而把代码越写越乱？看懂这套“小而美、可掌控”的工程技能库》"
+      ],
+      "hook": "用 AI 写 Demo 很爽，一进真实项目就改出一堆修不动的大 Bug？因为你选错了全托管流程——今天 GitHub 狂涨近千星的，是这位大神亲手抽出来的“可控工程 Skills”！",
+      "outline": "全自动 Vibe Coding 翻车痛点 → Matt Pocock 的反脆弱设计哲学（小巧/可编辑/人机可控） → 一键安装演示与核心 Skill（如 `/triage`、需求对齐澄清）拆解 → 鼓励改造成自己的团队规范（CTA）。",
+      "gettingStarted": "使用任意终端 Agent 可直接运行 `npx skills@latest add mattpocock/skills` 安装（Claude Code / Codex 亦支持通过官方 plugin 市场安装），安装后先执行一次 `/setup-matt-pocock-skills` 绑定你常用的 Issue 追踪与文档目录即可生效。",
+      "platformHeat": "GitHub Trending 今日上榜（**Rank #9**），单日新增 **+953 Stars**，累计突破 **34.8 万 Stars**。",
+      "sources": [
+        {
+          "label": "GitHub - mattpocock/skills",
+          "url": "https://github.com/mattpocock/skills"
+        }
+      ]
+    },
+    {
+      "order": 12,
+      "categoryKey": "agent",
+      "categoryName": "AI 编程与 Agent 落地",
+      "title": "Google Cloud 5 位工程师揭秘生产级 Agent 架构（附 20 个免费开源库）：顶级套具吊打裸奔大模型",
+      "difficulty": "🔴 进阶开发 / 架构思维",
+      "fact": "X 平台一篇热传的生产级 Agent 架构拆解贴引发开发者广泛收藏：Google Cloud 5 位一线工程师用 27 分钟扒透了“为什么 Agent 跑 Demo 像神仙、一进生产就十轮雪崩”的根因，抛出核心金句——**“二流模型配顶级套具（Harness），在生产环境吊打裸奔的顶级大模型”**。全套大厂生产标准被拆解为四大梯队，并配套 **20 个完全免费的开源 GitHub 仓库**：1）**Learn**（`AGENTS.md` 轻量地图 + Agent Skills 三阶段渐进加载防撑爆窗口）；2）**Loop**（ADK、LangGraph、Claude Code/Codex 可控循环）；3）**Guard**（Git Hooks/类型检查硬护栏 + 空白上下文独立审查 Agent + Playwright 自动录屏走查 UI）；4）**Score**（Promptfoo、Arize Phoenix、DeepEval、Langfuse 全轨迹回归压测）。",
+      "audience": "AI Agent 技术负责人 / 独立 SaaS 开发者 / 想把工作流推向商业交付的团队",
+      "painPoint": "网上充斥着各种单轮 Prompt 玩具教程，一旦遇到多轮改口、工具调用异常、UI 按钮重叠或线上故障，开发者根本不知道如何系统性建设防线和回归测试。",
+      "value": "直接把 Google Cloud 官方一线工程方法论浓缩为“Learn-Loop-Guard-Score 四步军火库”，既拔高技术认知又给出 20 个可落地的开源项目清单，是天然的高收藏长文/深度视频母本。",
+      "titleSuggestions": [
+        "《别再死磕提示词了！Google 一线团队揭秘生产级 Agent 架构：二流模型配顶级套具照样吊打！》",
+        "《为什么你的 Agent 跑 Demo 像神仙、一上线就雪崩？4 个梯队 + 20 个开源仓库彻底焊死防线》"
+      ],
+      "hook": "今年还只靠写 Prompt 抽卡的人，注定被留在玩具桌——Google Cloud 5 位一线工程师刚说完大实话：决定 Agent 能不能上线赚钱的，根本不是模型多强，而是外面的这 4 层护栏！",
+      "outline": "抛出“Demo 神仙、上线雪崩”痛点 → 精讲“顶级 Harness > 裸奔大模型”核心观点 → 逐层拆解 Learn / Loop / Guard / Score 四梯队标杆做法（重点讲独立上下文 Review + Playwright UI 走查） → 引导收藏配套开源清单（CTA）。",
+      "gettingStarted": "无需一次性上全套工具，建议先从第 1 梯队（精简 `AGENTS.md` + 渐进式 Skills）和第 3 梯队（把写代码和审查代码的 Session 彻底隔离 + 接入 Git Hooks 确定性校验）开始落地，立竿见影降低返工率。",
+      "platformHeat": "X 平台 @AYi_AInotes 整理帖发布后迅速收获 **2.6 万+ 浏览、375 点赞**，成为近日开发者圈高收藏工程干货。",
+      "sources": [
+        {
+          "label": "X 深度拆解原帖（含 20 个开源库清单）",
+          "url": "https://x.com/i/status/2132694397037019379"
+        }
+      ]
+    }
+  ]
+}
