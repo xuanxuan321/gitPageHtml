@@ -1,0 +1,45 @@
+{
+  "date": "2026-12-17",
+  "checkedAt": "2026-12-17 08:02 CST",
+  "filterNote": "仅关注新功能，已过滤 Bug 修复与常规优化增强",
+  "tools": [
+    {
+      "key": "antigravity-2",
+      "name": "Antigravity 2.0",
+      "from": "2.41.1",
+      "to": "2.41.1",
+      "note": "暂无新版本发布。",
+      "features": []
+    },
+    {
+      "key": "antigravity-cli",
+      "name": "Antigravity CLI",
+      "from": "1.5.30",
+      "to": "1.5.30",
+      "note": "暂无新版本发布。",
+      "features": []
+    },
+    {
+      "key": "openai-ecosystem",
+      "name": "OpenAI 生态",
+      "from": "2026-12-15",
+      "to": "2026-12-15",
+      "note": "暂无新版本或新日志发布。",
+      "features": []
+    },
+    {
+      "key": "claude-code",
+      "name": "Claude Code",
+      "from": "v2.1.348",
+      "to": "v2.1.351",
+      "features": [
+        "[v2.1.349] 新增订阅 MCP 服务器事件功能（Pro、Max 和 Ultra 订阅用户的可选测试版），详见 https://code.claude.com/docs/en/mcp 。",
+        "[v2.1.349] 新增内置插件 **Claude Platform**，可在构建时自动搜索 Claude API 文档（面向 Pro、Max 和 Ultra 订阅用户的交互式终端会话开放，可在 `/plugin` 中关闭）。",
+        "[v2.1.349] 新增登录提示：当 MCP 服务器或 claude.ai 连接器在工具调用期间请求身份验证时，会弹出登录提示。",
+        "[v2.1.349] 新增环境变量 `CLAUDE_CODE_WEB_SEARCH_MODEL`，用于指定执行网页搜索及汇总结果的模型。",
+        "[v2.1.349][VSCode] 为 `claudeCode.transcriptWidth` 设置新增 `full` 选项，可在新版界面中让对话内容铺满面板宽度。",
+        "[v2.1.349][VSCode] 新增一次性提示通知：当因设置了 `CLAUDE_CONFIG_DIR` 导致 `~/.claude/CLAUDE.md` 不再加载时给出提醒。"
+      ]
+    }
+  ]
+}

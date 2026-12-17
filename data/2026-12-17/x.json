@@ -1,0 +1,130 @@
+{
+  "date": "2026-12-17",
+  "generatedAt": "2026-12-17 08:03 CST",
+  "streams": [
+    {
+      "key": "following",
+      "title": "Following 关注流精选",
+      "totalScanned": 60,
+      "timeSpan": "2026-12-16 08:47 UTC ~ 23:21 UTC（北京时间 12-16 16:47 ~ 12-17 07:21）",
+      "overviewIntro": "过去 24 小时关注流围绕 Google 全端连发、Anthropic 工程化可观测与 Codex/Agent 验证架构展开，同时出现多条针对多模态与模型能力的“去魅”实测：",
+      "themes": [
+        {
+          "title": "Google 全端生态连发",
+          "detail": "Gemini Agent 面向美/加/澳/韩符合条件用户免费开放；Mac 与 Windows 桌面端同步升级（Mac 版免费后台 Computer Use、本地文件边聊边改 tabs 与 Apple 原生应用连接，Windows 版新增 `Alt+G` 浮窗、窗口共享与本地目录连接）；Chrome 157 起 Gemini 原生支持导入 `SKILL.md`；实时语音推出 `Gemini Live 1`（70+ 语言、上下文缓存仅收 5%）与全双工多模态 `Gemini Live Duplex 1`；此外 NotebookLM 推出多主持沉浸式音频，谷歌并发布面向审核机构的网络安全模型 `Gemini Titanium`（API $6/$30）。"
+        },
+        {
+          "title": "Anthropic 工程实践与办公套件",
+          "detail": "开发者侧公开了“几乎不懂 Rust 的工程师靠目标+日志/遥测与旧 API 对照校验”将 Messages API 从 Python 迁至 Rust 的工程实录；OpenTelemetry 链路追踪在 Claude Platform 正式 GA（支持追踪 MCP Server 工具调用与批量失败定位）；Rust SDK（`cargo add anthropic`）开启公测；消费/办公侧 Claude for Outlook 正式 GA，Word 新增红线修订（redlining）。另与 OpenAI、Meta 联合披露黑产将恶意任务拆碎分散至 12+ 账号以规避风控的滥用案例。"
+        },
+        {
+          "title": "Codex / Skydive 与 Harness 架构",
+          "detail": "Codex 桌面端默认开启独立 AI 自动审查（`Approve for me`，不消耗 ChatGPT 用量配额）；技术博主 `@gaocegege` 静态逆向了 Skydive 的三进程架构、WebRTC 链路与 AX 树设计；Grok Build 企业版新增 Windows VM 编译测试 `.NET`/桌面应用及团队增量构建；另有 `eddiejaoude` 分享“Opus 构建 + 只读 Fable 审查 + 3 轮上限防失控”的 Software Factory、Orca（100k+ Star）Worktree 实战及上下文压缩长文。"
+        },
+        {
+          "title": "能力边界检验与去魅",
+          "detail": "一线反馈集中戳破部分营销宣传：`servasyy_ai` 同词曲盲听对比指出 Google Lyria 4 与 Suno 仍有明显差距；`DLKFZWilliam2` 从信息论数据处理不等式辟谣“Astra 6.3 破解马赛克”；`dotey` 拆解 `Duplex 1` 与 Skydive 在“只看屏讨论 vs 直接替你点鼠标”以及分钟计费上的真实差异；创作侧则有 Codex 用 C++ 与 Metal 纯代码生成 60 秒短片《归灯》等案例。"
+        }
+      ],
+      "picks": [
+        {
+          "handle": "@ClaudeDevs",
+          "title": "用“旧 API 对照验证”把 Messages API 从 Python 迁至 Rust",
+          "url": "https://x.com/ClaudeDevs/status/2133294172589232285",
+          "summary": "Anthropic 工程师在几乎不熟悉 Rust 的前提下，给 Claude 明确目标并接入日志、遥测及现有 Python Messages API 作为对照基准，让多组 Claude Agent 自动定位并修复新旧版本差异，完成核心服务迁移。",
+          "reason": "高度契合你的 Harness Engineering 与自动化验证信号研究——不依赖人类逐行 Review 陌生语言代码，而是通过“可机检的对照验证回路”兜底工程可靠性。"
+        },
+        {
+          "handle": "@ChromiumDev",
+          "title": "Chrome 157 起 Gemini 原生支持导入 `SKILL.md`",
+          "url": "https://x.com/ChromiumDev/status/2133260469062238333",
+          "summary": "Gemini in Chrome 逐步上线 Agent Skills，可将多步工作流与参考文件打包为 `SKILL.md` 一键复用（如生成 Release Notes、对照清单审计 UI 页面、汇总多标签页周报），并支持通过 `chrome://skills` 直接导入其他工具的现有 `SKILL.md`。",
+          "reason": "直接连通你在 Claude Code / Codex 中积累的 `SKILL.md` 资产与浏览器日常前端 UI 审计工作流，也印证了 Skills 规范跨端通用的生态趋势。"
+        },
+        {
+          "handle": "@dotey",
+          "title": "静态逆向拆解：Codex 里的 Skydive 如何实现桌面端控制",
+          "url": "https://x.com/dotey/status/2133228456020254807",
+          "summary": "推荐 Ce Gao（`@gaocegege`）的静态逆向分析长文，系统梳理了 Codex 桌面端内置 Skydive 的三进程架构、`realtime/sd` WebRTC 链路、多屏拼接与无障碍 AX 树读取、共享控制机制及本地 SQLite 存储实现。",
+          "reason": "相比官方宣传视频，这份逆向拆解能帮你看清 Skydive 低延迟背后的真正工程栈（WebRTC + AX 树），非常契合你“揭秘复杂 AI 效果底层原理”的自媒体内容定位。"
+        },
+        {
+          "handle": "@OpenAIDevs",
+          "title": "Codex 桌面端默认开启独立 AI 自动审查（Approve for me）",
+          "url": "https://x.com/OpenAIDevs/status/2133268232807358505",
+          "summary": "Codex 桌面端将 `Approve for me` 设为默认审批策略：由独立的 AI Reviewer 对照用户请求与工作区策略自动审查待执行动作（通过则放行，拒绝则换更安全方案或暂停等人确认），且自动审查不计入 ChatGPT 账号用量配额。",
+          "reason": "值得与你熟悉的 Claude Code 权限/沙箱模式及 Hooks 系统做横向对比；“独立只读 Reviewer”本身就是典型 Harness 约束模式，也能直接改善你的 Codex 日常交互效率。"
+        },
+        {
+          "handle": "@dotey",
+          "title": "Gemini Live 1 / Duplex 1 实测边界、价格与 Skydive 对比",
+          "url": "https://x.com/dotey/status/2133304653571924140",
+          "summary": "详尽梳理 Google 两款实时语音新模型的真实口径：`Gemini Live 1`（支持 70+ 语言、Tau-Bench 3.0 Voice 88%、缓存上下文仅收 5%）与全双工 `Duplex 1`（边听边说边看，AA 榜第 1 但仅限英语优化，纯语音 $0.09/min 较 GPT-Live-1.1 贵近一倍且静默照常计费），并厘清其与 Skydive“看屏讨论 vs 替你操作电脑”的能力边界。",
+          "reason": "包含清晰的计费陷阱、测试条件与产品边界对比，既能防止被跑分宣传误导，也适合改编为“实时语音 Agent 到底能干嘛”的高清科普选题。"
+        }
+      ]
+    },
+    {
+      "key": "foryou",
+      "title": "For You 算法流精选",
+      "totalScanned": 50,
+      "timeSpan": "2026-12-16 00:07 UTC ~ 22:43 UTC（北京时间 12-16 08:07 ~ 12-17 06:43）",
+      "overviewIntro": "算法流中除同步出现 Gemini 桌面端/Chrome Skills、Grok Build Windows VM 等官方动态外，涌现出端侧复刻 Skydive、官方 Skill 仓库、Antigravity 视频插件及多条信息差拆解（另含约半数非 AI 国际新闻、体育与游戏宣发噪声）：",
+      "themes": [
+        {
+          "title": "端侧复刻与桌面/云端新能力",
+          "detail": "`@redp314` 用 Claude Opus 5.5 在手机本地复刻了离线版 Skydive；`@GoogleCloudTech` 宣布 Google AI Studio 支持免费发布最多 10 个应用到 Cloud Run 并内置 Firebase Firestore 数据库视图；`@Moblacksoil` 提示 Google Vids 每月免费 AI 视频额度由 4 次提至 25 次（Omni 1.2 Flash，至 2027-01-31）；另有 Jev 1.16 发布与 Gemini Mac/Windows 更新。"
+        },
+        {
+          "title": "Skill 生态与 Antigravity 插件落地",
+          "detail": "`@gippp69` 传播 Google 官方开源 `gemini-skills` 仓库（5 个 Skill 包、主文件 637 行，提供最新 Gemini 4 Neon/Carbon、Nano Banana 3 与 Genie 4 SDK 规范防幻觉）；`@FiniYang` 开源 Antigravity 插件 Craft Flow，无反代不读 Cookie 即可在侧边栏调自用 Google Flow 积分生图/视频与 Lyria 4（`@Lonely__MH` 等人已用来串起 AI 剪辑流）；`@cherishhhhhed` 推荐 Emil Kowalski 的《AI for UI》课程与 30+ 前端设计 Skills。"
+        },
+        {
+          "title": "工具去魅与技术信息差拆解",
+          "detail": "`@PawelHuryn` 实查文档拆穿 Anthropic“插件可引导注册 Claude”新政仅限无申请入口的 Verified connectors；`@alin_zone` 解析开源项目「Siri 大模型」如何利用国行 Apple 智能走千问第三方接口的特性，通过 Surge/Loon 改写请求转接 Claude/GPT/Gemini；`@LDT0545` 总结使用 Codex 时应告别无上下文命令式提示词的 7 套写法。"
+        },
+        {
+          "title": "AI 创作与非技术流噪声",
+          "detail": "创作应用侧有 Muse Video/Image 2 发布、`@zarazhangrui` 的看图生成 Web App 工具 Pomelo，以及 `dotey` 推荐的 3 亿 token 动画短片《一只虾逃遍中国美术史》；此外算法流里约半数为欧美政经、BBC/NYTimes、英超、PlayStation/Xbox 及印度影讯等泛娱乐内容，已过滤不予采信。"
+        }
+      ],
+      "picks": [
+        {
+          "handle": "@redp314",
+          "title": "用 Claude Opus 5.5 在手机本地复刻离线版 Skydive（架构揭秘）",
+          "url": "https://x.com/redp314/status/2133232180314669119",
+          "summary": "作者借助 Claude Opus 5.5 在 Galaxy Z Fold 8 上实现完全本地化的“语音控机”（打开餐厅 0.28s、看图答菜单 ~1s）。核心提速秘诀在于分流：多数指令不经大模型，而是直接读 Android 屏幕布局树点击，仅陌生界面才唤醒 NPU 上的 4B 视觉模型（Microsoft Sico-GUI）+ 本地语音（FluidVoice），并硬编码禁止付款、喊 `stop` 即刻中断。",
+          "reason": "极佳的工程架构示范——用“确定性 UI 树 + 端侧小模型 + 硬安全约束”替代盲目上云端大模型，既有技术深度，又非常适合拍成“揭秘 AI 控机为什么这么快”的爆款科普。"
+        },
+        {
+          "handle": "@gippp69",
+          "title": "Google 官方开源 `gemini-skills`：用 637 行 Markdown 治好 Agent 接口幻觉",
+          "url": "https://x.com/gippp69/status/2133145013458546839",
+          "summary": "谷歌在 GitHub 开源了包含 5 个官方 Agent Skill 包的 `gemini-skills` 仓库，其中核心文件以纯 Markdown 写明 Gemini 4 Neon / Carbon、Nano Banana 3、Genie 4 的最新 SDK 规则、Live API 流程与 Antigravity 配置，直接挂载即可避免 Coding Agent 沿用去年旧接口报错。",
+          "reason": "切中你日常用 Skill 约束 Coding Agent 的实践痛点，可直接放入 Antigravity / Claude Code 工作区验证，也能作为“为什么 AI 写代码总用过时 API 及如何用 Skill 解决”的教程素材。"
+        },
+        {
+          "handle": "@FiniYang",
+          "title": "开源 Antigravity 插件 Craft Flow：侧边栏安全调用 Google Flow 与 Lyria 4",
+          "url": "https://x.com/FiniYang/status/2133179200010117359",
+          "summary": "一款开源 Antigravity 侧边栏插件，坚持无反代、不读 Cookie 方案，直接调用用户自己的 Google Flow 会员积分生图、生视频及创作 Lyria 4，成品自动落回本地工程，并支持多账号草稿隔离、提交前先看积分报价、7 天内找回成品且不重复扣点。",
+          "reason": "同时命中你的 Antigravity 日常开发环境与自媒体视频素材生产，安全边界交代透明，非常适合拆解为“零 API Key 盘活会员积分做短视频素材”的小白实操演示。"
+        },
+        {
+          "handle": "@cherishhhhhed",
+          "title": "Emil Kowalski《AI for UI》课程与 30+ 前端设计/思考型 Skills",
+          "url": "https://x.com/cherishhhhhed/status/2133195408402797012",
+          "summary": "知名交互工程师 Emil Kowalski 推出《Get Good at AI for UI》，包含 25 节用 AI 保持高水准 UI 质感的课程与 30 多个辅助设计及审视方案的 Skills（已超 5000 人加入），转发者也结合自己转型 Design Engineering 的经历推荐其课程体系。",
+          "reason": "高度贴合你九年前端架构转全栈、追求“AI 提效但不妥协界面审美与交互手感”的诉求，可重点参考它把 UI 审查沉淀为可复用 Skills 的做法。"
+        },
+        {
+          "handle": "@PawelHuryn",
+          "title": "拆穿 Claude 插件“引导注册”新政的真实文档门槛",
+          "url": "https://x.com/PawelHuryn/status/2133290852000715257",
+          "summary": "针对 `@ClaudeDevs` 宣传“插件可在对话内提供 Claude 注册入口拉新”，作者翻查 Anthropic 官方文档指出该功能仅限 `Verified connectors` 生效，而文档明确写着“目前没有单独申请 Verified 标签的通道”。",
+          "reason": "典型的“用一手文档戳破官方营销包装”案例，既能帮你评估 Claude 插件生态的真实开放度，也完全契合你重实证、爱揭穿 AI 信息差的账号风格。"
+        }
+      ]
+    }
+  ]
+}

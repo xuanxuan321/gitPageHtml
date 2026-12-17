@@ -1,0 +1,342 @@
+{
+  "date": "2026-12-17",
+  "fetchedAt": "2026-12-17 08:03 CST",
+  "platforms": [
+    "AIbase 日报",
+    "36氪",
+    "Product Hunt",
+    "GitHub Trending",
+    "小红书",
+    "YouTube",
+    "X (Twitter)"
+  ],
+  "editorialLead": "今天全网 AI 圈聚焦两大强主线——**一边是多模态创作与个人代理迈入“精细可控与主动外联”阶段**（Google DeepMind 发布支持哼唱生成 5 分钟歌曲与单轨替换的 **Lyria 4** 登顶 Product Hunt 榜首，字节发布 **Seedance 2.6** 并揭秘仅占 1.4% 推理 Token，OpenAI 升级 **ChatGPT dotmail** 主动发信能力）；**另一边是 Agent 工程化与成本控制全面觉醒**（Google 官方开源 `gemini-api-cli` 省 **85.8% Token**、OpenAI 开源 `openai/plugins` 登顶 GitHub 榜首、`claude-code-best-practice` 破 7.1 万星，社区用 1x/4x/15x 量化 Workflow 与 Multi-Agent 边界）。",
+  "topPick": {
+    "title": "《Google 音乐大模型 Lyria 4 杀疯了！哼唱 10 秒变 5 分钟完整歌曲，还能单独替换乐器音轨？》",
+    "reason": "12 月 15 日刚由 Google DeepMind 发布、今日直接登顶 Product Hunt 新品总榜 Rank #1，正值海内外热议最高峰；“哼唱出 5 分钟 48kHz 完整歌 + 先输出 Song Plan 结构 + 对话重写指定段落或单轨替换乐器”自带极强听觉前后对比爽点，零代码门槛破圈能力极强，今天出片最容易抢占第一波流量。",
+    "sourceLabel": "AIbase - Google DeepMind Lyria 4 报道",
+    "sourceUrl": "https://www.aibase.com/zh/news/32936"
+  },
+  "items": [
+    {
+      "order": 1,
+      "categoryKey": "feature",
+      "categoryName": "AI 新功能速递",
+      "title": "Google DeepMind 发布音乐模型 Lyria 4（登顶 Product Hunt 榜首）：哼唱变 5 分钟歌曲 + 单轨替换",
+      "difficulty": "🟢 零代码小白即用",
+      "fact": "当地时间 12 月 15 日，Google DeepMind 发布新一代音乐生成模型 **Lyria 4**，并同步登顶今日 Product Hunt 新品榜单 **Rank #1**。用户只需录制一段哼唱，Lyria 4 即可扩展为最长 **5 分钟、48kHz 采样率**的完整歌曲；生成前模型会先输出带时间标记的歌曲结构计划（Song Plan），标注各段落的乐器配置、速度、歌词与过渡方式；生成后还支持通过对话重写指定段落，或**单独替换某一条乐器音轨（Stems）**而保持其余部分不变。目前已面向符合条件的 Google AI Ultra 订户在 Google Flow Music、Gemini 应用、Google AI Studio 及 Gemini API 开放。",
+      "audience": "短视频/Vlog 创作者 / 独立音乐人 / AI 创意工具博主",
+      "painPoint": "传统 AI 音乐工具只能一次性抽卡出整首歌曲，一旦副歌或某条配器不满意就必须整首重抽，无法像专业编曲软件一样做局部修改。",
+      "value": "“哼唱出完整曲 + 先出结构大纲 + 分段重写与单轨乐器替换”，将 AI 音乐从盲抽推进到可控编曲流程，音频前后对比极具冲击力，完播率与转发率天然拉满。",
+      "titleSuggestions": [
+        "《Google 音乐大模型 Lyria 4 杀疯了！哼唱 10 秒变 5 分钟完整歌曲，还能单独替换乐器音轨？》",
+        "《今天登顶海外新品榜第一！实测 DeepMind Lyria 4：AI 写歌终于告别“整首重抽”了》"
+      ],
+      "hook": "以前用 AI 写歌，哪怕只有一句副歌不满意都得整首重抽——今天登顶 Product Hunt 第一的 Google Lyria 4，直接能让你只换掉里面的吉他轨，其他部分一秒不动！",
+      "outline": "现场哼唱几秒引入 → 展示 Lyria 4 先生成 Song Plan 结构再出 5 分钟 48kHz 成曲 → 实测对话重写指定段落 + 单独替换乐器音轨 → 开放入口与体验门槛说明（CTA）。",
+      "gettingStarted": "Google AI Ultra 订户可通过 Google Flow Music、Gemini 应用或 Google AI Studio 直接体验；生成音频前建议先检查并微调模型输出的 Song Plan 结构，再出成品以减少返工。",
+      "platformHeat": "Product Hunt 今日新品榜单 **Rank #1**；AIbase 日报 12 月 16 日重点报道。",
+      "sources": [
+        {
+          "label": "AIbase 官方报道",
+          "url": "https://www.aibase.com/zh/news/32936"
+        },
+        {
+          "label": "Product Hunt - Google Lyria 4",
+          "url": "https://www.producthunt.com/products/google"
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "categoryKey": "feature",
+      "categoryName": "AI 新功能速递",
+      "title": "字节火山引擎发布 Seedance 2.6 与豆包世界模型：视频生成仅占推理 Token 的 1.4%",
+      "difficulty": "🟢 零代码小白即用",
+      "fact": "12 月 16 日，火山引擎在上海 FORCE 原动力大会集中发布新一代视频生成模型 **Seedance 2.6**（提供旗舰版与 Flash 版，本周上线，Seedance 3.0 已在路上）、**豆包大模型 Seed 2.2 Turbo** 与可单图还原 3D 可探索空间的 **Seed-World 1.0 Preview**。字节跳动 CEO 梁汝波透露，Seedance 无需 HBM 显存，团队将五年前单颗成本仅 **30 美元**的淘汰搜索推荐芯片重新互联用于视频生成，视频生成仅占字节推理 Token 总量的 **1.4%**；同步登场的还有低至 0.13 元/张的 Seedream 5.5 与豆包工作全双工实时参会“AI 同事”。",
+      "audience": "AI 视频创作者 / 电商视觉设计师 / 关注国产大模型动态的科技受众",
+      "painPoint": "创作者既期待国产视频模型在李连杰式高动态动作与长镜头一致性上的突破，行业也普遍焦虑视频生成成本高昂。",
+      "value": "“30 美元淘汰芯片跑通视频生成仅占 1.4% 算力 + Seedance 2.6 武侠高动态演示 + 单图变可探索世界模型”，兼具视觉震撼与产业算力降本内幕，极易引发评论区讨论。",
+      "titleSuggestions": [
+        "《单颗 30 美元淘汰芯片跑出电影级视频？字节 Seedance 2.6 与世界模型齐发，算力成本真相炸裂！》",
+        "《Seedance 2.6 本周上线！李连杰武侠高动态实测 + 一张图生成可漫游 3D 世界，国产多模态太卷了》"
+      ],
+      "hook": "所有人都以为 AI 生成视频烧光了顶级 GPU 显存，结果字节昨天亲口揭秘：他们用五年前 30 美元一颗的淘汰芯片跑 Seedance，只占全公司推理 Token 的 1.4%！",
+      "outline": "30 美元老芯片反常识揭秘开场 → Seedance 2.6 高动态与长镜头升级拆解 → 豆包全家桶亮点速览（Seed-World 1.0 单图建世界、Seedream 5.5、豆包工作 AI 同事） → 上线体验指南（CTA）。",
+      "gettingStarted": "Seedance 2.6 旗舰版与 Flash 版将于本周陆续上线火山引擎及豆包/即梦相关生态；开发者可同步关注支持 8K 纹理的 `Seed3D 3.0` 与覆盖 17 种中文方言的 `SeedTTS 3.0`。",
+      "platformHeat": "AIbase 日报 12 月 16 日头条第一（《AI日报：Seedance 2.6发布》）重点聚焦。",
+      "sources": [
+        {
+          "label": "AIbase 大会详情报道",
+          "url": "https://www.aibase.com/zh/news/32934"
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "categoryKey": "feature",
+      "categoryName": "AI 新功能速递",
+      "title": "OpenAI 升级 ChatGPT dotmail 主动外联能力：AI 邮箱能自己发“第一封信”订位询价",
+      "difficulty": "🟢 零代码小白即用",
+      "fact": "OpenAI 工程师近日升级了 **dotmail** 功能，让智能体 **ChatGPT dot** 能根据用户的一句话指令，主动向外部联系人发出第一封电子邮件并持续跟进往返沟通。此前 dotmail 只能接收用户转发的邮件或被拉入现有会话；升级后，用户只需交代需求（如同时向多家餐厅询问周五晚 12 人空位、或对接供应商询价），dot 会主动发信并自我介绍，同时**默认抄送（CC）用户本人**以保证全程透明可控。目前正向 ChatGPT Pro 与 Business 用户逐步推送。",
+      "audience": "职场行政/采购/运营 / 商务高频沟通者 / ChatGPT 付费用户",
+      "painPoint": "过去让 AI 协助对外联络时，必须用户自己先发出第一封信，再把对方的回复一封封转发给 AI，流程割裂且繁琐。",
+      "value": "让 AI 从“被动回复草拟工具”真正跨越到“主动对外沟通代理”，且默认抄送留痕的设计贴近真实办公安全诉求，适合做成职场提效短剧或场景对比。",
+      "titleSuggestions": [
+        "《AI 终于学会“主动开口”了！ChatGPT dotmail 升级：一句话让它自己发邮件订餐厅、问供应商》",
+        "《告别手动来回转发！OpenAI 给智能体开放主动发信权限，还会默认抄送你防翻车》"
+      ],
+      "hook": "以前让 AI 帮你写邮件，发信还得你自己点发送；现在 ChatGPT 不仅有专属邮箱，还能直接替你主动给十几家商户发第一封询价信！",
+      "outline": "职场来回转发邮件痛点引入 → dotmail 主动外联新能力拆解 → 默认抄送与自我介绍防翻车机制 → 适用高频场景（订座、比价、团队排期）与权限说明（CTA）。",
+      "gettingStarted": "目前正面向 ChatGPT Pro 与 Business 账号灰度推送（部分账号会先收到专属邮箱地址再解锁主动外发权限），建议初次使用先用低风险场景测试外发语气。",
+      "platformHeat": "AIbase 日报前排热点收录，精准踩中近期“Agent 独立邮箱与外联代理”热门方向。",
+      "sources": [
+        {
+          "label": "AIbase 官方报道",
+          "url": "https://www.aibase.com/zh/news/32916"
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "categoryKey": "tool",
+      "categoryName": "新颖实用 AI 工具",
+      "title": "Google 官方开源 `gemini-api-cli`：零依赖 Go 单文件外挂，实测帮 Agent 省 85.8% Token",
+      "difficulty": "🟡 低门槛配置",
+      "fact": "Google 刚刚开源官方 CLI 工具 **google-gemini/gemini-api-cli**（命令 `gemini-api`）及官方 Skill。它是一个**零依赖的 Go 单文件**无状态工具，专为 Codex、Claude Code、Antigravity、OpenClaw 等终端 Agent 充当多模态外挂：支持终端一句话调用 Nano Banana 生图改图、Veo 生视频、Lyria 配乐、多角色 TTS、OCR、解析 YouTube 视频、音视频转 SRT 字幕及后台 Deep Research。由于**生成文件直接落盘、终端仅返回文件路径**（不塞 Base64 进上下文），Google 工程师实测平均**节省 85.8% Token、提速近 2 倍**。",
+      "audience": "Claude Code / Codex / Antigravity 用户 / 全栈独立开发者 / AI 工作流极客",
+      "painPoint": "让终端 Coding Agent 调用多模态能力时，往往要配常驻 MCP 服务或让模型现场拼脚本试错，动辄把 Base64 塞进上下文导致窗口撑爆且巨慢。",
+      "value": "Google 官方出品 + 零依赖单文件免配 MCP + 实测省 85.8% Token，几乎是为所有终端 Agent 标配的“多模态瑞士军刀”，写完前端顺手让 AI 配图出视频。",
+      "titleSuggestions": [
+        "《别再折腾 MCP 了！Google 官方开源零依赖单文件 CLI，让你的 Coding Agent 狂省 85.8% Token！》",
+        "《给 Claude Code 装上这个 Google 官方外挂：终端里一句话生图、配乐、出视频、直接看 YouTube！》"
+      ],
+      "hook": "每次让编程 Agent 帮你做张配图或者解析视频，它是不是都要现写一堆脚本、把上下文塞爆还疯狂烧钱？Google 官方刚开源了一个单文件神工具，直接把 Token 砍掉 85.8%！",
+      "outline": "对比“现写脚本/塞上下文”与 `gemini-api-cli` 的差异 → 核心多模态能力演示（生图/视频/音乐/OCR/YouTube/Deep Research） → 原生 `--help` / `--schema` / `--dry-run` 机制 → 一键安装与 Skill 接入指南（CTA）。",
+      "gettingStarted": "从 GitHub Releases 下载对应系统的单文件放入 `PATH`，配置好 Gemini API Key 并装上官方 `gemini-api-cli` Skill，Agent 即可自主查阅 `--schema` 完成零报错调用。",
+      "platformHeat": "X 平台 @ggboy16888 实测帖收获 **2.6 万+ 浏览、396 点赞**；GitHub 官方仓库受开发者广泛转发。",
+      "sources": [
+        {
+          "label": "GitHub - google-gemini/gemini-api-cli",
+          "url": "https://github.com/google-gemini/gemini-api-cli"
+        },
+        {
+          "label": "X 实测解读原帖",
+          "url": "https://x.com/i/status/2133136299964104908"
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "categoryKey": "tool",
+      "categoryName": "新颖实用 AI 工具",
+      "title": "Opendive（Product Hunt 榜第 2）：开源版 OpenAI Skydive，Windows 与 Mac 都能语音控电脑",
+      "difficulty": "🟡 低门槛配置",
+      "fact": "在 OpenAI 推出 Mac 独占的实时控电脑界面 Skydive 引发刷屏后（YouTube 博主 Gary Chen 15 小时前的 Skydive 测评已达 **9.2 万+ 播放**），今日 Product Hunt 榜单一匹黑马 **Opendive** 冲上 **Rank #2**。它直接定位为 **“Open-source Skydive alternative for Windows and macOS（开源、同时覆盖 Windows 与 macOS 的 Skydive 替代方案）”**，打破了官方版本仅限 Mac 端与区域限制的门槛。",
+      "audience": "Windows PC 办公族 / 开源技术爱好者 / AI 效率工具尝鲜群体",
+      "painPoint": "看到 OpenAI Skydive 语音实时控电脑提速 10 倍的演示很心动，结果官方只支持 Mac 且有地区限制，大量 Windows 与免费用户无缘体验。",
+      "value": "精准承接正在全网发酵的“Skydive 控电脑”巨大热度，“开源 + 免费 + Windows/Mac 双端通吃”自带天然反转爽点，极易吸引普通 PC 用户点赞收藏。",
+      "titleSuggestions": [
+        "《Windows 用户有救了！OpenAI Skydive 刚火，开源平替 Opendive 今天直接冲上海外热榜第二！》",
+        "《不用买 Mac 也能“动嘴控电脑”？实测今日榜二开源神器 Opendive，免费跨平台太香了！》"
+      ],
+      "hook": "昨天刷屏的 OpenAI Skydive 虽然快到飞起，但只给 Mac 用户用？别急，今天海外新品榜第二名直接冒出了一个开源平替，Windows 和 Mac 都能直接白嫖！",
+      "outline": "借势 YouTube 9 万+ 播放的 Skydive 热度引入 → 指出 Windows 用户痛点 → 揭晓今日 PH Rank #2 开源平替 Opendive → 跨平台特性与适用场景演示 → 获取入口指路（CTA）。",
+      "gettingStarted": "通过 Product Hunt 产品页跳转官网/仓库获取 Windows 或 macOS 版本；授权辅助功能与屏幕控制权限时，建议先在测试窗口或非敏感任务中验证操作可靠性。",
+      "platformHeat": "Product Hunt 今日新品榜单 **Rank #2**；关联热点 Skydive 在 YouTube 单条 7 分钟介绍 **15 小时播放破 9.2 万**。",
+      "sources": [
+        {
+          "label": "Product Hunt - Opendive",
+          "url": "https://www.producthunt.com/products/opendive-2"
+        },
+        {
+          "label": "YouTube Skydive 热点参考",
+          "url": "https://www.youtube.com/watch?v=DCxDZ84WR0U"
+        }
+      ]
+    },
+    {
+      "order": 6,
+      "categoryKey": "tool",
+      "categoryName": "新颖实用 AI 工具",
+      "title": "Peach 浏览器 iOS 集群：把上百台 iPhone 搬进网页，AI Agent 同屏并行操作真实 App",
+      "difficulty": "🟡 低门槛配置",
+      "fact": "X 平台一条爆火演示视频（浏览破 **14.6 万**、点赞超 1,400）曝光了云端设备与 Agent 协同工具 **Peach**：它彻底省去了采购实体“手机墙”的麻烦，直接将真实运行的 **iOS 设备与原生 App（如 Telegram、Firefox、Expensify 等）一排排搬进网页浏览器**，同时屏幕左侧还运行着多个 **AI Agent**，可直接在网页端接管并并行操作这些真实 iOS 应用。",
+      "audience": "App 自动化测试工程师 / 出海业务与运营团队 / Agent 产品探索者",
+      "painPoint": "做移动端 App 自动化测试、跨 App 业务流验证或合规矩阵操作时，不仅要买满屋子真手机维护，传统网页 Agent 也根本触达不到 iOS 原生应用。",
+      "value": "“浏览器里一墙真实 iPhone + 左边一堆 AI Agent 同时干活”的视觉冲击力极强，一句话就能讲清颠覆点，天然适合做成 30 秒高传播科技猎奇/效率短片。",
+      "titleSuggestions": [
+        "《物理“手机墙”要失业了？Peach 把上百台 iPhone 塞进浏览器，AI Agent 在旁边并行操作真 App！》",
+        "《14 万人围观的逆天工作流：不用买真机，网页里直接指挥 AI Agent 群控 iOS 应用》"
+      ],
+      "hook": "以前做 App 群控和测试，得买一屋子真手机配一屋子人轮班点——今天这个演示直接把上百台 iPhone 塞进了一个网页，还配了一群 AI Agent 在旁边自己干活！",
+      "outline": "同屏百台 iOS 网页画面震撼开场 → 拆解 Peach 核心形态（云端原生 iOS 实例 + 左侧 AI Agent 操控区） → 正规商业用途盘点（QA 自动化测试、企业报销/客服流） → 合规提醒（CTA）。",
+      "gettingStarted": "无需搭建物理手机机架，适合以网页形态直接切入移动端原生 App 的自动化测试与多实例并发验证；涉及第三方平台操作时务必严格遵守平台服务协议。",
+      "platformHeat": "X 平台 @Eason__08 演示帖单日收获 **14.6 万+ 浏览、1,409 点赞**。",
+      "sources": [
+        {
+          "label": "X 平台演示原帖",
+          "url": "https://x.com/i/status/2133106080561660175"
+        }
+      ]
+    },
+    {
+      "order": 7,
+      "categoryKey": "tip",
+      "categoryName": "实用 AI 提效技巧",
+      "title": "OpenAI 员工公开 GPT-6.3 Astra 制作官方视频的 5 步实战法（小红书 6,200+ 收藏）",
+      "difficulty": "🟢 零代码小白即用",
+      "fact": "伴随着 GPT-6.3 Astra 原生音视频理解与持续执行能力上线，OpenAI 内部员工公开了制作官方发布视频的完整方法论，经小红书博主 @大户AI分享 整理为 **5 个核心技巧**（获 **4,390 赞、6,254 收藏**）：1）投喂参考视频学运镜、灯光、材质与转场；2）**先用 ImageGen 出效果图，再用 Blender 还原场景做动画**；3）开启持续模式并设定目标、时间预算与验收标准；4）**利用音视频理解让 AI 自己审片改错**；5）把成功动画封装成可复用动效库，真正实现“你当导演，AI 当制作团队”。",
+      "audience": "AI 视频创作者 / 产品宣传片制作人 / 电商视觉设计团队",
+      "painPoint": "大多数人做 AI 视频只会靠一句话文本提示词“盲抽”，导致镜头语言混乱、成片无法精细修改，每次做新片都要从零重新试错。",
+      "value": "来自 OpenAI 内部的一手生产流心法，“先出图定调 → 3D 还原动效 → AI 自审片迭代 → 沉淀动效库”这几招可跨模型通用，收藏/点赞比高达 1.4 倍。",
+      "titleSuggestions": [
+        "《OpenAI 员工亲授！用 GPT-6.3 制作官方宣传片的 5 个核心秘籍，6000 多人连夜收藏》",
+        "《别再靠一句话盲抽 AI 视频了！学会这套“先出图+AI 自审片+动效库”工作流，直接化身导演》"
+      ],
+      "hook": "为什么 OpenAI 官方发的宣传片丝滑到像好莱坞特效，而你用 AI 生成的视频总是五秒崩一次？因为人家内部员工根本不是‘写一句话生成’的，而是用这 5 步！",
+      "outline": "对比“盲抽派”与“导演流”成片差距 → 逐条拆解 5 步实战法（喂参考片 / 先图后 Blender / 定预算持续跑 / AI 自审片 / 建动效库） → 普通创作者无 Blender 平替方案（CTA）。",
+      "gettingStarted": "零代码用户可立刻复用第 1、3、4 步：先投喂对标爆款视频拆解运镜与灯光参数，生成初稿视频后再喂回支持音视频理解的模型让它自查穿帮并重写提示词。",
+      "platformHeat": "小红书 @大户AI分享 笔记收获 **4,390 点赞、6,254 收藏**。",
+      "sources": [
+        {
+          "label": "小红书高收藏原笔记",
+          "url": "https://www.xiaohongshu.com/search_result/6b1ef459000000000a03f373?xsec_token=ABd3qX381xKVwI-FP-_de3Y3abflROZjKU-nNjhSlnWAg=&xsec_source="
+        }
+      ]
+    },
+    {
+      "order": 8,
+      "categoryKey": "tip",
+      "categoryName": "实用 AI 提效技巧",
+      "title": "年终述职 PPT 懒人闭环：结构化提示词 + iSlide Skill，把全年周报一键梳理成 10 页大纲并出片",
+      "difficulty": "🟢 零代码小白即用",
+      "fact": "临近岁末，年终述职与总结成为小红书职场刚需大热门（如《年终总结写不出来？先让AI把你干的事捋清楚》已获 **2.8 万赞**）。12 月 16 日最新实操笔记给出了一套可直接套用的**“结构化述职 Prompt + iSlide Skill”两步闭环**：先通过占位符锁定**岗位角色 + 3 大核心业务板块 + 关键指标（GMV/转化率/ROI/交付进度）**，再将全年周报、月报、数据表格与会议纪要打包投喂，指令明确要求**“先按全年时间线梳理并输出 10 页内容大纲，我确认后再调用 iSlide Skill 开始设计 PPT”**。",
+      "audience": "职场打工人 / 产品运营、市场与项目经理 / 年底述职刚需人群",
+      "painPoint": "直接让 AI“写一份年终总结 PPT”，产出的往往是假大空的套话模板，缺乏真实业务指标与全年时间线支撑，改起来比自己重做还累。",
+      "value": "精准卡位 12 月中下旬全网最强职场刚需窗口，提供即插即用的完整提示词与“先确认 10 页大纲再调 Skill 出片”的防返工规范，收藏转化率极高。",
+      "titleSuggestions": [
+        "《年底述职救星！把全年周报丢给 AI + 这段提示词，5 分钟先出 10 页大纲再自动做高颜值 PPT！》",
+        "《为什么你用 AI 做的年终汇报像水字数模板？加上这 3 个核心指标和 iSlide Skill 瞬间封神》"
+      ],
+      "hook": "下周就要年终述职了，一年的周报和表格堆成山还一页没动？千万别直接让 AI 写 PPT，先喂给它这段话和你的周报文件，10 页高含金量大纲直接端上来！",
+      "outline": "展示空洞模板 PPT 痛点 → 公开完整填空式述职提示词 → 演示“喂全年物料 → 审 10 页时间线大纲 → 调用 iSlide Skill 自动出片”闭环 → 评论区领提示词模板（CTA）。",
+      "gettingStarted": "把散落全年的周报、月报与数据表整理成附件喂给支持文件读取与 `iSlide Skill` 的助手，务必保留“确认大纲后再设计”这句卡点指令以防返工。",
+      "platformHeat": "小红书 12 月 16 日最新实操帖收藏/点赞比近 **2 倍**（67 赞 / 132 收藏）；同赛道年度梳理笔记已达 **2.8 万点赞**。",
+      "sources": [
+        {
+          "label": "小红书 PPT Skill 原笔记",
+          "url": "https://www.xiaohongshu.com/search_result/6b22780500000000040250b5?xsec_token=ABKYhZ285gJxNdPMo3_iAv_ekOfGUoCrN-Q3W0QV6QHcE=&xsec_source="
+        },
+        {
+          "label": "小红书 2.8 万赞年终梳理参考",
+          "url": "https://www.xiaohongshu.com/search_result/6b13ab9f000000001401921a?xsec_token=ABK0RJMpZJT16E0cipxofxOyUiroyFrguYP1RGzdzMaus=&xsec_source="
+        }
+      ]
+    },
+    {
+      "order": 9,
+      "categoryKey": "tip",
+      "categoryName": "实用 AI 提效技巧",
+      "title": "告别“One-Shot 盲抽”！X 167 万浏览的复杂项目 Agent 工程 5 步法（Spec 互访 + HTML 原型先行）",
+      "difficulty": "🟢 零代码小白即用",
+      "fact": "X 平台一条浏览量高达 **167.5 万、点赞 20,883** 的高赞长帖，给出了用 Coding Agent 开发复杂新项目的黄金 5 步法：1）**写详细 Spec 并让模型反向采访（Interview）你**以补齐盲区；2）**先做覆盖核心流程与设计的交互式 HTML Mockup** 并迭代至手感满意；3）将确认后的上下文拆解成小模块**逐块构建（Piece by piece）**；4）按需迭代；5）**一旦发现方向严重偏离，果断推翻重来并带入刚学到的新认知**。作者强调：“哪怕模型再强，靠一份 Spec 或一句 Prompt One-Shot 一杆进洞依然很糟。”",
+      "audience": "Vibe Coding 玩家 / 产品经理 / 独立开发者 / Claude Code 与 Codex 用户",
+      "painPoint": "迷信“一句话提示词直接生成完整产品”，结果 AI 跑半小时写出一坨紧耦合烂代码，后期改一处崩三处，根本没法交付。",
+      "value": "极其通俗且违背新手直觉的实战铁律，“让模型采访你 + 先出 HTML 交互原型调手感 + 及时推翻重开”三板斧立刻拉高项目成功率，极易获技术与产品人群收藏。",
+      "titleSuggestions": [
+        "《167 万人围观的 AI 编程铁律：为什么我劝你别再迷信“一句话生成完整项目”了？》",
+        "《用好这 5 步让 AI 写复杂项目再也不翻车！先让模型采访你，再用 HTML 原型定手感》"
+      ],
+      "hook": "是不是每次让 AI 一口气给你写个完整 App，最后都变成改不动的屎山？海外 167 万人点赞的这条铁律告诉你：真正的高手，第一步根本不让 AI 写业务代码！",
+      "outline": "戳破 One-Shot 幻想 → 拆解 5 步黄金流程（Spec 互访 → HTML 交互原型 → 拆块构建 → 小步迭代 → 及时推翻） → 附赠“让 AI 先采访我”万能指令（CTA）。",
+      "gettingStarted": "下次启动新项目时，先让 AI 围绕你的初步想法连续提问 5~10 个边界问题，确认后再让它先输出单文件可点击的 HTML 原型确认交互手感，最后再拆解进正式代码库。",
+      "platformHeat": "X 平台 @trq212 原帖收获 **167.5 万+ 浏览、20,883 点赞**。",
+      "sources": [
+        {
+          "label": "X 平台原帖",
+          "url": "https://x.com/i/status/2132202069406994826"
+        }
+      ]
+    },
+    {
+      "order": 10,
+      "categoryKey": "agent",
+      "categoryName": "AI 编程与 Agent 落地",
+      "title": "OpenAI 官方开源 `openai/plugins` 登顶 GitHub 今日榜第 1：Codex 插件标准与官方示例全公开",
+      "difficulty": "🟡 低门槛配置",
+      "fact": "OpenAI 官方仓库 **openai/plugins** 今日登顶 GitHub Trending 总榜 **Rank #1**（累计 **10,068 Stars**，今日 +620）。仓库全面公开了 Codex 插件的标准目录规范：每个插件位于 `plugins/<name>/` 下，包含必需的 `.codex-plugin/plugin.json` 清单，以及可选的 `skills/`、`.app.json`、`.mcp.json`、插件级 `agents/`、`commands/` 和 `hooks.json`；默认插件市场与 API Key 登录用户市场独立分离，并提供了 **Figma（Code to Canvas / Code Connect）、Notion、iOS/macOS SwiftUI 开发**等官方示范插件。",
+      "audience": "Codex / Claude Code 开发者 / AI 插件开发者 / 研发效能负责人",
+      "painPoint": "想把公司内部接口、设计系统规范或特定平台开发流打包给 AI 团队复用，但此前缺少官方权威的“Skills + MCP + Hooks + Agents”一体化封装标准。",
+      "value": "OpenAI 官方亲自示范插件生态标准，直接对照 `plugins/figma` 或 `plugins/notion` 的源码目录就能快速封装自己的生产力插件，技术含金量极高。",
+      "titleSuggestions": [
+        "《登顶 GitHub 今日第一！OpenAI 官方开源 `openai/plugins`，Figma/Notion/iOS 开发插件标准全公开》",
+        "《怎么把团队工作流打包成 AI 插件？拆解 OpenAI 官方仓库里的 Skills+MCP+Hooks 黄金结构》"
+      ],
+      "hook": "今天冲上 GitHub 开源榜第一的，是 OpenAI 自己放出的 Codex 插件军火库——以后别再零散管理提示词和 MCP 了，直接看官方怎么把它们打包成标准化插件！",
+      "outline": "GitHub 榜首快讯 → 拆解插件标准目录结构（`plugin.json` / `skills` / `.mcp.json` / `agents` / `hooks.json`） → 精讲 Figma 与 Notion 示例插件设计 → 照抄打造团队专属插件思路（CTA）。",
+      "gettingStarted": "直接查看仓库内 `plugins/figma` 和 `plugins/notion` 目录，学习如何通过 `.codex-plugin/plugin.json` 将 Skills、MCP 服务与钩子脚本组合为即装即用的团队插件包。",
+      "platformHeat": "GitHub Trending 今日总榜 **Rank #1**，累计 **10,068 Stars**、1,249 Forks，单日新增 **+620 Stars**。",
+      "sources": [
+        {
+          "label": "GitHub - openai/plugins",
+          "url": "https://github.com/openai/plugins"
+        }
+      ]
+    },
+    {
+      "order": 11,
+      "categoryKey": "agent",
+      "categoryName": "AI 编程与 Agent 落地",
+      "title": "突破 7.1 万星！`claude-code-best-practice` 稳居 GitHub 前四：从 Vibe Coding 迈向智能体工程",
+      "difficulty": "🟡 低门槛配置",
+      "fact": "开源仓库 **shanraisshan/claude-code-best-practice** 持续高频迭代（12 月 16 日刚更新），今日稳居 GitHub Trending 总榜 **Rank #4**，累计 **71,256 Stars**（今日新增 +753）。项目主旨直击当前开发者最核心的转型命题——**“from vibe coding to agentic engineering（从随性编码迈向智能体工程）”**，沉淀了系统化的 `best-practice/` 指南、`implementation/` 可运行实现以及 `orchestration-workflow/` 多步骤编排方案。结合 X 平台热传的 **「Prompt / Context / Loop / Harness」四层排障地图**，帮助团队从靠运气写代码升级为可控工程交付。",
+      "audience": "Claude Code / Cursor / Codex 中高阶开发者 / 技术负责人 / 独立开发者",
+      "painPoint": "零散的 AI 编程技巧只能应付小 Demo，一旦接手真实生产项目，就会暴露出上下文爆炸、编排混乱与质量不可控等工程顽疾。",
+      "value": "7.1 万星超高人气沉淀出的系统化通关路线图，配合“四层排障地图”彻底讲透工程落地关键，天然契合年度技术复盘与深度学习人群胃口。",
+      "titleSuggestions": [
+        "《7.1 万星冲上 GitHub 前四！从“Vibe Coding”升级到真正的智能体工程，这一份开源指南够用了》",
+        "《Agent 一翻车就死磕改提示词？看懂 7 万星项目与“Prompt/Context/Loop/Harness”四层排障法！》"
+      ],
+      "hook": "今年大家都在喊 Vibe Coding，但为什么真正靠 AI 交付复杂项目的人还是少数？今天 GitHub 7.1 万星的这份硬核工程指南，告诉你怎么跨过这道分水岭！",
+      "outline": "区分 Vibe Coding 与 Agentic Engineering → 带逛 7.1 万星仓库核心结构（最佳实践/实现模板/编排流） → 融合“Prompt/Context/Loop/Harness 四层排障地图”实战诊断 → 行动号召（CTA）。",
+      "gettingStarted": "建议从仓库中的 `orchestration-workflow/orchestration-workflow.md` 与 `implementation/` 目录切入，按阶段把验证循环与编排规范引入自己的日常开发项目。",
+      "platformHeat": "GitHub Trending 今日总榜 **Rank #4**，累计 **71,256 Stars**、7,020 Forks，单日新增 **+753 Stars**。",
+      "sources": [
+        {
+          "label": "GitHub - claude-code-best-practice",
+          "url": "https://github.com/shanraisshan/claude-code-best-practice"
+        },
+        {
+          "label": "X 四层排障地图参考",
+          "url": "https://x.com/i/status/2132873173784027518"
+        }
+      ]
+    },
+    {
+      "order": 12,
+      "categoryKey": "agent",
+      "categoryName": "AI 编程与 Agent 落地",
+      "title": "别再白烧 15 倍 Token！图解 AI Workflow vs AI Agent vs Multi-Agent 的成本与架构边界",
+      "difficulty": "🔴 进阶开发 / 架构思维",
+      "fact": "12 月 16 日，X 平台一篇清晰量化三种 AI 系统架构与 Token 账单的图解帖（@undefinedKi）在开发者圈引发转发热潮。作者用三张架构对比明确界定了边界：1）**AI Workflow（1x 成本）**：人工定死步骤、模型按节点填空，便宜可控易测试，适合客服分流、文档处理与内容流水线；2）**AI Agent（约 4x 成本）**：给定目标和工具由模型自主循环决策，适合编码调试与无法预设路径的开放任务；3）**Multi-Agent（约 15x 成本）**：主控拆分任务+子智能体独立上下文并行汇总，在 Anthropic 评测中比单 Agent 表现高 **90.2%**，但因 Token 高达普通对话 **15 倍**，仅在可拆分为独立子模块的大型广度调研中才划算。",
+      "audience": "AI Agent 架构师 / 工作流搭建者 / AI SaaS 独立创业者",
+      "painPoint": "盲目迷信“多智能体协作”，把本来固定几步就能跑通的业务流硬拆成五六个 Agent 相互对话，导致速度慢如蜗牛且 API 费用暴涨 15 倍。",
+      "value": "用极具冲击力的“1x vs 4x vs 15x”账单对比破除技术迷信，并给出“以确定性 Workflow 为主骨架、仅在局部嵌入 Agent”的商业生产黄金法则。",
+      "titleSuggestions": [
+        "《别再无脑上 Multi-Agent 了！一张图看懂 1 倍、4 倍和 15 倍 Token 成本差在哪》",
+        "《为什么高手搭建商业 AI 系统都在用“Workflow 套 Agent”？架构选型一次讲透！》"
+      ],
+      "hook": "很多人做 AI 自动化动不动就搭七八个 Multi-Agent 互相聊天，结果 Token 账单直接翻了 15 倍、稳定度还不如写死脚本——今天 1 分钟帮你算清这笔架构账！",
+      "outline": "痛点引入（盲目上 Multi-Agent 烧光利润） → 对比 3 种架构成本与适用边界（1x Workflow / 4x Agent / 15x Multi-Agent） → 揭晓真实生产系统最优解（Workflow 骨架 + 局部 Agent） → 自检提问（CTA）。",
+      "gettingStarted": "设计真实生产工作流时坚持“能写死不代理”：先用确定性代码或 Workflow 串起主流程，仅在真正需要动态规划与工具探索的 1~2 个核心节点接入单 Agent。",
+      "platformHeat": "X 平台 @undefinedKi 12 月 16 日视频图解原帖收获 **1.1 万+ 浏览、259 点赞**。",
+      "sources": [
+        {
+          "label": "X 平台架构图解原帖",
+          "url": "https://x.com/i/status/2133211701289812243"
+        }
+      ]
+    }
+  ]
+}
