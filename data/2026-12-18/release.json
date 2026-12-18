@@ -1,0 +1,61 @@
+{
+  "date": "2026-12-18",
+  "checkedAt": "2026-12-18 08:02 CST",
+  "filterNote": "仅关注新功能，已过滤 Bug 修复与常规优化增强",
+  "tools": [
+    {
+      "key": "antigravity-2",
+      "name": "Antigravity 2.0",
+      "from": "2.41.1",
+      "to": "2.41.2",
+      "note": "本周期版本更新仅包含问题修复（修复可能导致活跃会话意外退出登录的问题），无新功能。",
+      "features": []
+    },
+    {
+      "key": "antigravity-cli",
+      "name": "Antigravity CLI",
+      "from": "1.5.30",
+      "to": "1.5.30",
+      "note": "暂无新版本发布（当前最新仍为 v1.5.30）。",
+      "features": []
+    },
+    {
+      "key": "openai-ecosystem",
+      "name": "OpenAI 生态",
+      "from": "2026-12-15",
+      "to": "2026-12-17",
+      "features": [
+        "[2026-12-17 Codex CLI 0.179.0] 新增专注模式快捷键：按下 `Ctrl+X` 后再按 `o` 可同时隐藏左右侧边栏以专注于对话，且不会丢失当前草稿（#68006）。",
+        "[2026-12-17 Codex CLI 0.179.0] 在对话记录选择模式下新增 Vim 风格移动与复制操作以复制文本，并支持按下 `Enter` 打开链接（#67780, #67667）。",
+        "[2026-12-17 Codex CLI 0.179.0] 新增在代理概览（agents overview）中置顶（Pin）Cloud 任务的功能；当共享分区不可用时支持使用本地设备置顶（#68016, #68029）。",
+        "[2026-12-17 Codex CLI 0.179.0] 在 macOS 和 Linux 的 TUI 侧边栏中新增直接打开文件及在桌面文件管理器中定位显示（Reveal）的功能（#68082, #68294）。",
+        "[2026-12-17 Codex CLI 0.179.0] 新增在分组的对话记录条目内单独展开各个命令的支持（#68270）。",
+        "[2026-12-17 Codex CLI 0.179.0] 为 `/mcp login` 命令新增 MCP 服务器名称自动补全功能（#67641）。"
+      ]
+    },
+    {
+      "key": "claude-code",
+      "name": "Claude Code",
+      "from": "v2.1.351",
+      "to": "v2.1.352",
+      "features": [
+        "新增 `/code-review --stack` 参数，可在单次运行中审查当前分支及其所堆叠的所有上游分支并按分支分组展示结果；配合 `--comment` 使用时，每条审查意见将分别提交到对应分支的 Pull Request。",
+        "在配置文件（settings）中新增针对单个 MCP 工具参数的 `deny` 与 `ask` 权限规则支持，例如 `mcp__github__create_pull_request(repo:acme*)`。",
+        "新增 `pluginRedirects` 托管设置：组织可将用户从原有插件迁移至其管理的市场中经过审查的副本，同时保留插件的启用状态与非敏感选项。",
+        "为 `/diff` 新增当前会话多仓库标签页支持（例如通过 `/add-dir` 添加的仓库），并支持在包含多个仓库的目录中启动会话时使用 `/diff`。",
+        "新增 `sandbox.network.allowLocalPorts` 配置项，允许 macOS 上的沙箱命令连接到指定的 `localhost` 端口。",
+        "为 Google Cloud（Anthropic 托管）上的 Claude 模型新增快速模式（`/fast`），适用于 Opus 5.5 与最新 Fable（Claude Desktop 除外）；若请求被拒绝则自动回退至标准速度。",
+        "新增 `OTEL_LOG_TOOL_NAMES` 环境变量，可在 OpenTelemetry 的 `tool`、`skill_activated` 和 `plugin_loaded` 事件中记录 MCP、技能和插件名称（不包含工具输入参数）。",
+        "在 `/claude-api` 技能中新增 Rust 语言支持：在 Rust 项目中，Claude 将直接采用 Anthropic Rust SDK 而非建议使用 cURL。",
+        "新增启动警告提示：当 `CLAUDE_CONFIG_DIR` 以 `~` 开头时发出提示，说明该路径不会被自动展开，从而导致每个项目各自创建独立的配置文件夹。",
+        "在 `/doctor` 与 `claude doctor` 中新增诊断警告：当 macOS 文件监控服务占用过多内存，或即使不加载启动文件时 Shell 仍启动缓慢时发出提示。",
+        "[Self-hosted runner] 新增日志警告：当检测到损坏的 `managed-mcp.json`、无效的托管设置、`settings.json` 中被忽略的 `mcpServers` 配置，以及宿主机 MCP 服务器启动失败或需要登录时输出警告。",
+        "[VSCode] 新增登录过期提醒：在登录凭据过期前的最后 3 天内显示警告，并提供重新登录的快捷链接。",
+        "[Claude Code on the web] 新增仓库权限警告：当为云端会话选择的 GitHub 仓库可能无法被你的 GitHub 账号访问或推送时发出提示。",
+        "[Claude Code on the web] 为部分此前必须连接 GitHub 才能继续的 Team 和 Enterprise 成员，在云端会话设置流程的 GitHub 连接步骤中新增 \"Skip for now\"（暂跳过）按钮。",
+        "[Claude Tag] 在 Slack 中新增思考强度控制：在提及 Claude 时附带 `!effort` 及强度等级（如 `!effort xhigh`），即可设定其在该话题线程中的投入深度。",
+        "[Claude Tag] 在访问包（access bundles）的允许域名配置中新增路径模式（path patterns）支持，方便管理员仅放行同一域名下的特定路径。"
+      ]
+    }
+  ]
+}

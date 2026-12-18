@@ -1,0 +1,347 @@
+{
+  "date": "2026-12-18",
+  "fetchedAt": "2026-12-18 08:01 CST",
+  "platforms": [
+    "AIbase 日报",
+    "36氪",
+    "Product Hunt",
+    "GitHub Trending",
+    "小红书",
+    "抖音",
+    "YouTube",
+    "X (Twitter)"
+  ],
+  "editorialLead": "今天全网 AI 圈呈现两大爆发主线：**一边是 Agent 工程彻底从野路子迈向“教科书与插件标准化”**（Anthropic 免费公开 20 篇 Agent 实践教科书、OpenAI 官方 `openai/plugins` 登顶 GitHub Trending 榜首、Google `gemini-api-cli` 用文件落盘省下 85.8% Token、国内抖音 TRAE 协作版限免引爆组队热潮）；**另一边是多模态与生态入口加速落地**（Meta Muse Video 2 原生 30 秒同步音视频屠榜、腾讯混元 Hy Image 3.5 两毛钱直出 2K 透明图、Anthropic 上线「使用 Claude 登录」、ElevenLabs 把音效配乐直接塞进 ChatGPT）。",
+  "topPick": {
+    "title": "《全部免费无付费墙！Anthropic 工程师公开 20 篇 AI Agent “教科书”：Token 省 98.7%，16 个 Claude 并行写编译器》",
+    "reason": "12 月 17 日刚刚引爆 X 平台（单帖 22.3 万+ 浏览、2,309 点赞），同日 YouTube 同主题深度解读 14 小时播放即破 4.96 万，且与今日 GitHub Trending 前三名（openai/plugins、mattpocock/skills、claude-code-best-practice）形成完美共振。无付费墙的官方 20 篇合集天然具备极高收藏转发率，今天出片最容易抢占第一波爆款流量。",
+    "sourceLabel": "X 平台 20 篇教科书完整目录",
+    "sourceUrl": "https://x.com/i/status/2133530353814192356"
+  },
+  "items": [
+    {
+      "order": 1,
+      "categoryKey": "feature",
+      "categoryName": "AI 新功能速递",
+      "title": "Meta 发布 Muse Video 2 与 Muse Image 2：30 秒原生同步音视频，横扫多项基准第一",
+      "difficulty": "🟡 低门槛配置",
+      "fact": "12 月 17 日，Meta 正式发布视频生成模型 **Muse Video 2** 与图像模型 **Muse Image 2**，经由 Meta Model API 与 Muse Code 开放。Muse Video 2 单次可生成 **4 至 30 秒、720p** 带同步对白与音效的视频（超出 Google Gemini Omni 1.2 Flash 单次 15 秒上限），支持文本、图像、视频、音频输入及自然语言局部改片与多片段角色一致拼接；在 Arena 三个视频榜全部第一、Artificial Analysis 六个视频榜拿下五个榜首，有声文生视频领先第二名逾 **50 个 Elo 分**（API 定价图像 `$0.01/张`、视频 `$0.08/秒`）。",
+      "audience": "AI 短片/漫剧创作者 / 短视频博主 / 广告视觉团队 / 海外 AI 工具测评号",
+      "painPoint": "以往 AI 视频大多只能出 5~15 秒无声片段，换镜头人物就变脸，配音与音效还得二次对齐，返工成本极高。",
+      "value": "“30 秒有声视频 + 多榜屠榜第一 + 支持自然语言改视频”，兼具硬核榜单背书与直观视听对比效果，极易做出高完播率实测视频。",
+      "titleSuggestions": [
+        "《多项榜单直接屠榜第一！Meta 突然发布 Muse Video 2：30 秒带同步音效对白太炸裂了》",
+        "《AI 视频卷到 30 秒原声直出了？实测 Meta Muse Video 2：不仅能生成，还能一句话改画面和音效！》"
+      ],
+      "hook": "当其他模型还在拼 10 秒无声画面时，Meta 昨晚悄悄把 30 秒带同步对白和音效的视频榜全屠了！",
+      "outline": "榜单成绩快报 → 3 大核心升级演示（30 秒同步音视频、自然语言局部改片、10 张参考图控角色一致） → API 性价比与竞品对比 → 行动号召（评论区交流使用场景）。",
+      "gettingStarted": "目前已通过 Meta Model API 与 Muse Code 开放接入，图像 $0.01/张、视频 $0.08/秒；国内创作者可先拆解官方 30 秒有声演示对比片段，重点测试多片段拼接与局部修改效果。",
+      "platformHeat": "AIbase 日报 12 月 17 日重磅头条；Arena 三个视频榜全第一、Artificial Analysis 五榜第一。",
+      "sources": [
+        {
+          "label": "AIbase 深度报道",
+          "url": "https://www.aibase.com/zh/news/32959"
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "categoryKey": "feature",
+      "categoryName": "AI 新功能速递",
+      "title": "Anthropic 推出「使用 Claude 登录」：AI 账号正式接管第三方应用身份入口",
+      "difficulty": "🟢 零代码小白即用",
+      "fact": "12 月 17 日，Anthropic 正式宣布推出 **「使用 Claude 登录」（Signing in with Claude）** 测试功能，覆盖 Free、Pro、Max、Ultra 与 Team 全部套餐。用户可直接用 Claude 账号一键注册或登录第三方网站、应用与插件，**首批已支持 22 款插件**，开发者可在 Claude 控制台创建应用接入（目前仅限创建账户与登录，暂不涉及授权支付或数据同步）。",
+      "audience": "AI 行业观察者 / 独立开发者 / 高频使用各类 AI 插件的效率用户",
+      "painPoint": "AI 生态小工具层出不穷，每试用一个工具都要重新注册账号、记密码、收验证码，体验割裂且转化流失率极高。",
+      "value": "从“使用 Google/Apple 登录”演进到“使用 Claude 登录”，标志着大模型厂商正式抢占 AI 时代的统一身份底座，非常适合做行业趋势解读。",
+      "titleSuggestions": [
+        "《继谷歌和苹果之后，Anthropic 推出“使用 Claude 登录”：大模型终于开始抢生态入口了！》",
+        "《以后登录网站不用输密码了？Claude 上线一键登录功能，首批支持 22 款插件！》"
+      ],
+      "hook": "登录网站用谷歌、用苹果你见多了，但今天 Anthropic 正式宣布：以后你可以直接“用 Claude 登录”第三方应用了！",
+      "outline": "新功能速览（首批 22 款插件） → 为什么 Anthropic 要做“登录入口”（从聊天框进化为应用分发底座） → 对独立开发者的机会 → 互动讨论（你最希望哪个 AI 账号能打通全网）。",
+      "gettingStarted": "所有 Claude 套餐用户（含免费版）均可体验；开发者可在 Claude 控制台创建应用，按官方指南为网站或插件添加 Claude 登录按钮。",
+      "platformHeat": "AIbase 日报 12 月 17 日热点排行第 2 位，引发开发者生态入口广泛讨论。",
+      "sources": [
+        {
+          "label": "AIbase 新闻详情",
+          "url": "https://www.aibase.com/zh/news/32963"
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "categoryKey": "feature",
+      "categoryName": "AI 新功能速递",
+      "title": "腾讯混元发布 Hy Image 3.5：综合能力提升超 30%，支持透明通道与视觉指代，2K 图 0.20 元",
+      "difficulty": "🟢 零代码小白即用",
+      "fact": "12 月 17 日，腾讯混元正式发布专业级可控生图模型 **混元图像 3.5（Hy Image 3.5）**，综合能力较 preview 版提升超 **30%**，2K 高清图定价低至 **0.20 元/张**。模型支持文生图与多轮一致的图生图（单次最多 5 张参考图），并新增 **透明生成（直出带 Alpha 通道素材）**、**组图生成** 与 **视觉指代（框选、涂抹、箭头直接圈定修改范围）** 三大设计刚需功能。",
+      "audience": "电商美工 / 自媒体封面设计师 / UI 设计师 / 游戏与文创创作者",
+      "painPoint": "普通 AI 生图带复杂背景抠图痛苦；想局部微调细节时，打字描述半天 AI 还是改错位置或把主体画崩。",
+      "value": "“框选涂抹箭头圈改图 + 直出透明 PNG 通道 + 两毛钱一张 2K 图”，精准命中电商与自媒体做图最高频刚需，国产直连门槛极低。",
+      "titleSuggestions": [
+        "《两毛钱一张 2K 大图！腾讯混元图像 3.5 正式发布：能圈选改图，还能直出透明 PNG 素材！》",
+        "《美工和博主有救了！实测刚刚发布的混元 Hy Image 3.5，这 3 个新功能简直为设计工作流而生》"
+      ],
+      "hook": "AI 做图最烦的“抠图难”和“局部改不动”，腾讯昨晚发布的混元图像 3.5 直接用两毛钱成本一次性解决了！",
+      "outline": "电商/做图痛点引入 → 混元 3.5 三大杀手锏演示（透明通道直出、视觉指代圈改、多图一致性） → 2K 仅 0.2 元性价比账单 → 实操上手入口指路（CTA）。",
+      "gettingStarted": "国内可通过腾讯云及混元官方渠道直接体验，建议重点实测“用箭头或涂抹圈选局部区域”做海报多轮连续修改（同期阿里云 HappyWan 也已上线 4K/4K HDR 模式）。",
+      "platformHeat": "AIbase 日报 12 月 17 日重点收录，腾讯内部数百名设计师 GSB 盲测结果显著领先。",
+      "sources": [
+        {
+          "label": "AIbase 新闻详情",
+          "url": "https://www.aibase.com/zh/news/32954"
+        },
+        {
+          "label": "阿里云 HappyWan 4K 同步资讯",
+          "url": "https://www.aibase.com/zh/news/32958"
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "categoryKey": "tool",
+      "categoryName": "新颖实用 AI 工具",
+      "title": "ElevenCreative MCP：在 ChatGPT 写代码时同步直出配乐、音效、角色配音与图像",
+      "difficulty": "🟢 零代码小白即用",
+      "fact": "12 月 17 日，AI 音频巨头 ElevenLabs 正式推出 **ElevenCreative MCP** 连接器，将音频与图像生成能力直接接入 **ChatGPT**。开发者在会话中编写应用或小游戏代码时，可同步生成游戏贴图、合成器配乐、跳跃/碰撞音效及角色配音；所有素材自动映射至可编辑画布 **Flow** 支持单轨微调重生成，且只需在应用目录登录 ElevenLabs 账号，**无需配置 API Key 或部署服务器**。",
+      "audience": "Vibe Coding 玩家 / 独立游戏开发者 / 交互网页创作者 / 自媒体演示博主",
+      "painPoint": "用 AI 一句话做出网页小游戏后，往往有画面没声音，还得跑去好几个外部工具分别找配乐、音效和贴图再手动拼接。",
+      "value": "“边写代码边把 BGM、音效、配音全配齐”，实测成片视听反差极大，30 秒展示一个从无声代码变声画俱全小游戏就能快速起量。",
+      "titleSuggestions": [
+        "《Vibe Coding 终于有声音了！ElevenLabs 把配乐、音效和配音直接塞进了 ChatGPT》",
+        "《不用配 API Key！接入这个官方 MCP 后，让 AI 写小游戏顺手把 BGM 和角色配音全包了》"
+      ],
+      "hook": "以前让 AI 写的小游戏总是哑巴页面？昨晚 ElevenLabs 出了一个神级 MCP，让 ChatGPT 边写代码边把背景音乐和游戏音效全生成了！",
+      "outline": "传统 AI 做游戏“哑巴缺素材”对比 → ElevenCreative MCP 免密连接演示 → 现场生成带贴图+配乐+音效的跑酷小游戏 → Flow 画布单独微调配乐节奏（CTA）。",
+      "gettingStarted": "直接在 ChatGPT 应用目录中找到 ElevenCreative 连接器并登录 ElevenLabs 账号即可使用，零代码零配置门槛。",
+      "platformHeat": "AIbase 日报 12 月 17 日 MCP 热门聚焦资讯。",
+      "sources": [
+        {
+          "label": "AIbase 新闻详情",
+          "url": "https://www.aibase.com/zh/news/32942"
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "categoryKey": "tool",
+      "categoryName": "新颖实用 AI 工具",
+      "title": "Tonen：登顶 Product Hunt 今日榜首的“网页与原型直接批注协作”工具",
+      "difficulty": "🟢 零代码小白即用",
+      "fact": "今日（12 月 18 日）空降 Product Hunt 榜单 **Rank #1** 的新品 **Tonen**，核心定位为“**Comments directly on your websites and prototypes**（直接在网站和交互原型上发表批注评论）”。在 AI 编程让“半小时做出网站原型”成为日常的背景下，它省去了截图、画红圈、发聊天软件的割裂流程，让产品经理、团队或客户直接在实时网页上定点留言协作。",
+      "audience": "Vibe Coding 建站接单者 / 独立开发者 / 产品经理 / UI 设计师",
+      "painPoint": "AI 做完网页很快，但给客户或同事验收改稿时，对方总是发一堆“那个按钮往右挪一点”的模糊文字，沟通内耗比开发还久。",
+      "value": "Product Hunt 今日冠军自带全球产品圈背书，精准解决“AI 做站快、对稿改稿慢”的刚需痛点，很适合做成建站效率神器推荐。",
+      "titleSuggestions": [
+        "《今日海外新品榜第一！AI 写完网站别再截图画红圈改稿了，试试直接在网页上批注的 Tonen》",
+        "《建站接单效率翻倍！刚登顶 Product Hunt 第一的这个小工具，治好了客户“模糊提需求”的毛病》"
+      ],
+      "hook": "AI 帮我们把做网站压缩到了 10 分钟，可为什么和客户对修改意见还是扯皮两小时？今天登顶海外榜第一的工具专治这个！",
+      "outline": "截图画红圈改稿的崩溃日常 → 介绍今日 PH #1 新品 Tonen → 演示如何发链接让客户直接在实时网页上定点留言 → 接单交付提效总结（CTA）。",
+      "gettingStarted": "通过 Product Hunt 主页即可直达产品官网体验，适合在 Vibe Coding 做出网页预览版后挂上做异步验收。",
+      "platformHeat": "Product Hunt 今日（12 月 18 日）新品总榜 **Rank #1**。",
+      "sources": [
+        {
+          "label": "Product Hunt - Tonen",
+          "url": "https://www.producthunt.com/products/tonen"
+        }
+      ]
+    },
+    {
+      "order": 6,
+      "categoryKey": "tool",
+      "categoryName": "新颖实用 AI 工具",
+      "title": "Peach：把上百个真实 iOS App 搬进浏览器，还能让 AI Agent 在旁边自动操作",
+      "difficulty": "🟡 低门槛配置",
+      "fact": "近期在 X 平台引发疯狂转发的浏览器端工具 **Peach**，直接将真实 **iOS 运行环境搬进了网页浏览器**。用户在网页里就能同屏运行 Telegram、Firefox、Expensify 等上百个真实 iOS App，无需购买一屋子实体 iPhone；同时页面左侧内嵌一组 **AI Agent 自动接管操作**，实现“云端多开 iOS 矩阵 + AI 自动点按执行”。",
+      "audience": "移动 App 自动化测试工程师 / 出海社媒运营团队 / AI GUI Agent 研究者",
+      "painPoint": "传统移动端自动化回归测试或海外多账号矩阵运营，需要购置大量真机搭建实体手机墙，硬件维护与人工点按成本高昂。",
+      "value": "“浏览器同屏跑几十个真 iOS + AI Agent 旁边干活”，画面视觉冲击力极强，X 单条中文演示直冲 25 万+ 浏览，极易引发猎奇与行业讨论。",
+      "titleSuggestions": [
+        "《不用买一屋子 iPhone 了！Peach 直接把上百个真实 iOS 搬进浏览器，还配了 AI Agent 自动操作》",
+        "《25 万人围观的赛博奇观：一屏幕跑几十个真实 iOS 应用，旁边 AI 自己替你点屏幕！》"
+      ],
+      "hook": "以前移动端批量测试要买一整墙真 iPhone 加人工轮班点，现在一个网页直接同屏开几十个真 iOS，旁边还有 AI 替你干活！",
+      "outline": "同屏几十个 iOS 窗口的震撼画面展示 → 拆解 Peach 核心模式（浏览器真 App + AI Agent 协同） → 合规应用场景盘点（QA 自动化测试、出海运营效率） → 行业变革思考（CTA）。",
+      "gettingStarted": "适合作为移动 GUI Agent 与云真机测试前沿案例拆解；实际落地时建议聚焦合规的自动化 QA 测试与个人效率流程。",
+      "platformHeat": "X 平台 @Eason__08 实拍演示视频收获 **25.6 万+ 浏览量、2,109 点赞**。",
+      "sources": [
+        {
+          "label": "X 平台演示原帖",
+          "url": "https://x.com/i/status/2133106080561660175"
+        }
+      ]
+    },
+    {
+      "order": 7,
+      "categoryKey": "tip",
+      "categoryName": "实用 AI 提效技巧",
+      "title": "Karpathy 70 分钟无 PPT 屏幕实操：顶级 1% 用户的“模型-上下文-工具-工作流”四层系统",
+      "difficulty": "🟢 零代码小白即用",
+      "fact": "OpenAI 联合创始人 Andrej Karpathy 近日直接开屏录制了 **70 分钟、零幻灯片** 的日常 AI 真实操作过程。与大众沉迷收集复杂 Prompt 和花哨插件不同，顶级 1% 用户的路径极其直接：**选对模型 → 喂对上下文（文件、语音、图像进出窗口的方式） → 接上 Python 解释器等工具 → 设好记忆与自定义工作流让系统自己运转**。",
+      "audience": "所有日常使用 ChatGPT/Claude/Gemini 的职场人、研究者与创作者",
+      "painPoint": "收藏夹里塞满几百条“神级提示词”，真干活时还是觉得 AI 答非所问、缺乏深度。",
+      "value": "AI 领域顶级大神亲自示范日常工作流，点破“差距从来不是模型多贵，而是你有没有搭好上下文 + 工具 + 工作流三层系统”，天然高收藏率。",
+      "titleSuggestions": [
+        "《70 分钟一张 PPT 都没有！看懂 Karpathy 每天怎么用 AI，我连夜删掉了收藏夹里 90% 的废话提示词》",
+        "《为什么同样开会员，大神能用出 10 倍差距？拆解顶级 1% 用户的“上下文 + 工具 + 工作流”系统》"
+      ],
+      "hook": "OpenAI 联合创始人直接把日常屏幕摊开录了 70 分钟——看完才发现，真正的高手根本不靠背复杂提示词！",
+      "outline": "普通人囤 Prompt 却用不好 AI 的误区 → 拆解 Karpathy 四步系统（选模型、喂上下文、接 Python 等工具、配记忆） → 普通人今天就能改的 3 个习惯 → 行动号召（收藏自查）。",
+      "gettingStarted": "下次让 AI 干活前，先花 1 分钟把原始参考资料、截图或数据文件完整塞进上下文，并主动要求其用 Python 解释器计算校验而非纯靠脑补。",
+      "platformHeat": "X 平台 @huxlab 拆解帖收获 **9.98 万+ 浏览量、1,052 点赞**。",
+      "sources": [
+        {
+          "label": "X 平台拆解原帖",
+          "url": "https://x.com/i/status/2133099976179990592"
+        }
+      ]
+    },
+    {
+      "order": 8,
+      "categoryKey": "tip",
+      "categoryName": "实用 AI 提效技巧",
+      "title": "别再追单款最强模型！高赞“四端分工工作流”：Grok Bot + Gemini + DeepSeek + Obsidian",
+      "difficulty": "🟢 零代码小白即用",
+      "fact": "抖音创作者「水球泡」分享的一套高赞多工具组合拳（**7,122 点赞**）：放弃只靠单款最强模型的思路，建立清晰分工——① **Grok Bot** 作为操作入口调度电脑执行任务，**Gemini** 专攻文档整理、内容分析与轻量代码；② **DeepSeek Harness** 作为国内网络下的过渡与排错工具，先把问题问清楚再回主流程；③ **Obsidian** 不堆网上搜来的杂乱资料，只沉淀个人经历、偏好与项目背景，按任务脱敏提供精准上下文。",
+      "audience": "国内多模型订阅用户 / 知识工作者 / 一人公司与自媒体博主",
+      "painPoint": "今天追新模型、明天换新工具，不仅会员费越交越多，每次切换还得重头自我介绍，还担心个人隐私全部裸奔。",
+      "value": "不制造模型焦虑，给出一张清晰的“操作调度 + 分析主力 + 国内排错 + 本地脱敏记忆库”分工图，非常容易让受众截图保存。",
+      "titleSuggestions": [
+        "《AI 会员别乱追新了！我只留这 4 个工具分工干活，比买十个顶配会员都好用》",
+        "《用好本地 Obsidian 当大脑！普通人最稳的一套 AI 组合拳：谁干执行、谁写文档、谁做排错一目了然》"
+      ],
+      "hook": "别再追“到底哪个模型跑分第一”了，真正的高手早就不用单一工具打天下，而是给它们排好了班！",
+      "outline": "追模型跑分的疲劳痛点 → 展示四端分工图（操作调度/文档分析/国内排错/本地记忆） → 重点强调 Obsidian 隐私脱敏喂法 → 评论区领取搭配清单（CTA）。",
+      "gettingStarted": "核心可复用动作是在本地用 Obsidian 维护好“个人背景、写作风格、当前项目”三份纯文本档案，每次干活只按需复制脱敏片段喂给对应 AI。",
+      "platformHeat": "抖音实操视频播客收获 **7,122 点赞**；同期小红书「苏穗Suki」《把人生喂给AI》收获 **1.8 万赞**。",
+      "sources": [
+        {
+          "label": "抖音实操原视频",
+          "url": "https://www.douyin.com/video/7709538457953094938"
+        }
+      ]
+    },
+    {
+      "order": 9,
+      "categoryKey": "tip",
+      "categoryName": "实用 AI 提效技巧",
+      "title": "别再白烧 15 倍 Token！3 张图分清 AI Workflow、AI Agent 与 Multi-Agent 选型铁律",
+      "difficulty": "🟡 低门槛配置",
+      "fact": "12 月 16 日 X 平台热传的架构对比指南指出，分不清这三种形态最高会多烧 **15 倍 Token**。① **AI Workflow**（固定步骤，如邮件分类、内容流水线）：可预测、最省钱、易测试；② **AI Agent**（给目标和工具自主试错循环，如编程与 Debug）：可应对未知路径，但消耗约 **4 倍**普通对话 Token；③ **Multi-Agent**（主控拆分子任务并行，如广域调研）：在 Anthropic 研究中比单 Agent 表现高 **90.2%**，但消耗高达 **15 倍** Token。真正高效的系统应当混合编排：**Workflow 控主干成本，只在关键节点嵌一个 Agent**。",
+      "audience": "搭建 Dify/n8n/Coze 工作流的开发者 / 企业 AI 负责人 / Agent 创业者",
+      "painPoint": "盲目迷信“多 Agent 虚拟公司”架构，简单任务也要让多个 Bot 互相对话交接，导致速度极慢、结果不稳定且 Token 费用暴涨。",
+      "value": "用“1 倍 vs 4 倍 vs 15 倍 Token”和“90.2% 提升”给出量化选型标准，把抽象的工程架构变成人人能听懂的省钱指南。",
+      "titleSuggestions": [
+        "《为什么你的 AI 工作流又慢又贵？分不清 Workflow 和 Agent，Token 直接多烧 15 倍！》",
+        "《别再无脑上多智能体了！3 分钟讲透 AI 自动化选型的黄金公式，省钱又稳》"
+      ],
+      "hook": "明明一个简单流程就能搞定的事，非要搞几个 Agent 互相开会，结果 Token 直接暴涨 15 倍——今天一分钟帮你彻底分清这三种架构！",
+      "outline": "Token 暴涨惨案引入 → 三档对比拆解（Workflow / Single Agent / Multi-Agent 的成本与适用场景） → 混合编排最佳实践 → 互动自查（CTA）。",
+      "gettingStarted": "设计自动化流前先判断步骤是否固定：凡是能写死步骤的流程一律用 Workflow，仅把开放式调研或复杂 Debug 环节交给单 Agent。",
+      "platformHeat": "X 平台 @undefinedKi 对比长推收获 **3.97 万+ 浏览量、693 点赞**。",
+      "sources": [
+        {
+          "label": "X 平台架构对比原帖",
+          "url": "https://x.com/i/status/2133211701289812243"
+        }
+      ]
+    },
+    {
+      "order": 10,
+      "categoryKey": "agent",
+      "categoryName": "AI 编程与 Agent 落地",
+      "title": "Anthropic 免费公开 20 篇 AI Agent “教科书”：Token 省 98.7%，16 个 Claude 并行写编译器",
+      "difficulty": "🔴 进阶开发 / 架构思维",
+      "fact": "12 月 17 日引爆 X 平台开发圈：Anthropic 自家工程师免费开放了整套包含 **20 篇指南的 AI Agent 官方“教科书”**，全程无付费墙。涵盖 **Patterns**（工作流 vs 自主循环、Context Engineering 压缩）、**Tools**（通过代码执行 MCP 将 Token 从 15 万降到 2 千，直降 **98.7%**；Agent Skills 渐进加载 `SKILL.md`）、**Harnesses**（长程状态交接与规划-构建-批评循环）、**Safety**（沙盒隔离与 93% 自动过审率）及 **At Scale**（**16 个 Claude 并行写出能启动 Linux 内核的 Rust C 编译器**）。YouTube 博主 Gary Chen 昨日同步发布的同主题解读 14 小时播放已破 **4.96 万**。",
+      "audience": "AI 工程师 / Claude Code 重度用户 / Agent 产品经理 / 技术知识博主",
+      "painPoint": "市面上零碎 Agent 教程质量参差不齐，一到生产环境就遭遇上下文爆仓、安全失控或成本失衡。",
+      "value": "Anthropic 官方工程团队亲自总结的 20 篇免费圣经，兼具极高权威性与工程含金量，天然是年底高收藏、高转发的爆款科普素材。",
+      "titleSuggestions": [
+        "《全部免费无付费墙！Anthropic 工程师悄悄放出 20 篇 AI Agent 终极教科书，看完少走一年弯路》",
+        "《Token 从 15 万直降到 2 千！拆解 Anthropic 官方 20 篇 Agent 圣经最核心的 3 个工程秘密》"
+      ],
+      "hook": "别再花钱买外面那些过时的 Agent 培训课了！Anthropic 自家工程师刚把压箱底的 20 篇实战教科书全部免费公开了！",
+      "outline": "20 篇免费资源震撼概览 → 必读 Top 3 精华拆解（Context Engineering、Code Execution with MCP 省 98.7% Token、Agent Skills 渐进披露） → 16 个 Claude 写编译器震撼案例 → 评论区领完整阅读路线图（CTA）。",
+      "gettingStarted": "建议按官方推荐起点，先精读《Building effective agents》《Context engineering》与《Code execution with MCP》三篇，即可直接指导当前项目的提示词与工具调用瘦身。",
+      "platformHeat": "X 平台 @mr_mofun 梳理长推收获 **22.3 万+ 浏览、2,309 点赞**；YouTube 同主题视频 14 小时破 **4.96 万次观看**。",
+      "sources": [
+        {
+          "label": "X 平台 20 篇教科书目录",
+          "url": "https://x.com/i/status/2133530353814192356"
+        },
+        {
+          "label": "YouTube 同主题深度解读",
+          "url": "https://www.youtube.com/watch?v=n_dhqjyCb-U"
+        }
+      ]
+    },
+    {
+      "order": 11,
+      "categoryKey": "agent",
+      "categoryName": "AI 编程与 Agent 落地",
+      "title": "Google 开源 `gemini-api-cli` + `gemini-skills`：给编程 Agent 装多模态外挂，省 85.8% Token",
+      "difficulty": "🟡 低门槛配置",
+      "fact": "12 月 16 日在 X 平台走红并推动 `google-gemini/gemini-skills` 登上今日 GitHub Trending 第 4 名的开源组合：**`gemini-api-cli`**（5,265 Stars，零依赖 Go 单文件）配合官方 **`gemini-skills`**（5,937 Stars）。接入后 Claude Code / Codex 等 Agent 可直接在终端调用 Nano Banana 生图改图、Veo 生视频、Lyria 配乐、多角色 TTS 及 PDF/YouTube 解析。因为素材直接落盘、终端仅输出路径，避免了 Base64 塞爆上下文，DeepMind 工程师实测**平均省 85.8% Token、跑完快近 2 倍**。此外 Google AI Studio 昨日还上线了 **Managed Agents** 托管 Linux 沙盒。",
+      "audience": "全栈独立开发者 / Claude Code & Codex 用户 / 自动化内容管线搭建者",
+      "painPoint": "让 Coding Agent 调用外部多模态能力时，往往要折腾常驻 MCP Server，还常因返回大段数据把上下文窗口撑爆。",
+      "value": "“零依赖 Go 单文件 + 省 85.8% Token + 快近 2 倍”，完美示范了用轻量 CLI + Skill 取代重型 MCP 的工程新范式。",
+      "titleSuggestions": [
+        "《实测省下 85.8% Token！Google 官方开源“多模态外挂”CLI，让你的编程 Agent 边写代码边做视频配乐》",
+        "《别再折腾重型 MCP 了？看看 Google 刚火的 gemini-api-cli + Skills，独立开发效率翻倍！》"
+      ],
+      "hook": "让你的 Claude Code 一边写网页代码、一边顺手把配图、配音和演示视频全做了，Token 竟然还省了 85.8%？",
+      "outline": "Agent 调多模态爆上下文痛点 → 拆解 `gemini-api-cli`（Go 单文件 + 文件落盘只吐路径 + 原生 `--dry-run`） → 搭配 Google AI Studio 最新 Managed Agents 沙盒玩法 → 安装上手演示（CTA）。",
+      "gettingStarted": "下载 Go 单文件配置 Gemini API Key 并装上官方 `gemini-skills` 即可在 Claude Code / Codex 中开箱调用，无需搭建常驻服务。",
+      "platformHeat": "X 平台 @ggboy16888 实测帖收获 **6.68 万+ 浏览、839 点赞**；`google-gemini/gemini-skills` 位列 GitHub Trending **Rank #4**（5,937 Stars）。",
+      "sources": [
+        {
+          "label": "X 平台实测拆解",
+          "url": "https://x.com/i/status/2133136299964104908"
+        },
+        {
+          "label": "GitHub - gemini-skills",
+          "url": "https://github.com/google-gemini/gemini-skills"
+        },
+        {
+          "label": "Google AI Studio Managed Agents",
+          "url": "https://x.com/i/status/2133673008145498177"
+        }
+      ]
+    },
+    {
+      "order": 12,
+      "categoryKey": "agent",
+      "categoryName": "AI 编程与 Agent 落地",
+      "title": "OpenAI 官方开源 `openai/plugins` 登顶 GitHub 榜首：Codex 插件化与 Skills 生态全面爆发",
+      "difficulty": "🟡 低门槛配置",
+      "fact": "今日（12 月 18 日）GitHub Trending 总榜 **Rank #1** 被 OpenAI 官方开源仓库 **`openai/plugins`** 强势拿下（单日暴涨 **+1,248 Stars**，累计 **11,217 Stars**）。该仓库首次系统化公开了 Codex 插件标准结构（`.codex-plugin/plugin.json`、`skills/`、`.mcp.json`、`agents/`、`hooks.json`），并内置 **Figma、Notion、Remotion、Google Slides、iOS/macOS/Web 应用构建**等富示例。同日 GitHub 总榜第 2、3 名亦被 `mattpocock/skills`（35 万+ Stars）与 `shanraisshan/claude-code-best-practice`（7.2 万+ Stars）包揽，抖音「TRAE 协作版」同步开启 7 天限免组队，标志着编程 Agent 全面进入插件化组装时代。",
+      "audience": "AI 编程工具开发者 / 独立全栈工程师 / 团队工程效能负责人",
+      "painPoint": "大家各自散落写着提示词和脚本，却缺乏大厂认可的统一插件封装规范，导致工作流难以跨项目和团队沉淀复用。",
+      "value": "GitHub Trending 今日前三名清一色被 Coding Agent 插件与 Skills 工程霸榜，结合国内抖音 TRAE 协作版热潮，极具行业风向标意义。",
+      "titleSuggestions": [
+        "《登顶 GitHub 榜首！OpenAI 官方开源 Codex 插件全家桶，Figma、Notion、Remotion 全部打通！》",
+        "《GitHub 今日前三名全被同一件事霸榜！从 openai/plugins 看懂 AI 编程插件化的终极标准》"
+      ],
+      "hook": "今天打开 GitHub 全球热榜直接看呆了——前三名清一色全是给 AI 编程工具装外挂的，第一名还是 OpenAI 亲自下场开源的！",
+      "outline": "GitHub Trending 前三名霸榜盛况 → 拆解 `openai/plugins` 标准目录结构（plugin.json + skills + mcp + hooks） → 演示 Figma / Remotion 等官方插件威力 → 国内玩家可同步体验 TRAE 协作版限免组队（CTA）。",
+      "gettingStarted": "直接拉取 `openai/plugins` 仓库，参考 `plugins/figma`、`plugins/remotion` 或 `plugins/build-web-apps` 目录结构即可打包自己的标准插件；国内用户亦可体验 12 月 14–20 日限免的 TRAE 协作版。",
+      "platformHeat": "GitHub Trending 今日总榜 **Rank #1**（`openai/plugins`，+1,248 Stars）、**Rank #2**（`mattpocock/skills`，+1,347 Stars）、**Rank #3**（`shanraisshan/claude-code-best-practice`，+1,265 Stars）；抖音 TRAE 协作版多条视频获 **2.3 万~4 万赞**。",
+      "sources": [
+        {
+          "label": "GitHub - openai/plugins",
+          "url": "https://github.com/openai/plugins"
+        },
+        {
+          "label": "GitHub - claude-code-best-practice",
+          "url": "https://github.com/shanraisshan/claude-code-best-practice"
+        },
+        {
+          "label": "抖音 TRAE 协作版爆款实测",
+          "url": "https://www.douyin.com/video/7719840942514397818"
+        }
+      ]
+    }
+  ]
+}

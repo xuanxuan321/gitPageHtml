@@ -1,0 +1,130 @@
+{
+  "date": "2026-12-18",
+  "generatedAt": "2026-12-18 08:02 CST",
+  "streams": [
+    {
+      "key": "following",
+      "title": "Following 关注流精选",
+      "totalScanned": 58,
+      "timeSpan": "2026-12-17 01:43 UTC ~ 23:57 UTC（北京时间 12-17 09:43 ~ 12-18 07:57）",
+      "overviewIntro": "今日关注流以 **Claude Code 长会话工程化与 Anthropic 科研多智能体突破** 为核心，同时穿插 OpenAI、Google 与 xAI 的产品与开发工具更新：",
+      "themes": [
+        {
+          "title": "Claude Code 与 Codex 工程实践升级",
+          "detail": "Anthropic 发布长文《Rethinking Claude Code best practices》（把最佳实践从“写提示词”转向“配置仓库与检查环境”）、揭秘团队内部如何使用临时与活体 Artifacts 管理假设验证和评审队列，并推出桌面端“任务执行中实时回复消息”不中断流程；`@dotey` 系统总结了从长会话沉淀可复用 Skill 与建立基准的四步闭环；`Codex CLI 0.179.0` 则上线快捷键隐藏双侧栏保草稿（`Ctrl+X` 后按 `o`）、选择模式 Vim 移动及置顶云端任务。"
+        },
+        {
+          "title": "Anthropic 分子生物学猜想与 Model 7 线索",
+          "detail": "Anthropic 宣布用数千个 Claude Agent（前期 Model 4、后期切至 Model 7）分析 6010 亿个 DNA 碱基，采取“自由探索 Agent + 专门挑刺过滤 Agent”双层机制产出了 270 个高质量生物学猜想（如细菌第 23 种遗传编码氨基酸、鲨鱼新嗅觉受体、真核演化过渡分支等），并提供最高 1 亿美元外部实验资助；内部还让 Claude 生成讲解视频帮助研究员理解异常基因机制。"
+        },
+        {
+          "title": "GPT-6.3 Astra 多模态/物理世界展示与企业授权",
+          "detail": "`@OpenAIDevs` 集中转发 GPT-6.3 Astra 案例（浏览器大气物理龙卷风模拟、14 小时零基础搭 Unreal Engine 5.9 游戏、人类全身建模、双机械臂画圣诞树），`@dotey` 展示照片转 Blender 建模再 3D 打印配钥匙；此外 OpenAI 为 ChatGPT/dots/Codex 推出 20+ 插件（含 Slack、Notion、Figma）企业托管自动授权，联合 Replit 在 Cloud Agent 上线漏洞扫描与验证，并引入 Exa 插件与 ATLAS 网页检索基准。"
+        },
+        {
+          "title": "大模型消费端语音/Agent 生态与行业洞察",
+          "detail": "Claude 桌面端推出全局跨应用语音输入 Quick Write（支持 60 种语言听写及移动端双语实时口译）和企业零数据留存（ZDR）公测；Gemini Agent 展示邮件找临期额度、日历/照片/Drive 联动等 8 大生活场景，NotebookLM 新增 Immersive Audio；xAI 发布 Grok Build for Android（手机接管云端常驻 Agent）与 150+ Grok Bot 连接器；行业侧则有《金融时报》披露 Sergey Brin 介入谷歌 TPU 分配致 Gemini 三位核心负责人相继离职，以及 `@dotey` 整理的张涛北大 Manus 演讲完整文字稿。"
+        }
+      ],
+      "picks": [
+        {
+          "handle": "@ClaudeDevs",
+          "title": "Rethinking Claude Code best practices：从调提示词转向搭仓库与验证约束",
+          "url": "https://x.com/ClaudeDevs/status/2133677663692947473",
+          "summary": "Claude Code 官方发布深度长文（claude.dev/blog），指出随着模型能力增强与会话时长拉长，最佳实践重心已从“Prompt 技巧”迁移到“仓库与环境配置（setup）”，重点讲解如何设置更安全的长时会话边界、防止任务跑偏并确保最终代码通过自动化校验。",
+          "reason": "直接命中你当前深耕的 Harness Engineering 与 Claude Code 工程约束体系，是从“提示词玄学”迈向“可验证执行环境”的一手官方参考。"
+        },
+        {
+          "handle": "@dotey",
+          "title": "如何把长会话的隐含经验沉淀为可复用的 Skill（4 步闭环）",
+          "url": "https://x.com/dotey/status/2133377437467554103",
+          "summary": "针对“长会话效果好但新会话只读 Skill 就退化”的痛点，给出四步法：1）在长会话结尾强约束模型产出“陌生新会话只读即可复现”的 Skill；2）整理输入素材与输出结果为基准（Benchmark）；3）在新会话用同输入对照基准持续调优；4）必要时引用原长会话记录对齐隐含边界。",
+          "reason": "完美对应你的 Compound Engineering（计划→执行→审查→沉淀）方法论，也直接能解决日常封装视频/开发 Skill 的复用衰减问题。"
+        },
+        {
+          "handle": "@ClaudeDevs",
+          "title": "Claude Code 团队内部实战：用 Artifacts 管假设、决策与自更新评审队列",
+          "url": "https://x.com/ClaudeDevs/status/2133640119160598638",
+          "summary": "Anthropic 团队分享内部如何区分使用短期临时 Artifacts 与长期活体 Artifacts——用于测试工程假设、敲定设计方案、跟踪实时 KPI，甚至维护一个会自动更新的 Review Queue，并给出保留或丢弃 Artifact 的判断标准。",
+          "reason": "有助于你清晰界定 Skill、MCP 与 Artifacts 的协作边界，也能为你关注的代码审查/看板工作流提供可落地的内部工程范式。"
+        },
+        {
+          "handle": "@dotey",
+          "title": "Anthropic“自由探索 + 挑刺过滤”科研多智能体架构解析",
+          "url": "https://x.com/dotey/status/2133701472441237612",
+          "summary": "拆解《Inside Anthropic》最新播客：生物学团队撤掉定向指令，让大批智能体 24 小时巡查原始测序光学信号与公开基因库，再另派“挑刺 Agent”检索反驳并按 1–5 分双维度打分筛出数百个猜想；当人类研究员看不懂异常基因机制时，直接让 Claude 生成讲解视频帮助理解。",
+          "reason": "极佳的多智能体编排样本（探索与对抗质检分离 + 人在回路验证），同时“AI 批量产猜想、卡点落回物理实验室”也是非常抓人的自媒体深度选题。"
+        },
+        {
+          "handle": "@Codex_Changelog",
+          "title": "Codex CLI 0.179.0 发布：专注交互、Vim 模式与云任务置顶",
+          "url": "https://x.com/Codex_Changelog/status/2133699684711751878",
+          "summary": "Codex CLI 更新至 0.179.0：新增 `Ctrl+X` 后按 `o` 一键隐藏双侧栏且保留草稿，支持在选中模式下使用 Vim 光标移动复制并按 `Enter` 打开链接，以及在 Agents 总览页置顶 Cloud 任务。",
+          "reason": "紧贴你日常主力使用的 Codex 开发工具链，云任务置顶与专注模式对多任务并行开发体验有直接提升。"
+        }
+      ]
+    },
+    {
+      "key": "foryou",
+      "title": "For You 算法流精选",
+      "totalScanned": 59,
+      "timeSpan": "2026-12-17 00:45 UTC ~ 23:57 UTC（北京时间 12-17 08:45 ~ 12-18 07:57）",
+      "overviewIntro": "算法流除重合覆盖 Claude Code 新文章/桌面端更新、Codex CLI 0.179.0、Grok Build Android 与 Claude Conjectures 外，还补充了前端浏览器新特性、AI 产品交互反思及中文创作者的一线工具实测：",
+      "themes": [
+        {
+          "title": "前端底层与开源本地工具",
+          "detail": "Chrome 开发者账号详解 Chrome 150 原生乱序 HTML 流式渲染（`<template for>` 零 JS 补全慢查询内容）；`@GitHub_Daily` 推荐两款实用开源工具——纯浏览器本地运行 852 个工具的 `InBrowserApp`（支持 CAJ 转 PDF、离线语音转字幕及自部署）与 Rust 引擎 Safari 广告拦截器 `wBlock`。"
+        },
+        {
+          "title": "AI 开发工具链与端侧/垂直模型",
+          "detail": "Claude Code 桌面端上线任务运行中随时答复不中断；Google 发布开源轻量生物医学多模态嵌入模型 `EmbeddingGemma for Biomedicine`（端侧 <200MB、8192 上下文）；OpenAI 推出团队插件托管授权；`@berryxia` 分享用 Codex + Claude 20 分钟手搓 Oura Ring 5 Mac App 的实战。"
+        },
+        {
+          "title": "AI 产品交互反思与自媒体/建站实测",
+          "detail": "`@dustADD` 拆解 3.7 万书签总结“单屏执行卡”规范以替代低效聊天框；`@servasyy_ai` 用 popost 复刻滑板追拍视频节奏并客观指出动作冲劲减半的问题；`@skirano` 与 `@zarazhangrui` 聚焦摆脱千篇一律的“saaslop”AI 建站模板感（Juice / Pomelo）；`Littlebird v2` 演示基于屏幕与会议上下文的主动审批 Feed。"
+        },
+        {
+          "title": "泛科技与体育/时政信息流噪音",
+          "detail": "算法流中包含较高比例的非 AI 内容，如苹果中国收紧 Apple ID 切区 90 天冷却规则、SpaceX Booster 24 转运与轨道算力预测讨论，以及英超/西甲/NBA/板球/BBC/Reuters 等大众体育与国际时政推文。"
+        }
+      ],
+      "picks": [
+        {
+          "handle": "@ChromiumDev",
+          "title": "Chrome 150 原生乱序 HTML 流式渲染：零 JS 用 `<template for>` 补全慢区块",
+          "url": "https://x.com/ChromiumDev/status/2133581717835296842",
+          "summary": "介绍 Chrome 150 支持的 Out-of-order HTML streaming：服务器可立即下发首屏 Hero 与骨架布局，在动态内容位置放入处理指令占位符，随后在同一条 HTML 响应流中用原生 `<template for>` 属性将慢速数据库查询或大型菜单无缝填回，无需客户端 JS（旧浏览器可用 polyfill 兜底）。",
+          "reason": "与你的 9 年前端架构背景及 Next.js App Router 流式渲染高度契合，是值得追踪的下一代 Web 标准级 SSR 能力。"
+        },
+        {
+          "handle": "@ClaudeDevs",
+          "title": "Claude Code 桌面端支持任务执行中实时答复，不打断 Agent 运行",
+          "url": "https://x.com/ClaudeDevs/status/2133656801111679125",
+          "summary": "Claude Code 桌面应用开始推送新特性：当 Agent 正在执行长任务时，用户可以直接发消息询问进度或追加需求，Claude 会快速响应而不会中断或打乱当前后台任务流。",
+          "reason": "切中长时自主会话中的 Human-in-the-Loop 交互痛点——不用等任务跑完或粗暴中断即可随时查岗和纠偏。"
+        },
+        {
+          "handle": "@dustADD",
+          "title": "跳出“默认聊天框”陷阱：3.7 万书签总结的《单屏执行卡产品验收卡》",
+          "url": "https://x.com/dustADD/status/2133692158561407378",
+          "summary": "反思多数 AI 工具习惯套壳聊天框导致每次都要重贴上下文、人工筛废话的低效现状，基于对 3.7 万书签高赞案例的拆解，提炼出包含输入降噪、估算标注、二次复做、成本护栏与隐私边界的《单屏执行卡产品验收卡》。",
+          "reason": "同时契合你对 OA AI Chat 模块 UX/护栏的打磨，以及自媒体账号“拆解 AI 产品设计本质与成本边界”的硬核内容方向。"
+        },
+        {
+          "handle": "@GitHub_Daily",
+          "title": "InBrowserApp：852 个常用与开发小工具纯本地浏览器运行，开源可自部署",
+          "url": "https://x.com/GitHub_Daily/status/2133411934372581636",
+          "summary": "开源项目 InBrowserApp 将 852 个日常与开发工具（图片、开发、文档、PDF、3D/CAD、音视频及 CAJ 转 PDF、浏览器离线语音转字幕等）全搬进本地浏览器运行，文件不上传服务器、无广告限流，支持简体中文、PWA 离线安装及源码自部署。",
+          "reason": "零门槛小白即可上手且能解决隐私与广告痛点，非常适合作为“免费开源效率神器”类直观教程推给普通受众，开发者也可自部署。"
+        },
+        {
+          "handle": "@servasyy_ai",
+          "title": "popost AI 视频节奏复刻实测：成功改写一镜到底，也诚实复盘瑕疵",
+          "url": "https://x.com/servasyy_ai/status/2133528280536154211",
+          "summary": "作者用 popost 拆解一段 30 秒滑板追拍的运镜推进节奏，将其改写为“小孩背胶片盒给云上电影宫送片”的一镜到底童话短片；同时没有盲目吹捧，明确指出因镜头一直稳稳跟在背后缺乏原片的低机位甩动，导致“冲劲平了半拍”，并给出多抽或分段拼接的实操建议。",
+          "reason": "既有强视觉反差的 AI 视频落地案例，又具备“不吹牛、诚实挑刺边界并给复现方案”的风格，完全符合你 AI 自媒体的内容调性。"
+        }
+      ]
+    }
+  ]
+}
