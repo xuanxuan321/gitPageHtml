@@ -1,0 +1,63 @@
+{
+  "date": "2026-12-19",
+  "checkedAt": "2026-12-19 08:03 CST",
+  "filterNote": "仅关注新功能，已过滤 Bug 修复与常规优化增强",
+  "tools": [
+    {
+      "key": "antigravity-2",
+      "name": "Antigravity 2.0",
+      "from": "2.41.2",
+      "to": "2.42.0",
+      "features": [
+        "[2026-12-18 Model launch] 全新模型 **Gemini Helium** 正式上线（覆盖所有套餐，含 Gemini for business 账号）：提供 Low、Medium、High（默认）与 Extra 四档思考深度，具备更快的聚焦执行速度、升级的并行子代理性能及 Orchestrator 执行器支持。",
+        "[v2.42.0] 设置界面重设为 **Preferences**、**Agent** 与 **System** 三大分区，新增独立的 **Voice** 与 **Permissions** 设置页，并将桌面端控制整合至 **General**。",
+        "[v2.42.0] 内置浏览器元素选择器新增 **Add to Chat** 功能：选中页面元素后，除留下页面批注外，还可直接将其上下文发送至对话输入框。",
+        "[v2.42.0] 全屏灯箱及侧边栏文件/产物预览中的图片新增以光标为锚点的触控板双指捏合缩放、放大后双指滚轮平移以及键盘缩放控制。",
+        "[v2.42.0] 对话中引用的定时自动化任务（Scheduled automations）新增交互式卡片展示，显示调度计划、时区与模型，提供直达详情页的链接，并为已禁用的本地任务提供内联 **Enable** 按钮。",
+        "[v2.42.0] 当 MCP 工具暂停请求确认或输入时，新增可展开的 **Show tool arguments** 面板，支持在响应前查看其调用参数。",
+        "[v2.42.0] 企业级 LLM 网关（Enterprise LLM Gateways）新增从网关模型目录中选择 Orchestrator 规划器（planner）与执行器（executor）模型的支持。",
+        "[v2.42.0] Marketplace 中的 **Gemini API** 插件新增对 `Lyria 4`、`Gemini Transcribe 1` 与 `Gemini Decision 2` 的支持。",
+        "[v2.42.0] Marketplace 新增 16 个合作伙伴插件：Algolia DocSearch、AI Puffer、Braintrust、comethru、Designkit、GC AI、Graphify、Learnosity Build Aide、Matrixify、Remote Desktop Commander、Solve Intelligence (US)、Subframe、Tiiny Host、Tolstoy、Tripo 3D 与 Wixel。"
+      ]
+    },
+    {
+      "key": "antigravity-cli",
+      "name": "Antigravity CLI",
+      "from": "1.5.30",
+      "to": "1.5.30",
+      "note": "暂无新版本发布（当前最新仍为 v1.5.30；页面顶部同步公布了 2026-12-18 Gemini Helium 模型上线）。",
+      "features": []
+    },
+    {
+      "key": "openai-ecosystem",
+      "name": "OpenAI 生态",
+      "from": "2026-12-17",
+      "to": "2026-12-17",
+      "note": "暂无新版本或新日志发布（当前最新日志日期仍为 2026-12-17）。",
+      "features": []
+    },
+    {
+      "key": "claude-code",
+      "name": "Claude Code",
+      "from": "v2.1.352",
+      "to": "v2.1.353",
+      "features": [
+        "来自 MCP 服务器的技能（Skills）支持现已正式全面开放（GA）。",
+        "为 `claude -p --output-format json` 新增 `earlier_results` 字段，用于在后台工作触发新一轮对话时返回此前轮次的回答。",
+        "新增 `ctrl+x d` 快捷键，用于拒绝被拦截的站点或命令并继续执行下一条提示词。",
+        "在 Ghostty 与 kitty 终端的全屏对话记录模式中新增图片缩略图（第三方提供方除外）：支持点击放大查看，或设置 `CLAUDE_CODE_IMAGE_THUMBNAILS=0` 关闭。",
+        "在全屏模式下新增鼠标悬停链接时显示目标地址的工具提示（tooltip，第三方提供方除外）。",
+        "在 Ghostty、kitty 与 foot 终端的全屏模式下，鼠标悬停按钮与链接时新增手形指针光标（第三方提供方除外）。",
+        "新增 **Claude Opus 4.1** 退役提醒：该模型将于 2027 年 1 月 8 日在 Bedrock 退役（已于 2026 年 9 月 14 日在 Vertex 退役），并提示可使用 `/model` 切换模型。",
+        "在 `claude doctor` 中新增 **Claude in Chrome** 检查项，当组织策略禁用该功能时予以展示并标明对应的策略配置键名。",
+        "在 macOS 和 Linux 上为 `claude doctor` 新增诊断警告：当个人配置中存在 Windows 风格的沙箱路径，或托管配置设置了 `sandbox.enabled: false` 覆盖关闭个人沙箱配置时发出提示。",
+        "[Mods] 为 `$.mcp.call` 新增 `{ asApp: true }` 选项，用于调用标记为仅限应用内可见（`_meta.ui.visibility: [\"app\"]`）且对模型隐藏的 MCP 工具。",
+        "[Self-hosted runner] 新增通过 `claude self-hosted-agent-proxy` 在自托管环境中支持 Claude Tag 配置的功能（Linux 公测版）。",
+        "[Self-hosted runner] 新增 `--hide-token-from-sandbox` 参数（不支持 Windows），为 Bash 沙箱中的命令提供会话令牌的占位替代值。",
+        "[VSCode] 新增 `/plugin install <plugin>@<marketplace>` 与 `/plugin install <plugin> --marketplace <source>` 命令，可直接打开对应插件的安装步骤。",
+        "[Claude Code on the web] 为云端环境初始化脚本新增 `with-network-secrets` 命令前缀，置于命令前即可使用环境的网络密钥（例如访问企业私有软件源）。",
+        "[Code Review] 在 Code Review 管理员设置的费用 CSV 导出中新增 \"Pull request\" 选项：按所选日期范围内的每个 Pull Request 生成一行记录，包含其审查次数与费用。"
+      ]
+    }
+  ]
+}
