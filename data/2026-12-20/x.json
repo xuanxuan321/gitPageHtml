@@ -1,0 +1,126 @@
+{
+  "date": "2026-12-20",
+  "generatedAt": "2026-12-20 08:03 CST",
+  "streams": [
+    {
+      "key": "following",
+      "title": "Following 关注流精选",
+      "totalScanned": 60,
+      "timeSpan": "2026-12-19 00:31 UTC ~ 23:08 UTC（北京时间 12-19 08:31 ~ 12-20 07:08）",
+      "overviewIntro": "今日关注流由 Anthropic 安全策略收紧、Claude Code / Antigravity 编排实践及各大厂桌面与视频 Agent 工具集中亮相主导：",
+      "themes": [
+        {
+          "title": "Claude Code 与 Harness 工程实践",
+          "detail": "@dotey 梳理 Lydia Hallie 的 Claude Code 长会话指南，强调把硬性规则从 `CLAUDE.md` 口头提示词移入 `settings.json`、沙箱、Hooks 与 CI；@MinLiBuilds 转发 Ante（15MB）/ Pi / DSH 四组 Harness 同台实测，显示控制上下文规模比单纯追求缓存命中率更能压低总成本；@poteto 分享用 TLA+、Lean 与 UI 测试做高强度代码验证的思路。"
+        },
+        {
+          "title": "Antigravity / Gemini 生态更新",
+          "detail": "Antigravity 推出 `/theme` 自定义主题与动态壁纸功能，并上线 Orchestrator 双向编排模式（Carbon 规划验收 + Gemini 4 Hydrogen 执行改码，Terminal-Bench 4.1 平均节省 24% 配额、提速 19%）；Gemini Helium 同步面向全球 Web、桌面与移动端推送。"
+        },
+        {
+          "title": "OpenAI / Codex 与 Anthropic 动向",
+          "detail": "ChatGPT Skydive 正式登陆 Windows 桌面端，Plus 与 Business Standard 用户在 1 月 2 日前每周可免费体验 1 小时；Codex 上线主播模式（Streamer Mode），OpenAI 内部视频协作剪辑工具 `Cutroom` 公开；Anthropic 联合创始人 Sam McCandlish 宣布自下一代 Opus 起拦截大模型预训练研究，将公开版研发能力限制在 Opus 5.5 附近。"
+        },
+        {
+          "title": "Agent 实操避坑与社区讨论",
+          "detail": "Orca 在 GitHub Star 超过 VS Code 引发关注；`GPT-6.3 Astra` 驱动的浏览器 3D 游戏与交互作品密集刷屏，但也引出 @trq212 与 @zeeg 对“真正赚钱的项目不会发 X 炫耀”的讨论；另有微信升级随机马赛克算法应对 GPT-6.3 Astra 破解，以及用远程桌面或虚拟机绕过 Computer Use 操作微信闪退风控的实测。"
+        }
+      ],
+      "picks": [
+        {
+          "handle": "@dotey",
+          "title": "Claude Code 长会话协作：从提示词转向护栏与自动验收",
+          "url": "https://x.com/dotey/status/2134211770386407852",
+          "summary": "整理自 Lydia Hallie 的演讲：将硬性约束从 `CLAUDE.md` 移入 `settings.json`、系统沙箱、Hooks 与 CI；按操作可逆性划分 Auto mode 权限；写码前先让 AI 编写验收测试与 `verify Skill` 并锁定测试目录，再用全新会话配合 `REVIEW.md` 审校，同时以主会话总管拆分并行云端任务。",
+          "reason": "与你研究的 Harness Engineering、Compound Engineering（计划→执行→审查→沉淀）及 `CLAUDE.md` / Hooks / 沙箱权限体系完全同频，可直接用于加固工作流。"
+        },
+        {
+          "handle": "@dotey",
+          "title": "Antigravity Orchestrator 双向编排模式与配额实测",
+          "url": "https://x.com/dotey/status/2134109507827511644",
+          "summary": "拆解 Antigravity 新编排架构：Carbon 在只读阶段探索依赖并制定带重规划触发条件的计划，Gemini 4 Hydrogen 负责改码与跑测并在受阻时交还控制权；也可手动用 Gemini 4 Neon 委派 Helium 子代理。Terminal-Bench 4.1 实测接近 Carbon 成功率，平均减少 24% 配额消耗、提速 19%。",
+          "reason": "高推理规划加轻量高速执行的双向交接模式，为你设计多模型 Agent 编排与控制推理成本提供了现成参照。"
+        },
+        {
+          "handle": "@MinLiBuilds",
+          "title": "四套 Agent Harness 同台实测：15MB 工具反超低成本",
+          "url": "https://x.com/MinLiBuilds/status/2134289038203048300",
+          "summary": "引用 @aehyok 在 `GPT-6.3-Astra (medium)` + `no-skills` 条件下的 4 项私有任务横评：Ante（下载 15MB、峰值内存 28.2MB）虽缓存命中率最低（90.19%），但靠严控上下文体积拿下最低输入/输出 Token 与最低总成本（$3.50），打破“唯缓存命中率论”。",
+          "reason": "用同模型同推理等级的对照实验拆解不同 Harness 的真实开销差异，适合你评估编程工具底层效率，也是不错的对比科普选题。"
+        },
+        {
+          "handle": "@dotey",
+          "title": "OpenAI 内部视频协作 Agent 工具 Cutroom 拆解与原型复刻",
+          "url": "https://x.com/dotey/status/2134194673623224419",
+          "summary": "介绍 OpenAI 开发者体验团队自研的视频剪辑协作流：多人直接在画面时间轴圈注讨论，状态切至“反馈就绪”才触发后台 Codex 沿原工程改稿；所有版本挂同一链接，侧栏提供备选小样给人类拍板。@dotey 还用 GPT-6.3 Astra 现场复刻了交互原型。",
+          "reason": "既展示了“人工共识决策+Agent 后台接管改稿”的优质 HITL 架构，也包含“用 AI 复刻演示原型”的自媒体实战与工作流启发。"
+        },
+        {
+          "handle": "@dotey",
+          "title": "Anthropic 封锁大模型预训练研究：边界划分与“非偷降智”回应",
+          "url": "https://x.com/dotey/status/2134132627342868947",
+          "summary": "Sam McCandlish 宣布下一代 Opus 起将显式拦截预训练数据、分词器、架构、优化器与扩展规律五类研究（命中后自动回退旧模型），压制“算力倍增器”外溢；普通编程与金融、推荐等非大模型机器学习不受影响，并回应了 Fable 5 曾误设静默削弱的历史问题。",
+          "reason": "准确划清了 Claude 政策收紧的实际受影响边界，帮你判断 Claude Code 日常开发是否受波及，也适合做成消除焦虑的信息差解读。"
+        }
+      ]
+    },
+    {
+      "key": "foryou",
+      "title": "For You 算法流精选",
+      "totalScanned": 50,
+      "timeSpan": "2026-12-19 01:16 UTC ~ 23:35 UTC（北京时间 12-19 09:16 ~ 12-20 07:35）",
+      "overviewIntro": "除同步反映 Antigravity 自定义主题、Skydive 登陆 Windows 及 GPT-6.3 Astra 热点外，算法流涌现出大量面向 Agent 基础设施重写、前端流式 UI 编译及一线团队防过度工程化的深度复盘：",
+      "themes": [
+        {
+          "title": "Agent 基础设施与原生渲染栈",
+          "detail": "@shao__meng 深度长文拆解 ChatGPT `Intelligent UI`，展示以类 MDX 语法、客户端隔离沙箱与流式编译器实现原生交互界面；@wfg8888 推荐专为 AI Agent 重写的 1.7MB 纯 Rust 3D 引擎 Sculta（24,000+ Star），用语义选面与毫秒级四视图预览大幅压低 Token；@tuturetom 宣布开源全栈 AI 影视工作台 OpenDesign TV。"
+        },
+        {
+          "title": "云端开发算力与实用自动化",
+          "detail": "Grok Build（Cursor）推出内置 M4 Pro + 20GB 内存与 Xcode/模拟器的云端 macOS Agent，引发与本地 Mac mini 性价比对比及 Grok 4.7 模型体验吐槽；@0xtutututu 分享用 Antigravity 全自动在 GCP 搭建低成本多节点代理与随身 WiFi 方案。"
+        },
+        {
+          "title": "一线多 Agent 实战与理性去魅",
+          "detail": "@sunyuzheng 记录 Orca 五人团队用 100 个 AI 并行开发的一线经验（缩减盲评、聚焦机械流程）；@RealHanyaHu 质疑接通 28.3K Star 剪辑软件 Concat 的 MCP 维护脆弱性；@zeeg 与 @trq212 探讨 LLM 玩具软件泛滥；另有 Claude 桌面端 Quick Write 跨应用语音速写及多州联合起诉 AI 巨头要求第三方安全审查。"
+        }
+      ],
+      "picks": [
+        {
+          "handle": "@shao__meng",
+          "title": "ChatGPT Intelligent UI 架构深析：类 MDX 与三层流式编译栈",
+          "url": "https://x.com/shao__meng/status/2134095595023520157",
+          "summary": "系统拆解 OpenAI 如何放弃内联 HTML 和僵化预置卡片，改用模型最熟悉的 Markdown + JSX + JS 原语（`box`/`text`/`useState`），配合服务端标签补全与并行取图、客户端隔离沙箱（流式刷新期间保活组件状态）及平台原生渲染，并用多 Codex 并行优化将服务端新增 CPU 开销压回低个位数。",
+          "reason": "直击前端交互、流式状态保持、沙箱安全与 Generative UI 架构边界，对你的 Next.js + Vercel AI SDK Chat 模块迭代极具工程参考价值。"
+        },
+        {
+          "handle": "@wfg8888",
+          "title": "Sculta：专为 AI Agent 重写的 1.7MB Rust 3D 引擎（24000+ Star）",
+          "url": "https://x.com/wfg8888/status/2134276313154285740",
+          "summary": "针对 AI 调 Blender 体积大、边面编号易错的痛点，纯 Rust 编写的 Sculta 无界面仅 1.7MB，采用管道语法与语义选边面并支持布尔自动回滚，自带无显卡 2.8ms 四视图预览供 AI 视觉返工，12 款模型实测输出 Token 减少约 71%、通过率达 95.5%，可通过 MCP 接入 Claude Code / Codex / Cursor。",
+          "reason": "Star 数（24,000+）远超你的千星门槛，且完整体现了“为 Agent 重新设计工具接口与毫秒级视觉闭环”的 Harness 思想，效果直观极适合科普演示。"
+        },
+        {
+          "handle": "@sunyuzheng",
+          "title": "Orca 五人团队实战复盘：并行 AI 从 400 缩到 100 的取舍",
+          "url": "https://x.com/sunyuzheng/status/2134418570889351257",
+          "summary": "还原 Orca CEO @JinjingLiang 直播干货：模型变强后日常写码只需单模型，仅在复杂设计与合并前最后检查才并行多模型（Fable/Astra/Neon/Opus）；日常依赖自动汇总反馈排 P0 与每小时查错归因的小型机械 Bot，并坦陈过去做 AI 验收被新模型迭代吞噬、如今刻意先做小而确定环节的教训。",
+          "reason": "稀缺的一线多 Agent 团队真实账本与反共识反思，能帮你判断哪些并行/验收环节值得重投入，哪些会被下一代模型直接抹平。"
+        },
+        {
+          "handle": "@vikingmute",
+          "title": "Cursor（Grok Build）上线云端 macOS Agent，附真实模型体验吐槽",
+          "url": "https://x.com/vikingmute/status/2134153034766881087",
+          "summary": "跟进 Grok Build 支持 macOS 云端环境（预装 M4 Pro、20GB 内存、Xcode 与 iOS 模拟器，可并行构建并录制 PR 演示视频），作者表示 Pro+ 账号终于可重启使用，但也直白吐槽当前配套的 Grok 4.7 表现“难绷”，期待 4.8 接棒。",
+          "reason": "精准覆盖你常用的 Cursor 生态与云端并行沙箱进展，同时保留了真实用户的模型短板反馈，方便做客观的工具差异对比。"
+        },
+        {
+          "handle": "@RealHanyaHu",
+          "title": "冷静泼冷水：为什么接通 28.3K Star 剪辑软件的 MCP 链路容易崩？",
+          "url": "https://x.com/RealHanyaHu/status/2134151687216705905",
+          "summary": "针对全网热推的开源视频编辑器 Concat（28.3K Star）+ MCP 自动化方案提出工程质疑：大模型升级、软件接口迭代、macOS 权限重置或切换对话窗口任一环断裂，都要耗费数小时排障，不如原生 AI 编辑稳定省心。",
+          "reason": "切中你长期思考的 Skills vs MCP 稳定性与维护边界问题，也是自媒体做“破除热门开源工具滤镜”的绝佳冷静视角。"
+        }
+      ]
+    }
+  ]
+}

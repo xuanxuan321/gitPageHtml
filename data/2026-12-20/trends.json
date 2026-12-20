@@ -1,0 +1,331 @@
+{
+  "date": "2026-12-20",
+  "fetchedAt": "2026-12-20 08:01 CST",
+  "platforms": [
+    "AIbase 日报",
+    "36氪",
+    "Product Hunt",
+    "GitHub Trending",
+    "小红书",
+    "抖音",
+    "YouTube",
+    "X (Twitter)"
+  ],
+  "editorialLead": "今天全网 AI 圈聚焦两条清晰主线——**一边是 AI 彻底走出独立聊天框、融入穿戴/桌面与创作工作流**（ChatGPT 智能体 Dots 降价九成至 $20 并登陆 Apple Watch、Claude 桌面端上线跨应用语音输入 Quick Write、Suno v6 推出免提示混音 Spin、B 站 Toy 开放公测打造 AI 网页小游戏分发池）；**另一边是“Agent 自进化 Harness + 工程降本 + 代码导演动效”全面爆发**（Google Research 开源 3 万星自进化框架 `Harness²`、Anthropic 免费放出 20 篇 Agent 教科书揭秘省 98.7% Token 秘诀、Cinetic 登顶 GitHub 飙升榜第 2 让 Coding Agent 直接导演电影级发布片）。",
+  "topPick": {
+    "title": "《月费从 200 刀暴降到 20 刀！ChatGPT 智能体 Dots 正式登陆 Apple Watch：抬腕就能替你干活》",
+    "reason": "12 月 18 日最新落地、今天正值周末实测发酵黄金期，“最低月费从 200 美元暴降到 20 美元”自带极强大众传播钩子，加上“Apple Watch 抬腕语音 + 打通提醒事项/家庭/通讯录/闹钟四大苹果原生应用”极易拍摄直观生活流演示，破圈吸粉与工具种草价值双高。",
+    "sourceLabel": "AIbase - ChatGPT Dots 登陆 Apple Watch 报道",
+    "sourceUrl": "https://www.aibase.com/zh/news/32984"
+  },
+  "items": [
+    {
+      "order": 1,
+      "categoryKey": "feature",
+      "categoryName": "AI 新功能速递",
+      "title": "ChatGPT 智能体 Dots 登陆 Apple Watch：抬腕语音聊天、打通四款苹果原生应用，最低月费降至 20 美元",
+      "difficulty": "🟢 零代码小白即用",
+      "fact": "12 月 18 日，OpenAI 宣布为常驻 AI 智能体 **Dots** 推出面向苹果生态的多项重磅更新：在 Apple Watch 推送全新 ChatGPT 应用，用户抬腕即可查看 dot 消息、发文字或直接语音聊天；iPhone 端打通**提醒事项、家庭、通讯录、闹钟**四款苹果原生应用（可自然语言控家居灯具、一次设多个闹钟）；Mac 端支持添加到系统菜单栏随时唤起。同时 Dots 已向全球 ChatGPT Plus 用户开放，最低月费从 **200 美元（约 1343 元）降至 20 美元（约 134.3 元）**。",
+      "audience": "苹果生态全家桶用户 / 智能家居爱好者 / 效率博主 / AI 付费尝鲜者",
+      "painPoint": "此前常驻智能体 Dots 月费高达 200 美元劝退大量个人用户，且 AI 往往停留在独立 App 内，无法直接联动手机原生闹钟、提醒和智能家居。",
+      "value": "“手腕上的全天候 AI 管家 + 月费打一折降至 20 美元 + 原生打通苹果四大高频应用”，既有价格破圈的强标题冲击力，又有极易演示的穿戴设备实拍场景。",
+      "titleSuggestions": [
+        "《月费从 200 刀暴降到 20 刀！ChatGPT 智能体 Dots 正式登陆 Apple Watch：抬腕就能替你干活》",
+        "《Siri 彻底慌了？ChatGPT 正式接管 Apple Watch 和苹果四大原生应用，实测这波生态打通有多香》"
+      ],
+      "hook": "以前用不起的 200 美元天价常驻智能体，现在只要 20 美元就能戴在手腕上了——抬起 Apple Watch 一句话，家里的灯、闹钟和待办全被 ChatGPT 接管！",
+      "outline": "价格腰斩消息引入（$200 → $20） → Apple Watch 抬腕语音交互展示 → iPhone 联动提醒事项/家庭/通讯录/闹钟场景演示 → Mac 菜单栏快捷入口配置 → 总结对比 Siri（CTA）。",
+      "gettingStarted": "升级 iOS / watchOS 端 ChatGPT 应用即可体验四款原生应用联动；Mac 用户在 dot 个人资料页依次选择「自定义—菜单栏」即可常驻顶部栏。",
+      "platformHeat": "AIbase 日报 12 月 18 日重点头版资讯，延续 CarPlay 与 iMessage 接入后的苹果生态全面落地热潮。",
+      "sources": [
+        {
+          "label": "AIbase 官方资讯详情",
+          "url": "https://www.aibase.com/zh/news/32984"
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "categoryKey": "feature",
+      "categoryName": "AI 新功能速递",
+      "title": "Anthropic 桌面端上线测试版 Quick Write：跨应用快捷键语音输入 + 支持 60 种语言",
+      "difficulty": "🟢 零代码小白即用",
+      "fact": "Anthropic 近日在 Mac、Windows 与 Linux 桌面端 Claude 应用推出测试版语音输入功能 **Quick Write**。用户在绝大多数桌面软件或网页中，按住快捷键即可直接语音输入并由 AI 自动清理口癖与润色文本；另一组快捷键可直接撰写回复或编辑高亮选中内容。此次全套餐语音输入语言从 23 种大幅扩充至 **60 种**，覆盖免费版、专业版、高级版与旗舰版（暂不含团队/企业版）。权限上仅按住触发、不截屏、不存储音频。",
+      "audience": "文字工作者 / 程序员 / 跨国沟通职场人 / 键盘疲劳打工人",
+      "painPoint": "系统自带语音输入法错别字多、不会自动顺句，而第三方 AI 语音键盘大多收费且需要频繁在软件和对话框之间复制粘贴。",
+      "value": "免费版即可用且支持三端桌面，兼顾“不截屏、不存音频”的隐私边界，非常适合做成“替代付费语音输入法”的实测对比内容。",
+      "titleSuggestions": [
+        "《别再买付费 AI 语音输入法了！Claude 桌面端免费上线 Quick Write，任意软件按住快捷键直接嘴说成文》",
+        "《支持 60 种语言 + 选中文字直接改写！实测 Anthropic 新功能 Quick Write 有多丝滑》"
+      ],
+      "hook": "还在微信、邮箱和网页里复制粘贴问 AI？Claude 刚上线一个桌面神技：不管你在哪个软件里，按住快捷键说句话，直接帮你洗干净写进输入框！",
+      "outline": "日常跨软件复制粘贴痛点 → 实测 Quick Write 两大快捷键（跨应用语音输入 + 选中编辑回复） → 60 种语言支持与隐私安全机制说明 → 上手开启步骤（CTA）。",
+      "gettingStarted": "更新桌面端 Claude 应用并在设置中开启 Quick Write 测试功能，注意终端和密码输入框默认不支持以保障安全。",
+      "platformHeat": "AIbase 日报 12 月 18 日重点收录，同步涵盖移动端双人对话朗读与表格/演示文稿语音处理更新。",
+      "sources": [
+        {
+          "label": "AIbase 官方资讯详情",
+          "url": "https://www.aibase.com/zh/news/32970"
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "categoryKey": "feature",
+      "categoryName": "AI 新功能速递",
+      "title": "Suno 推出免提示词混音功能 Spin：搭载 v6 模型登陆双端，滑块与象限图直出歌曲二创",
+      "difficulty": "🟢 零代码小白即用",
+      "fact": "12 月 17 日，AI 音乐平台 Suno 正式发布全新功能 **Spin**，打破过去高度依赖文本 Prompt 的创作门槛。用户通过预设情绪、音量滑块强度调节与象限图风格切换，即可对既有曲目或个人作品增减乐器、调整节奏并修改歌词，成品可直接加入歌单。Spin 底层搭载 **Suno v6** 模型，已面向全体 Android 与 iOS 用户开放，并按订阅方案配发独立于常规生曲积分的 Spin 额度。",
+      "audience": "短视频配乐需求者 / 音乐小白 / 播客与自媒体创作者",
+      "painPoint": "面对空白输入框不知怎么描述专业编曲术语（如 BPM、配器风格），每次微调都要重新写提示词抽盲盒。",
+      "value": "“把写 Prompt 变成拧滑块 + 拖象限图”，视觉交互直观解压，15 秒前后试听对比就能让观众立刻看懂，极具竖屏爆款传播力。",
+      "titleSuggestions": [
+        "《不会写音乐提示词也能玩转 AI 编曲！Suno v6 新功能 Spin 实测：拖两下象限图秒变混音大神》",
+        "《告别空白输入框抽盲盒！Suno 推出免提示词混音 Spin，手机上改歌词换乐器像调音台一样简单》"
+      ],
+      "hook": "以前用 Suno 写歌全靠玄学提示词，现在不用打一个字——手机上拖一拖这个四象限盘，同一首歌瞬间切换出三种完全不同的编曲！",
+      "outline": "不会写音乐 Prompt 的痛点 → Spin 界面实操演示（滑块调强度 + 象限图切风格 + 改歌词） → v6 底层音质与实时反馈体验评价 → 适用短视频 BGM 二创场景（CTA）。",
+      "gettingStarted": "更新 Suno iOS/Android 客户端即可使用 Spin 功能，其消耗独立的 Spin 额度，不占用原有常规生曲积分。",
+      "platformHeat": "AIbase 日报 12 月 18 日头条日报重点推荐。",
+      "sources": [
+        {
+          "label": "AIbase 官方资讯详情",
+          "url": "https://www.aibase.com/zh/news/32968"
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "categoryKey": "tool",
+      "categoryName": "新颖实用 AI 工具",
+      "title": "Anarlog：Rust 原生开源的本地会议 AI 笔记神器（无 Bot 入会、SQLite 存储、BYOK）",
+      "difficulty": "🟡 低门槛配置",
+      "fact": "登上 GitHub Trending 第 7 名的开源项目 **fastrepl/anarlog**，是一款采用 Rust 与 GPUI 原生界面打造的本地优先（Local-first）会议 AI 笔记本，定位为热门软件 Granola 的开源免费替代品。它最大的亮点是 **Bot-free（无机器人入会）**，会议纪要与笔记全量存于本地 `SQLite`，并支持 **BYOK（自带 API Key）**，兼顾极速桌面体验与企业级隐私安全。",
+      "audience": "频繁开会的职场人 / 注重商业隐私的团队负责人 / 远程办公开发者",
+      "painPoint": "商用 AI 会议助手常会派一个显眼的“AI 录音 Bot”挤进会议室令参会者尴尬，且云端上传私密纪要风险高、订阅费昂贵。",
+      "value": "“Rust 原生极速体验 + 无机器人静默记录 + 数据纯本地 + 自带 Key 省月费”，精准踩中“隐私焦虑 + 会员降本”两大流量密码。",
+      "titleSuggestions": [
+        "《别再让尴尬的 AI 机器人挤进会议室了！万星开源神器 Anarlog：纯本地运行，开会纪要比付费软件还好用》",
+        "《Rust 写的开源版 Granola 火了！支持自带 Key + 本地 SQLite，打工人开会隐私彻底保住了》"
+      ],
+      "hook": "每次开会都有个“XX会议记录小助手”自动进房，老板和客户看着是不是很尴尬？GitHub 刚爆火的这个万星 Rust 开源神器，彻底把会议机器人干掉了！",
+      "outline": "会议 Bot 入会的社交与隐私痛点 → Anarlog 三大亮点演示（无 Bot、Rust 原生流畅度、本地 SQLite+BYOK） → 对比商用软件成本差异 → 安装部署指南（CTA）。",
+      "gettingStarted": "从 GitHub 仓库下载桌面构建版或本地编译，填入自己的 OpenAI / Claude 等 API Key 即可离线留存并结构化整理私密会议纪要。",
+      "platformHeat": "GitHub Trending **Rank #7**，累计 **11,082 Stars**、904 Forks，单日新增 **+595 Stars**。",
+      "sources": [
+        {
+          "label": "GitHub - fastrepl/anarlog",
+          "url": "https://github.com/fastrepl/anarlog"
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "categoryKey": "tool",
+      "categoryName": "新颖实用 AI 工具",
+      "title": "Skypro：开源 macOS AI 控屏防截屏与防检测神器（直击 Skydive / Computer Use 痛点）",
+      "difficulty": "🟡 低门槛配置",
+      "fact": "针对近期 AI 控屏（如 Skydive、Computer Use）落地时的两大硬伤——遇到防截屏窗口直接隐身抓瞎、AI 模拟点击暴露进程 PID 瞬间触发红屏告警，技术博主开源了适配 macOS Apple Silicon 的 **Skypro**（MIT 协议免费开源）。它通过底层窗口镜像让防截屏画面清晰可见，配合内核虚拟键鼠拦截合成点击并从内核原生重发，实测被系统识别为真实物理键鼠，做到**无 Hook、零注入、免关 SIP**。",
+      "audience": "Mac 自动化重度玩家 / RPA 与 Computer Use 开发者 / AI 控屏极客",
+      "painPoint": "好不容易配好 AI 自动操作电脑，结果一进加密窗口或特定客户端就黑屏截不到、模拟点击被风控拦截。",
+      "value": "紧跟本周 Skydive 控屏热潮的“硬核补丁级开源项目”，技术细节含金量极高，在抖音单条视频迅速收获 1 万点赞。",
+      "titleSuggestions": [
+        "《AI 控屏一遇加密窗口就黑屏？Mac 开源神器 Skypro 火了：内核级虚拟键鼠+免关 SIP 完美绕开检测》",
+        "《Computer Use 终于能真干活了！实测开源防检测控屏插件 Skypro，系统识别为真实物理键鼠》"
+      ],
+      "hook": "AI 控电脑很强，但一遇到防截屏窗口直接变黑、一点就被风控标红？有人直接肝出一个开源内核级黑科技，不用关 SIP 就让 AI 像真人一样敲键盘！",
+      "outline": "Computer Use 两大卡点复现 → Skypro 核心原理科普（底层窗口镜像 + 内核虚拟键鼠，无 Hook 零注入） → 3 步安装放行教程提示 → 合规安全使用边界提醒（CTA）。",
+      "gettingStarted": "目前支持 macOS Apple Silicon（M 系列芯片），MIT 协议开源，按原视频末尾 3 步放行权限即可配合桌面 Agent 测试；仅建议用于个人合法提效场景。",
+      "platformHeat": "抖音技术分享原视频收获 **10,000+ 点赞**，精准承接 Skydive / Computer Use 热门讨论。",
+      "sources": [
+        {
+          "label": "抖音原视频（@过年玩AI）",
+          "url": "https://www.douyin.com/video/7720577270850555186"
+        }
+      ]
+    },
+    {
+      "order": 6,
+      "categoryKey": "tool",
+      "categoryName": "新颖实用 AI 工具",
+      "title": "B 站网页内容发布平台 Toy 正式公测：AI 写的网页一键变站内小游戏，14 岁 UP 主单月涨粉 40 万",
+      "difficulty": "🟢 零代码小白即用",
+      "fact": "B 站网页内容发布平台 **Toy** 已正式结束内测并开放公测，支持 UP 主将自主开发或由 AI 生成的 HTML 网页一键发布为 B 站站内小游戏或轻工具。粉丝超 1000 的 UP 主申请即可开通，其余创作者审核后也可发布；除了视频详情页挂载入口，B 站近期还在搜索结果页新增独立 **Toy Tab**。平台累计使用体验量已破 **2 亿次**、月活达千万量级，14 岁 UP 主“LING不道”制作的“Windows 模拟器”获近 300 万人次游玩、单月涨粉超 **40 万**。",
+      "audience": "Vibe Coding 独立开发者 / B 站中小 UP 主 / AI 做小游戏变现玩家",
+      "painPoint": "用 Claude Code 或 Cursor 几分钟做出一个好玩的网页小游戏/小工具，最大难题是缺少免费分发流量池和服务器运维成本。",
+      "value": "B 站直接免费提供千万月活分发池与现成冷启动案例，天然具备“普通人用 AI 搓网页去 B 站吸粉”的强造富叙事。",
+      "titleSuggestions": [
+        "《别把 AI 写的网页烂在本地了！B 站 Toy 正式公测：一键变站内小游戏，有人靠它单月涨粉 40 万》",
+        "《Vibe Coding 最佳免费分发渠道来了！B 站 Toy 月活千万 + 独立搜索 Tab，零服务器白嫖大流量》"
+      ],
+      "hook": "AI 写网页小游戏现在只要三分钟，但发到哪才能有人玩？B 站悄悄把一个体验破 2 亿次的平台开放公测了，14 岁学生靠它单月涨粉 40 万！",
+      "outline": "AI 编程时代“不缺代码缺流量”痛点 → B 站 Toy 公测规则与流量入口拆解（破 2 亿次体验、Toy Tab） → 爆款案例剖析 → 演示如何用 AI 写单文件网页并投稿挂载（CTA）。",
+      "gettingStarted": "先用 AI 工具生成纯前端互动轻工具或小游戏单页，做好移动端触控适配；粉丝满 1000 可直接申请开通，不足 1000 也可走审核通道投稿。",
+      "platformHeat": "AIbase 日报 12 月 18 日重点报道；平台累计体验破 **2 亿次**、月活达 **千万量级**。",
+      "sources": [
+        {
+          "label": "AIbase 官方资讯详情",
+          "url": "https://www.aibase.com/zh/news/32977"
+        }
+      ]
+    },
+    {
+      "order": 7,
+      "categoryKey": "tip",
+      "categoryName": "实用 AI 提效技巧",
+      "title": "静态 UI 已死！把这 14 个 GitHub 动效仓库喂给 AI Agent，一键做出顶级丝滑网页动画",
+      "difficulty": "🟡 低门槛配置",
+      "fact": "近两日 X 平台多条爆款贴共同引爆一个前端提效新技巧——“**静态 UI 已死，动效才是灵魂**”。创作者们把精选的 14~15 个高质量开源动效/动画组件仓库作为参考上下文直接交给 AI Coding Agent，让模型在写网页或产品界面时直接复用顶级微交互与丝滑转场规范，彻底告别千篇一律的呆板“AI 模板脸”。",
+      "audience": "Vibe Coding 玩家 / 前端开发者 / 独立产品设计师 / AI 建站博主",
+      "painPoint": "让 AI 写页面往往只能产出静态图文排版，一旦要求“加点高级动效”，AI 就开始瞎写生硬的 CSS 抖动，质感极差。",
+      "value": "X 单条合集贴 **81.98 万+ 浏览、8,430 点赞**，视觉前后对比极强，观众一眼就能看出“加了动效仓库的网页”和“普通 AI 网页”的云泥之别，收藏率极高。",
+      "titleSuggestions": [
+        "《82 万人围观的前端魔法！把这十几个 GitHub 动效库喂给 AI，手搓网页瞬间变大厂级发布页》",
+        "《别再让 AI 写死板的静态页面了！一招给 Claude Code 注入“动效灵魂”，客户看一眼就下单》"
+      ],
+      "hook": "为什么你用 AI 做的官网看起来像十年前的 PPT，而别人的产品页面却像苹果发布会？秘密全在这十几个喂给 Agent 的开源动效库里！",
+      "outline": "展示普通 AI 静态页面 vs 动效加持页面的强烈反差 → 拆解如何把开源动效组件文档/示例作为上下文喂给 Agent → 实战提示词模板分享 → 引导评论区领取动效库清单（CTA）。",
+      "gettingStarted": "不要只对 AI 说“加点好看动画”，而是明确指定参考仓库或动画库示例，先让 AI 读取目标组件的交互代码再复刻迁移。",
+      "platformHeat": "X 平台 @maxinspo 原贴收获 **819,815 浏览、8,430 点赞**；@stopslopai 同主题贴 **11.2 万+ 浏览**、@wuyi_ai 中文梳理贴 **4.18 万+ 浏览**。",
+      "sources": [
+        {
+          "label": "X 英文高赞原帖",
+          "url": "https://x.com/i/status/2133856551832093171"
+        },
+        {
+          "label": "X 中文梳理原帖",
+          "url": "https://x.com/i/status/2133125731177598987"
+        }
+      ]
+    },
+    {
+      "order": 8,
+      "categoryKey": "tip",
+      "categoryName": "实用 AI 提效技巧",
+      "title": "一段指令喂给 GPT-6.3 Astra：30 秒自动生成整套 AI Agent 团队（含提示词、工具与工作流）",
+      "difficulty": "🟢 零代码小白即用",
+      "fact": "借着 GPT-6.3 Astra 刚落地的热度，X 平台一条实操帖迅速走红：作者分享了一套可复制使用的“Agent 团队生成器”结构化长提示词。只需把自己的业务需求连同这套指令粘贴进 GPT-6.3 Astra，模型就会一站式输出完整的多 Agent 团队设计蓝图——包括各成员分工、可落地的专属 Prompt、需绑定的工具接口以及自动化流转链路。",
+      "audience": "想搭自动化工作流的小白 / 一人公司创业者 / 运营与内容团队",
+      "painPoint": "知道多 Agent 协作很强，但一到自己上手就卡在“该拆成几个角色、每个 Prompt 怎么写、工具怎么串起来”的起步阶段。",
+      "value": "紧扣最新热模型 GPT-6.3 Astra，主打“拿来即用的 Prompt 模板”，具备极强的工具人与收藏传播属性，适合做成“保姆级抄作业”图文或短视频。",
+      "titleSuggestions": [
+        "《别自己一个字一个字憋 Prompt 了！把这段指令丢给 GPT-6.3 Astra，直接帮你造出一支 AI 员工团队》",
+        "《17 万人收藏的懒人神器！用“元提示词”让新模型自动输出完整 Agent 角色、工具和工作流》"
+      ],
+      "hook": "想让 AI 替你跑通整条工作流，却连第一个 Agent 的提示词都写不明白？这几天 17 万人疯转的方法是——直接让刚出的 GPT-6.3 Astra 自己给自己建团队！",
+      "outline": "普通人搭 Agent 团队的冷启动难题 → 拆解这套“Agent 架构师元提示词”的核心结构 → 现场输入一个自媒体/电商案例演示输出结果 → 提示词获取与落地避坑（CTA）。",
+      "gettingStarted": "使用时务必在末尾补充清楚你的**具体行业、每日重复性痛点以及现有常用软件**（如飞书、Notion、表格等），模型生成的工具与工作流才不会空泛。",
+      "platformHeat": "X 平台 12 月 18 日发布即收获 **178,274 浏览、1,170 点赞**。",
+      "sources": [
+        {
+          "label": "X 原帖链接",
+          "url": "https://x.com/i/status/2134009318651695220"
+        }
+      ]
+    },
+    {
+      "order": 9,
+      "categoryKey": "tip",
+      "categoryName": "实用 AI 提效技巧",
+      "title": "垂直行业降本模板：硬件工程师的 7 步 AI 提效实操与“画板禁区”忠告",
+      "difficulty": "🟢 零代码小白即用",
+      "fact": "不同于泛泛的 AI 办公指南，抖音硬件垂类博主总结了硬件工程师真实日常中的 7 大 AI 提效环节：① 设好约束词做器件与国产料降本选型（必须人工复核）；② 将原理图+网表+BOM 发给 AI 排查低级错误与被动器件限额；③ 试制转量产阶段用 AI 秒级比对新旧 BOM 差异；④ 辅助模拟电路定性仿真；⑤ 整理文档表格框图；⑥ 刚回板时让 AI 开发简单功能测试固件与测试界面；⑦ 明确界定“目前 AI 画原理图和 PCB 仍不成熟”，对外接口、EMC、DFM 必须人工把关。",
+      "audience": "硬件/电子/PCB 工程师 / 制造业研发人员 / 垂直专业领域从业者",
+      "painPoint": "大量专业岗位觉得 AI 只能聊天写文，“一碰专业图纸、BOM 表和固件就幻觉满天飞，根本不敢用”。",
+      "value": "非常罕见的“硬核传统工科 + AI 真实工作流边界”深度分享，既给出了可复用的 6 个提效抓手，又实诚指出不能外包给 AI 的风险边界，极易建立专业信任感。",
+      "titleSuggestions": [
+        "《别再说 AI 干不了硬核工科活了！硬件工程师亲测 7 个提效技巧，BOM 核对和测试固件省下一半时间》",
+        "《AI 真能替代画原理图和 PCB 吗？一位一线硬件工程师的大实话：这 6 步真香，但这几处千万别信 AI》"
+      ],
+      "hook": "总有人说 AI 只能写文案，写不了硬件？但一线硬件工程师已经用它核对 BOM 表、查原理图低级错误，甚至刚回板就能直接吐出测试固件了！",
+      "outline": "传统工科对 AI 的质疑切入 → 拆解最实用的 3 个核对与选型场景（原理图+网表查错、BOM 对比、回板测试固件） → 泼冷水提醒 EMC/DFM 人工底线 → 延伸到“人机分工”普适方法论（CTA）。",
+      "gettingStarted": "给 AI 审核原理图和 BOM 时，尽量同时提供**网表与明确封装/耐压约束条件**；任何涉及量产的物料替代和电气接口设计，务必保留人工复核节点。",
+      "platformHeat": "抖音垂直硬核实操视频收获 **1,422 点赞**，评论区专业共鸣度极高。",
+      "sources": [
+        {
+          "label": "抖音原视频（@醒工硬件）",
+          "url": "https://www.douyin.com/video/7718342672473132297"
+        }
+      ]
+    },
+    {
+      "order": 10,
+      "categoryKey": "agent",
+      "categoryName": "AI 编程与 Agent 落地",
+      "title": "Google Research 开源 Harness²：让 AI 自己迭代提示词、记忆与 Skills，不换模型最高提分 11.5",
+      "difficulty": "🟡 低门槛配置",
+      "fact": "Google Research 以 Apache 2.0 协议正式开源自进化运行框架 **google-research/harness2**（GitHub 已狂揽 **30,452 Stars**）。面对手动修改 `AGENTS.md` 和 Skills 的繁琐工作，Harness² 把“优化配置”直接交给 AI：遇到新任务时，Agent 会主动测试不同版本的提示词、工具和 Skills 并择优组合，将有效经验持久化防止再犯。在 GLM-5 与 Gemini 3.5 Flash 的办公、网页和编程评测中，不改模型权重最高提分 **11.5 分**。目前已支持 Codex 与 OpenCode，并提供免 API Key 本地 Demo。",
+      "audience": "Claude Code / Codex / OpenCode 重度用户 / Agent 开发者 / 效率极客",
+      "painPoint": "模型明明没变，但日常任务里 AI 总是反复踩同一个坑，开发者不得不手动微调 Rules、改写 Skill 文档，调完这个场景又影响那个场景。",
+      "value": "“AI 自己调自己的提示词与 Skills，不花钱换大模型也能白捡 11.5 分”，踩中当前最热的 **Harness Engineering** 浪潮，又有 Google Research 官方开源背书，爆款潜力极高。",
+      "titleSuggestions": [
+        "《3 万星！Google 开源 Harness²：让 AI 自己优化提示词和 Skills，不换模型能力直接暴涨 11.5 分》",
+        "《别急着花钱升级更贵的模型了！先装上谷歌这个开源框架，让你的 Codex 学会自己复盘进化》"
+      ],
+      "hook": "你的 Coding Agent 总是犯同样的低级错误，每次都得你亲自去改提示词？Google 刚开源了一个 3 万星项目，直接让 AI 自己给自己改配置、写复盘，不换模型白涨 11.5 分！",
+      "outline": "手动改 Rules 改到崩溃的痛点 → 揭秘 Harness² 三大机制（自动试错组合、经验持久化、安全回滚上限） → 演示如何用一段指令让 Codex 自动安装并对比优化 3 个高频任务 → 总结“模型决定下限，Harness 决定上限”（CTA）。",
+      "gettingStarted": "可先运行官方免 API Key 本地 Demo 体验闭环逻辑；接入日常环境时务必设置好最大迭代次数、成本上限以及“未经确认不得覆写现有配置”的安全边界。",
+      "platformHeat": "GitHub **google-research/harness2** 已达 **30,452 Stars**；X 平台 @Jackmudr 中文深度解读贴收获 **77,669 浏览、1,012 点赞**。",
+      "sources": [
+        {
+          "label": "GitHub - google-research/harness2",
+          "url": "https://github.com/google-research/harness2"
+        },
+        {
+          "label": "X 实战解析原帖",
+          "url": "https://x.com/i/status/2133930537526137011"
+        }
+      ]
+    },
+    {
+      "order": 11,
+      "categoryKey": "agent",
+      "categoryName": "AI 编程与 Agent 落地",
+      "title": "Anthropic 官方免费公开 20 篇 AI Agent 工程“教科书”：用代码调 MCP 省 98.7% Token",
+      "difficulty": "🔴 进阶开发 / 架构思维",
+      "fact": "Anthropic 自家工程师无付费墙免费公开了一整套共 **20 篇** AI Agent 工程化实战指南，涵盖五大模块：**Patterns**（工作流 vs 自主循环、上下文工程）、**Tools**（通过代码执行调用 MCP 工具，实测把 Token 消耗从 15 万降到 2 千，狂省 **98.7%**；Agent Skills 渐进式披露）、**Harnesses**（跨上下文状态交接、大脑与容器解耦）、**Safety**（OS 级沙盒与分类器自动审批）以及 **At Scale**（16 个并行 Claude 用 Rust 写出可启动 Linux 内核的 C 编译器、围绕 Scion 重构 VCS）。",
+      "audience": "AI 应用架构师 / Coding Agent 开发者 / 技术管理者 / AI 深度学习者",
+      "painPoint": "网上充斥着碎片化的 Agent 营销号教程，真正做生产级落地的工程师缺乏系统且经过大规模实战验证的一手架构参考。",
+      "value": "业内最权威的 Agent 工程第一手官方“教科书”合集，尤其是“Code execution with MCP 降本 98.7%”和“16 个并行 Agent 写 C 编译器”极具传播力，单条汇总贴在 X 已爆破 52.7 万浏览。",
+      "titleSuggestions": [
+        "《52 万人疯狂收藏！Anthropic 工程师免费公开 20 篇 Agent 工程“教科书”，一招把 MCP 消耗砍掉 98.7%》",
+        "《别再学野路子 Agent 教程了！拆解 Anthropic 官方 20 篇实战指南最核心的三件事》"
+      ],
+      "hook": "市面上 90% 的 Agent 教程都在教你堆提示词，但真正写出 Claude Code 的 Anthropic 工程师刚刚免费放出了 20 篇压箱底教科书——第一条就教你把 15 万 Token 砍到 2 千！",
+      "outline": "官方 20 篇免费宝藏导览 → 重点拆解最值得马上学的三篇（Building effective agents、Context engineering、Code execution with MCP） → 16 个 Claude 写编译器背后的工程启示 → 引导领取 20 篇中文导读目录（CTA）。",
+      "gettingStarted": "不必一次啃完 20 篇，建议先精读 *Building effective agents*、*Context engineering* 与 *Code execution with MCP* 三篇，立刻即可指导自己精简 MCP 与上下文结构。",
+      "platformHeat": "X 平台 @mr_mofun 汇总帖收获 **526,992 浏览、5,493 点赞**，成为近两日开发者转发率最高的知识清单。",
+      "sources": [
+        {
+          "label": "X 汇总原帖（含 20 篇直达链接）",
+          "url": "https://x.com/i/status/2133530353814192356"
+        }
+      ]
+    },
+    {
+      "order": 12,
+      "categoryKey": "agent",
+      "categoryName": "AI 编程与 Agent 落地",
+      "title": "Cinetic 登顶 GitHub 飙升榜第 2：让 Coding Agent 写代码直接导演电影级产品发布片",
+      "difficulty": "🟡 低门槛配置",
+      "fact": "TypeScript 开源项目 **Leonxlnx/cinetic** 单日暴涨 **+1,319 Stars** 冲上 GitHub Trending 总榜第 2 名（累计 5,283 Stars）。它的核心定位是“**Cinematic launch films and motion design from code, directed by your coding agent**”——把电影级产品发布宣传片（Launch Film）与专业动态设计抽象为代码编排体系，直接交给你的 Coding Agent 来担任“导演”，自动生成节奏紧凑、动效高级的产品宣传视频。",
+      "audience": "独立开发者 / SaaS 创业团队 / 技术型自媒体 / AI 编程爱好者",
+      "painPoint": "独立开发者用 AI 做完产品上线时，往往要花高价外包或熬夜学 AE 做一条 30 秒 Launch Video，而纯生成式 AI 视频又难以精准展示真实软件 UI 与清晰文字。",
+      "value": "延续本周“Code-to-Video（用代码剪辑/做动效视频）”的超级热点，从底层框架进一步聚焦“电影级产品发布片导演”，对独立开发者来说堪称产品上线最后一公里的神器。",
+      "titleSuggestions": [
+        "《单日暴涨 1300 星！开源神器 Cinetic 让你的 Coding Agent 直接当导演，写代码生成电影级产品发布片》",
+        "《不会 AE 也能做出苹果级产品宣传片？GitHub 飙升第二的 Cinetic，把动效导演权交给了 AI》"
+      ],
+      "hook": "独立开发做出好产品，最怕宣传片看着像地摊货？今天 GitHub 涨星最快的一个开源项目，直接让你的 AI 编程助手写代码拍出电影级 Launch Video！",
+      "outline": "独立开发者做产品发布片的窘境 → 演示 Cinetic 如何用代码驱动镜头与 UI 动效 → 对比“写代码拍片”与传统生成式视频的精准度优势 → 接入 Claude Code / Codex 的实操思路（CTA）。",
+      "gettingStarted": "项目基于 TypeScript 构建，拉取仓库后结合自己的产品界面素材与脚本需求，让 Coding Agent 读取项目结构即可编排分镜与渲染输出。",
+      "platformHeat": "GitHub Trending **Rank #2**，累计 **5,283 Stars**、336 Forks，单日暴涨 **+1,319 Stars**。",
+      "sources": [
+        {
+          "label": "GitHub - Leonxlnx/cinetic",
+          "url": "https://github.com/Leonxlnx/cinetic"
+        }
+      ]
+    }
+  ]
+}
