@@ -1,0 +1,130 @@
+{
+  "date": "2026-12-21",
+  "generatedAt": "2026-12-21 08:01 CST",
+  "streams": [
+    {
+      "key": "following",
+      "title": "Following 关注流精选",
+      "totalScanned": 38,
+      "timeSpan": "2026-12-20 00:10 UTC ~ 23:49 UTC（北京时间 12-20 08:10 ~ 12-21 07:49）",
+      "overviewIntro": "今日关注流（最近 24 小时共 38 条）主要围绕 Agent 工作流可控性、云端与 IDE 开发工具升级、AI 供应链安全警示以及代码直出 3D/应用的新玩法展开：",
+      "themes": [
+        {
+          "title": "Agent 编排与工作流演进",
+          "detail": "@dotey 总结 Claude Code 从黑盒 SubAgent 转向可随时干预的并行 Sub Session（高配模型设计→低成本模型执行→高配模型验收），同时推荐利用开源免费的 fxtwitter API（每 IP 每分钟 1000 次请求）让 Agent 稳定抓取 X 帖子与长文；@poteto 提出纠正 Agent 时的“shift left（左移验证）”原则。"
+        },
+        {
+          "title": "AI IDE 与云端开发环境升级",
+          "detail": "Antigravity 团队密集更新：向 Free/Plus/Pro 试用用户全面开放 Remote Agents（免本地机器运行 Gemini Helium `/swarm`），并公布 5 项新交互（重设计侧栏、对话 Fork + Worktrees、悬浮输入框、浏览器元素拾取 + HTML Artifact 一键加回对话、拖拽历史对话引用）；Grok Build 为付费用户提供预装 Xcode 的云端 macOS 虚拟机（12 核 M4 Pro + 20GB 内存），让 Windows 用户也能编译 iOS App。"
+        },
+        {
+          "title": "AI 安全攻防与供应链投毒警示",
+          "detail": "@MinLiBuilds 曝光针对 Codex、Claude Code 等项目的 GitHub Issue 评论区定向投毒（36 个账号在 45 个仓库伪造 AI 修复方案诱导执行恶意命令，已有用户中招）；@dotey 译介 Satya Nadella 长文《火的不对称与网络安全的新物理》，呼吁从底层打造“天生可验证”系统以扭转攻守成本失衡。"
+        },
+        {
+          "title": "代码直出内容与产品生态动态",
+          "detail": "@dotey 对比 GPT-6.3 Astra + C++ 代码直出 3D 视频（非抽卡、无需 Blender）与传统视频模型的清晰边界；@zarazhangrui 展示消除“AI 味”设计丑稿的工具 Pomelo；Anthropic 因封锁未来 Opus 外部预训练/缩放研究引发开发者反弹；X 主信息流开始隐藏点赞/转发等数字指标仅在点开后显示。"
+        }
+      ],
+      "picks": [
+        {
+          "handle": "@dotey",
+          "title": "Claude Code 习惯迁移：用可干预的 Sub Session 替代 SubAgent",
+          "url": "https://x.com/dotey/status/2134744715446645061",
+          "summary": "分享近期在 Claude Code（Codex 同样适用）中减少使用 SubAgent、转而并行拉起多个 Sub Session 的一线经验：因为普通会话可随时监控进度、追加提示词并动态切换模型与推理强度，并总结出“高配模型做设计 → 便宜模型去执行 → 高配模型验收”的分级流水线。",
+          "reason": "高度契合你在 Harness Engineering 中实践的隔离会话、Worktree 并行开发与 Compound 闭环，提供了可立即落地的成本与可控性优化模式。"
+        },
+        {
+          "handle": "@MinLiBuilds",
+          "title": "警惕！Codex / Claude Code 项目的 GitHub Issue 区出现 AI 定制投毒",
+          "url": "https://x.com/MinLiBuilds/status/2134493711119626278",
+          "summary": "披露安全隐患：已有 36 个账号在 45 个仓库发布 50 条恶意评论，专门针对你的报错信息与版本号用 AI 编造合理的排查原因，再附带恶意安装命令，已有把 Issue 直接丢给 Claude Code 自动修复的开发者中招；建议在 Agent 规则中加入“Issue 评论命令先审查再执行”。",
+          "reason": "既直接对应你关注的 Agent 权限约束与执行护栏（Harness）设计，又是一个极具痛点、天然有强 Hook 的 AI 安全信息差短视频选题。"
+        },
+        {
+          "handle": "@antigravity",
+          "title": "Antigravity 5 项新交互发布：对话 Fork + Worktrees 与浏览器元素拾取",
+          "url": "https://x.com/antigravity/status/2134741051776565532",
+          "summary": "官方盘点近期上线的 5 项体验升级：重构左侧栏、对话 Fork + Git Worktrees 原生支持、最大化面板中的悬浮输入框、浏览器元素拾取器 + HTML Artifact 一键“Add to Chat”，以及把历史对话直接拖入输入框作为内联引用。",
+          "reason": "Worktrees 分叉协作与前端浏览器元素拾取直击你的全栈前端开发与并行会话痛点，非常适合上手实测并做 AI IDE 真实差异对比。"
+        },
+        {
+          "handle": "@dotey",
+          "title": "GPT-6.3 Astra + C++ 代码直出 3D 视频：非抽卡路线的真实边界",
+          "url": "https://x.com/dotey/status/2134531631582941345",
+          "summary": "对比 AI 写 C++ 数学公式逐帧计算画面与配乐生成的 3D 视频和当年 Sora 宣传片效果，清晰指出其“不用 Blender、不靠视频大模型抽卡、全程确定性可控”的优势，同时也明确列出目前不擅长写实人脸、细微情绪和复杂毛发衣物的短板。",
+          "reason": "不吹不黑、讲透“代码渲染 vs 像素生成”能力边界的拆解非常符合你的技术审美，适合改编为“AI 做视频到底有几条路线”的信息差科普。"
+        },
+        {
+          "handle": "@MinLiBuilds",
+          "title": "Grok Build 开放云端 M4 Pro Mac 虚拟机，3 步白嫖 Xcode 做 iOS App",
+          "url": "https://x.com/MinLiBuilds/status/2134659591627751514",
+          "summary": "介绍 Grok Build 为付费用户提供的云端 macOS 虚拟机方案（实测分到 12 核 M4 Pro + 20GB 内存且预装 Xcode，支持远程桌面与 TestFlight 打包），并转引保姆级实操拆解，让 Windows 用户也能 5 分多钟跑通首个 iOS App。",
+          "reason": "对熟悉 React Native 的全栈开发者颇具参考价值，同时“云端免费 Mac 写 iOS 应用”对普通观众极有吸引力，是极易传播的实操教程素材。"
+        }
+      ]
+    },
+    {
+      "key": "foryou",
+      "title": "For You 算法流精选",
+      "totalScanned": 49,
+      "timeSpan": "2026-12-20 00:42 UTC ~ 23:53 UTC（北京时间 12-20 08:42 ~ 12-21 07:53）",
+      "overviewIntro": "今日算法流（最近 24 小时共 49 条）呈现大量一线多 Agent 工程拆解、AI 3D/视频去魅账单以及开源社区针对大厂封锁的反制事件：",
+      "themes": [
+        {
+          "title": "多 Agent 编排实战与极速小模型",
+          "detail": "Orca CEO 梁津晶 5 人团队“同时跑 100 个 AI”直播复盘引发热议（从 400 降到 100、设计 bot 强制并排给 3~4 套方案、绕开重型 AI 验收转攻机械小事）；Google 推出 ~120ms 零输出 Token 路由模型 Gemini Decision 2 与 250+ tok/s 的 Helium，赋能 Antigravity `/swarm` 并发。"
+        },
+        {
+          "title": "Anthropic 科研封锁触发开源契约地震",
+          "detail": "因 Anthropic 限制未来 Opus 模型的外部预训练与缩放研究却保留自身内部特权，社区连夜推出半天飙升 1600+ Star 的排他协议 MITNC（除 Anthropic 外全员保持 MIT 自由，封堵其爬虫、蒸馏与衍生权重），Hugging Face 联创也呼吁重塑开源契约。"
+        },
+        {
+          "title": "AI 3D/视频/音频工作流去魅与工具降维",
+          "detail": "@zhiyan_ai 公开 30+ 3D 项目的分层引擎选型与真实 Token 账单；GitHub 3946 Star 的开源 Skill `Explainer Video Studio` 实现用代码本地零费用生成 1080p 讲解视频；@PeiZuiYY04 实测本地音效库 `earshot` 并指出中文报错与 PyPI 同名包两个踩坑点。"
+        },
+        {
+          "title": "开发者吐槽、独立软件与信息差揭秘",
+          "detail": "@Fenng 犀利指出“远程连家里 Mac mini 省钱”忽略时间与维护成本的思维陷阱；@HiTw93 复盘独立软件 Mole 如何用 19 刀买断对抗订阅制并用 Agent 监控假冒投毒网站；@Zhuhuifei1226 拆解免费申请美国社区大学邮箱薅学生 AI 福利的信息差。"
+        }
+      ],
+      "picks": [
+        {
+          "handle": "@agentchengfeng",
+          "title": "Orca 团队“同时跑 100 个 AI”现场复盘与“弱管控、强结果”思路",
+          "url": "https://x.com/agentchengfeng/status/2134449268832559160",
+          "summary": "转述并点评 Orca 5 人团队直播细节：随着模型变强，同时运行 AI 数从 400 降到 100；仅在难设计和合并检查时让多模型齐上；设计 bot 强制并排给 3~4 套方案；特意放弃易随模型迭代作废的重型 AI 测试验收而专做机械小事。作者由此总结出“多花点 Token 换多个不同结果再人工锁定复用”的实战策略。",
+          "reason": "极其真实的 Harness Engineering 一线样本，特别是“为什么放弃重型 AI 验收、如何做多方案并行决策”，与你审慎评估智能体看板工具及验证信号的思路高度同频。"
+        },
+        {
+          "handle": "@clmt",
+          "title": "Google 发布 Gemini Decision 2 与 Helium：专为实时路由与 `/swarm` 并发而生",
+          "url": "https://x.com/clmt/status/2134769881434501441",
+          "summary": "揭示 Google 本周两款紧凑型高速模型的能力定位：Gemini Decision 2 提供约 120ms 零输出 Token 的多模态路由与校验；Gemini Helium 以 250+ tok/s 驱动 Antigravity Orchestrator 和 `/swarm` 并发子任务，可支撑 25 个并发 QA Agent 跑实时游戏测试，Remote Agents 也已全面向免费与试用用户开放。",
+          "reason": "清晰展现了“高智商编排器 + 毫秒级路由校验 + 极速并发执行器”的分层架构，对你在多 Agent 并行中压低延迟与 Token 消耗很有启发。"
+        },
+        {
+          "handle": "@zhiyan_ai",
+          "title": "AI 做 3A 画质差的不是模型是流程：30 个 3D 项目拆出的引擎分层与真实账单",
+          "url": "https://x.com/zhiyan_ai/status/2134789582403309850",
+          "summary": "拆解 Movez 连测 30+ 3D 项目的方法论——别什么都让模型硬写 Three.js，而是按场景切分 Three.js+WebGPU、Blender 5.2+MCP、UE 5.9+MCP，用 Codex 持续模式配 Playwright+FFmpeg 截图自检改近 20 轮、Gemini 当美术总监挑刺；并如实列出 62 分钟烧 3.6% 百刀月额度、UE 连做 4 天耗尽 200 刀周额度的成本口径。",
+          "reason": "既有清晰的工程工具边界和 Playwright 闭环验收，又有真实耗时与费用账单，堪称“破除一句话生成 3A 大片信息差”的硬核素材。"
+        },
+        {
+          "handle": "@0xzouzou",
+          "title": "3946 Star 开源 Skill：Explainer Video Studio 让文章/项目直出 1080p 代码讲解视频",
+          "url": "https://x.com/0xzouzou/status/2134453157283704934",
+          "summary": "推荐 MIT 开源的 `doorlessai/explainer-video`（GitHub 3946 星），通过代码而非视频大模型绘制 132 种风格的横竖屏讲解视频（文字数字不糊、自带配音字幕音效），本地渲染零视频费用，可一键安装到 Claude Code、Codex、Cursor 或 Antigravity。",
+          "reason": "已跨过你 1000+ Star 的质量筛选门槛，且直接服务于“将复杂技术/文章快速转化为高质量讲解短视频”的自媒体刚需，极易出片做实操教程。"
+        },
+        {
+          "handle": "@realNyarime",
+          "title": "Anthropic 封锁外部科研引爆开源反制：半天狂飙 1600+ Star 的排他协议 MITNC",
+          "url": "https://x.com/realNyarime/status/2134563723180437604",
+          "summary": "引用对新协议 MITNC 的深度解析——针对 Anthropic 禁止外部对未来 Opus 做预训练与缩放研究、却保留内部模型特权的争议，开发者推出除 Anthropic 外全员保持 MIT 自由、严禁其爬虫/外包/蒸馏管线及衍生权重接入的源码可用协议，连 Hugging Face 联创也下场呼吁重新设计开源契约。",
+          "reason": "既有“源码可用 vs 传统 OSI 开源定义”的严谨概念边界，也直接关系到你对 Claude 生态绑定风险的长期判断，适合做一期观点鲜明的行业解读。"
+        }
+      ]
+    }
+  ]
+}

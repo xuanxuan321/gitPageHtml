@@ -1,0 +1,331 @@
+{
+  "date": "2026-12-21",
+  "fetchedAt": "2026-12-21 08:01 CST",
+  "platforms": [
+    "AIbase 日报",
+    "36氪",
+    "Product Hunt",
+    "GitHub Trending",
+    "小红书",
+    "抖音",
+    "YouTube",
+    "X (Twitter)"
+  ],
+  "editorialLead": "今天全网 AI 圈呈现**“随身端全天候渗透”与“Agent 自我进化 + 工程降本”并驾齐驱**的鲜明风向——**C 端交互正从电脑桌面走向手腕与跨应用全局快捷键**（OpenAI 常驻智能体 Dots 登陆 Apple Watch 并打通四款苹果原生应用，Anthropic 上线跨应用语音输入 Quick Write，Suno 推出免提示词滑块混音 Spin）；**开发者与高阶玩家则在疯狂挖掘“不换模型也能提效”的开源底座**（Google Research 开源可自我迭代提示词与 Skills 的 Harness² 评测暴涨 11.5 分，Cinetic v3 让 Coding Agent 写代码直出 1080p60 发布短片，Anthropic 免费公开 20 篇 Agent 工程教科书）。",
+  "topPick": {
+    "title": "《别急着花钱换模型了！Google 开源 Harness²：让 AI 自己改提示词和 Skills，评测直接暴涨 11.5 分》",
+    "reason": "精准击中“模型越用越贵、提示词越改越累”的全网通用痛点，背靠 Google Research 开源（GitHub 3 万+ 星）与 X 中文保姆级实操帖（8 万+ 浏览），既有“AI 自己给自己迭代升级”的反直觉吸睛标题，又提供支持 Codex/OpenCode 且无需 API Key 的本地 Demo，兼具泛科技流量与实操收藏价值。",
+    "sourceLabel": "Google Research - Harness² / X 实操解读",
+    "sourceUrl": "https://github.com/google-research/harness2"
+  },
+  "items": [
+    {
+      "order": 1,
+      "categoryKey": "feature",
+      "categoryName": "AI 新功能速递",
+      "title": "ChatGPT 常驻智能体 Dots 登陆 Apple Watch：抬腕语音通话，直连四款苹果原生应用",
+      "difficulty": "🟢 零代码小白即用",
+      "fact": "12 月 18 日，OpenAI 宣布为全天候常驻 AI 智能体 **Dots** 推出苹果生态重磅更新：正式发布 **Apple Watch 版 ChatGPT 应用**（需 watchOS 26 及以上），支持通过表盘复杂功能抬腕查看 Dot 消息、语音回复或直接通话。同时，iPhone 端 ChatGPT 与 Dots 一次性打通**提醒事项、家庭（智能家居控制）、通讯录与闹钟**四款苹果原生应用，Mac 端也支持将 Dot 添加到 macOS 菜单栏随时唤起；而个人智能体最低月费已从 **200 美元降至 20 美元**（向全球 Plus 用户开放）。",
+      "audience": "苹果全家桶用户 / ChatGPT Plus 订阅者 / 智能硬件与效率博主",
+      "painPoint": "过去语音助手（如旧版 Siri）听不懂复杂上下文，而好用大模型又被困在手机屏幕里，开车或腾不出手时根本没法让 AI 顺手控家居、定多个闹钟、加提醒。",
+      "value": "“抬腕呼叫 AI 智能体 + 价格从 200 刀腰斩至 20 刀 + 直连苹果原生四件套”，天然带有“Siri 危机感”与实测演示画面，极易引发苹果用户围观讨论。",
+      "titleSuggestions": [
+        "《抬手腕就能指挥 AI 干活了！OpenAI Dots 登陆 Apple Watch，苹果原生应用一次打通四个》",
+        "《月费从 200 美元降到 20 美元！实测手表端 ChatGPT 常驻智能体 Dots，Siri 真的坐不住了》"
+      ],
+      "hook": "以后不用掏手机了！抬起 Apple Watch 动动嘴，你的 AI 智能体不仅能和你实时通话，还能直接帮你开灯、改通讯录、一口气设好几个闹钟！",
+      "outline": "痛点引入（抬腕唤醒传统语音助手的智障瞬间） → Dots 登陆 Apple Watch 演示（表盘组件+语音通话） → iPhone 原生四件套与 Mac 菜单栏联动解析 → Plus 降价门槛与上手指南（CTA）。",
+      "gettingStarted": "需将 Apple Watch 升级至 watchOS 26 及以上并安装新版 ChatGPT 手表端应用，Mac 端可在 Dot 个人资料页选择「自定义—菜单栏」一键固定入口。",
+      "platformHeat": "AIbase 12 月 18 日重点头版资讯，单篇热度 80+，同步入选当日 AI 日报核心追踪。",
+      "sources": [
+        {
+          "label": "AIbase 详细报道",
+          "url": "https://www.aibase.com/zh/news/32984"
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "categoryKey": "feature",
+      "categoryName": "AI 新功能速递",
+      "title": "Anthropic 桌面端上线测试版 Quick Write：跨应用快捷键语音输入 + 60 种语言",
+      "difficulty": "🟢 零代码小白即用",
+      "fact": "Anthropic 近日在 **Mac、Windows 和 Linux** 三端 Claude 桌面应用中上线测试版功能 **Quick Write**。用户在绝大多数桌面软件或网页中，按住快捷键即可直接口述语音输入，由 AI 自动清理口水话并输出书面文本；另一组快捷键则支持快速撰写回复或编辑当前高亮选中的文字（仅在按住快捷键时触发，不截屏、不存储音频，终端与密码框除外）。同步将全套餐语音输入语种从 23 种扩增至 **60 种**，语音模式扩至 **50 种**，Free 至 Ultra 套餐均可使用。",
+      "audience": "Claude 桌面端用户 / 文本高频创作者 / 跨语言办公打工人",
+      "painPoint": "平时在微信、邮件或网页写回复时，要在各软件和 AI 网页之间反复切窗复制粘贴；普通语音转文字又全是“嗯啊呃”的口癖废话。",
+      "value": "“系统级全局快捷键 + 说话自动去口癖成文 + 免费版也能用”，彻底干掉多余的第三方语音输入法，非常适合录制成 1 分钟“电脑打字提速 3 倍”实操短视频。",
+      "titleSuggestions": [
+        "《别再切窗口复制粘贴了！Claude 桌面端新功能 Quick Write：任何软件按住快捷键直接语音写回复》",
+        "《免费版也能用！Anthropic 上线跨应用语音神器 Quick Write，口述一秒变成高级书面语》"
+      ],
+      "hook": "写邮件、回消息还在切出软件去问 AI？Claude 刚上线一个全局快捷键，在任何网页按住说话，松手直接帮你把废话删干净写好回复！",
+      "outline": "展示多窗口切来切去的低效日常 → Quick Write 两大快捷键实操（语音直写 + 高亮选中改写） → 隐私边界说明（不截屏不存音频、排除终端密码框） → 开启设置与对比建议（CTA）。",
+      "gettingStarted": "更新 Mac/Windows/Linux 版 Claude 桌面客户端至最新版本，在设置中开启测试版 Quick Write 并绑定个人顺手的全局快捷键即可体验。",
+      "platformHeat": "AIbase 12 月 18 日 AI 日报重磅收录，配合语音模式覆盖文档/表格处理引发效率圈关注。",
+      "sources": [
+        {
+          "label": "AIbase 详细报道",
+          "url": "https://www.aibase.com/zh/news/32970"
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "categoryKey": "feature",
+      "categoryName": "AI 新功能速递",
+      "title": "Suno 推出免提示混音功能 Spin：搭载 v6 模型，不用写 Prompt 用滑块也能实时改曲",
+      "difficulty": "🟢 零代码小白即用",
+      "fact": "12 月 17 日，AI 音乐平台 Suno 正式推出全新功能 **Spin**，底层搭载 **Suno v6** 模型并同步面向 **Android 与 iOS** 全体用户开放。Spin 彻底打破以往高度依赖写英文音乐提示词的创作门槛：用户可以直接对现有曲目或自己创作的歌曲，通过**预设情绪、增减乐器、调整节奏、修改歌词**，以及拖动音量滑块与象限风格图来进行接近实时的混音再创作，同时保留提示词补充入口，并按订阅方案配发独立于歌曲积分之外的 Spin 额度。",
+      "audience": "短视频创作者 / AI 音乐玩家 / 零乐理基础的自媒体博主",
+      "painPoint": "以前用 Suno 写歌全靠猜英文风格词，一首歌某个乐器太吵或副歌不够燃想微调，只能重写提示词重新抽卡，成本高且不可控。",
+      "value": "“告别空白画布 + 可视化滑块/象限调音 + 独立额度”，听觉前后对比效果极具冲击力，极易做成“把一首平平无奇的歌 10 秒魔改成赛博摇滚”的爆款短视频。",
+      "titleSuggestions": [
+        "《终于不用背英文曲风词了！Suno 推出免提示混音神器 Spin，拖拖滑块就能实时改歌》",
+        "《AI 音乐告别抽卡？实测 Suno v6 加持的 Spin：增减乐器、一键换情绪太上头了！》"
+      ],
+      "hook": "以前用 AI 做歌全靠写小作文抽奖，现在 Suno 直接把调音台塞进手机里——不用写一个字提示词，滑块一拉整首歌风格瞬间大变！",
+      "outline": "吐槽写音乐 Prompt 抽卡痛点 → Suno Spin 核心界面与象限/滑块玩法演示 → 一首歌 3 种风格实时 Remix 听感对比 → 手机双端体验与额度提示（CTA）。",
+      "gettingStarted": "更新 iOS 或 Android 端 Suno App，选中任意已有曲目或个人作品进入 Spin 混音模式，通过情绪象限图与乐器滑块即可实时生成新版本。",
+      "platformHeat": "AIbase 12 月 18 日 AI 日报头条重点推荐（热度 58+），引发音乐与视频配乐创作者热议。",
+      "sources": [
+        {
+          "label": "AIbase 详细报道",
+          "url": "https://www.aibase.com/zh/news/32968"
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "categoryKey": "tool",
+      "categoryName": "新颖实用 AI 工具",
+      "title": "fastrepl/anarlog：GitHub 1.17 万星开源本地会议记事本，Granola 的 Rust 原生替代品",
+      "difficulty": "🟢 零代码小白即用",
+      "fact": "登上 GitHub Trending 的 **fastrepl/anarlog**（MIT 开源协议）是一款主打 **Local-first（本地优先）** 的开源会议纪要工具，被社区视为热门付费工具 Granola 的原生替代品。与传统会议软件会往会议室强行拉进一个“录音机器人”不同，Anarlog **无需任何 Bot 入会**，直接监听本机系统音频，支持在本机离线完成语音转录，并将所有笔记存放在本地 **SQLite** 数据库中；界面采用 **Rust/GPUI** 原生开发，同时支持自带 API 密钥（BYOK）。",
+      "audience": "远程办公职场人 / 对会议隐私敏感的团队 / Mac 效率工具控",
+      "painPoint": "开会时拉个第三方 AI 机器人进会议室既尴尬又容易引发客户反感，商业会议纪要工具不仅按月收费，还得把公司机密录音上传到云端服务器。",
+      "value": "“100% 开源免费 + 隐身无 Bot 参会 + 本地 SQLite 数据不出电脑 + Rust 极速原生颜值”，直击打工人开会偷懒与数据保密双重刚需。",
+      "titleSuggestions": [
+        "《开会再也不用拉尴尬的 AI 机器人了！GitHub 1.1 万星开源记事本 Anarlog，全部纪要存在本地》",
+        "《免费替代 Granola！这个 Rust 写的本地 AI 会议神器，断网也能自动听会写总结》"
+      ],
+      "hook": "每次开会拉个 AI 机器人进群都被老板和客户盯？GitHub 刚火起来的这个开源神器，隐身听你电脑声音，断网都能把会议纪要整理好！",
+      "outline": "开会拉 Bot 参会的社死瞬间 → Anarlog 四大亮点拆解（无 Bot 监听系统音频、本地转录、SQLite 隐私存储、BYOK） → 实际会议演示效果 → 下载安装地址（CTA）。",
+      "gettingStarted": "从 GitHub 仓库或官网 `anarlog.so/download` 下载桌面安装包，授予系统音频录制权限，选择本地转录模型或填入自有 API Key 即可开箱使用。",
+      "platformHeat": "GitHub Trending 榜单 **Rank #10**，累计 **11,750 Stars**、940 Forks，单日新增 **+533 Stars**。",
+      "sources": [
+        {
+          "label": "GitHub - fastrepl/anarlog",
+          "url": "https://github.com/fastrepl/anarlog"
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "categoryKey": "tool",
+      "categoryName": "新颖实用 AI 工具",
+      "title": "debpalash/VoiceStudio：GitHub 13.1 万星全本地 ElevenLabs 开源替代品，支持 646 种语言",
+      "difficulty": "🟡 低门槛配置",
+      "fact": "在 GitHub Trending 持续飙升的 **debpalash/VoiceStudio**（累计突破 13.1 万 Stars）定位为完全在本地设备运行的 **ElevenLabs 开源替代方案**。它可以在笔记本、台式机、服务器乃至平板与手机端运行，一站式覆盖**声音克隆（Voice Cloning）、音色设计、视频配音（Dubbing）、语音听写、音频转录与有声书制作**六大高频场景，支持多达 **646 种语言**，让个人创作者零账单压力拥有专业级 AI 语音工作室。",
+      "audience": "短视频配音博主 / 有声书与广播剧创作者 / 出海视频翻译团队",
+      "painPoint": "ElevenLabs 等商业语音工具虽然效果好，但按字符计费价格昂贵，做长视频或出海多语种配音分分钟烧掉几百美元，且有声纹隐私顾虑。",
+      "value": "“13 万星现象级开源 + 646 种语言 + 全本地免费运行”，对所有做短视频口播、AI 漫剧、跨境带货配音的受众都是实打实的省钱核武器。",
+      "titleSuggestions": [
+        "《13 万星开源神作！完全本地运行的 ElevenLabs 替代品，支持 646 种语言克隆配音》",
+        "《别再花冤枉钱充语音会员了！VoiceStudio 实测：自己电脑就能跑的视频配音+声音克隆工作室》"
+      ],
+      "hook": "还在每个月花几百块买 AI 配音额度？GitHub 上一个 13 万星的开源项目，直接把支持 646 种语言的语音克隆工作室免费搬进你电脑里！",
+      "outline": "对比商业配音平台高昂账单痛点 → VoiceStudio 六大功能全景展示（克隆/设计/配音/转录/有声书） → 中文与多语种实测对比 → 本地硬件配置建议与下载指路（CTA）。",
+      "gettingStarted": "可直接在 GitHub Releases 下载对应桌面端安装包，或按 README 指引在本地 Python 环境部署运行，支持根据设备性能切换不同规模语音模型。",
+      "platformHeat": "GitHub Trending 榜单 **Rank #14**，累计 **131,458 Stars**、14,812 Forks，单日新增 **+659 Stars**。",
+      "sources": [
+        {
+          "label": "GitHub - debpalash/VoiceStudio",
+          "url": "https://github.com/debpalash/VoiceStudio"
+        }
+      ]
+    },
+    {
+      "order": 6,
+      "categoryKey": "tool",
+      "categoryName": "新颖实用 AI 工具",
+      "title": "Skypro：抖音 1.4 万赞开源 Mac 神器，让 AI 控屏彻底解决“防截屏黑屏 + 键鼠检测”",
+      "difficulty": "🟡 低门槛配置",
+      "fact": "针对当前 AI 控屏（Computer Use）最头疼的两大工程难题——遇到加密/防截屏窗口直接变黑看不见，以及模拟点击一出手就被目标软件识别进程 PID 弹窗告警——抖音技术博主“过年玩 AI”耗时两天在 **MIT 协议**下免费开源了 **Skypro**（支持 macOS Apple Silicon）。它通过**底层窗口镜像**让防截屏画面清晰可见，并借助**内核虚拟键鼠**拦截合成点击后从内核原生重发，实测被系统识别为真实物理键鼠，且做到**无 Hook、零注入、免关 SIP**。",
+      "audience": "Computer Use 自动化玩家 / Mac 开发者 / 跨境电商与 RPA 测试人员",
+      "painPoint": "不管是 OpenAI Skydive 还是 Claude Computer Use，一碰到银行、金融、聊天等带保护的客户端窗口就“变瞎”或被反自动化风控直接封拦截。",
+      "value": "切中“Computer Use 真正落地最后一公里”硬核痛点，“无 Hook、免关 SIP、内核原生键鼠”技术含金量极高，话题性十足（注意科普时需强调合规授权与风控边界）。",
+      "titleSuggestions": [
+        "《AI 控电脑遇到防截屏黑屏怎么办？抖音 1.4 万赞开源神器 Skypro：无注入原生过检测》",
+        "《比普通 Computer Use 强在哪？拆解开源工具 Skypro 如何用内核虚拟键鼠让 AI 稳稳控屏》"
+      ],
+      "hook": "你让 AI 替你操作电脑，结果一打开加密软件直接黑屏，点一下就弹窗告警？今天这个免费开源的 Mac 工具，直接从底层把这两座大山平了！",
+      "outline": "Computer Use 实战常见翻车现场（黑屏/风控告警） → Skypro 两大底层黑科技通俗拆解（窗口镜像 + 内核虚拟键鼠） → 免关 SIP 三步安全安装演示 → 合规使用提醒（CTA）。",
+      "gettingStarted": "专为 Apple Silicon 芯片的 Mac 设计，视频末尾附有 3 步系统权限放行安装教程；建议仅用于个人合规自动化办公与软件 UI 测试场景。",
+      "platformHeat": "抖音单条开源发布视频收获 **14,000+ 点赞**，精准踩中 `#skydive` 与 `#computeruse` 热门话题。",
+      "sources": [
+        {
+          "label": "抖音开源发布原视频",
+          "url": "https://www.douyin.com/video/7720577270850555186"
+        }
+      ]
+    },
+    {
+      "order": 7,
+      "categoryKey": "tip",
+      "categoryName": "实用 AI 提效技巧",
+      "title": "告诉 Agent 用 fxtwitter 免费 API：零配置解决 AI 抓不动 X 推文与长文章的顽疾",
+      "difficulty": "🟢 零代码小白即用",
+      "fact": "平时我们想让 AI Agent 帮自己总结、翻译某条 X（Twitter）爆款推文或 X Article 长文时，经常因为网页反爬或需要登录而直接读取失败。著名 AI 博主宝玉（@dotey）在 12 月 20 日最新实操中分享了一个极简技巧：只需在对话中明确告诉你的 Agent **使用开源免费的 fxtwitter API** 进行请求即可——其 API 限额高达**每 IP 每分钟 1000 次请求**，普通日常总结、资料整理完全够用，甚至部分工具（如 Antigravity）已能自动调用。",
+      "audience": "自媒体信息收集者 / Claude Code、Codex、Antigravity 等 Agent 用户",
+      "painPoint": "每次把 X 链接扔给 AI 让它总结长推文，AI 总回复“无法访问该页面或需要登录”，最后还得自己手动一段段复制粘贴。",
+      "value": "“一句话提示词即可解锁 + 每分钟 1000 次免费额度”，属于立竿见影的“信息差级”小技巧，极短视频就能讲透，收藏转发率极高。",
+      "titleSuggestions": [
+        "《别再手动复制 X 推文喂给 AI 了！告诉你的 Agent 用这个免费 API，长文章一秒全抓下来》",
+        "《为什么别人家的 AI 都能直接读懂推特长文？90% 的人不知道的 fxtwitter 隐藏技巧》"
+      ],
+      "hook": "每次把 X 上的神级长推文丢给 AI 总结，它都跟你说“打不开网页”？其实你只需要多加半句话，让它走这个免费开源接口！",
+      "outline": "展示 AI 读取 X 链接失败的常见报错 → 揭秘 fxtwitter API 原理与每分钟 1000 次限额 → 实操演示：把提示词/规则写进 Agent 记忆里一劳永逸 → 引导收藏配置（CTA）。",
+      "gettingStarted": "无需注册账号或申请开发者 Key，只需在提示词中叮嘱 Agent「访问 X/Twitter 链接时改用 fxtwitter API 请求」，或将该规则写入你的全局技能/偏好设置中。",
+      "platformHeat": "X 平台 12 月 20 日晚发布仅数小时即获 **14,000+ 浏览、380 点赞**，在中文 AI 圈快速扩散。",
+      "sources": [
+        {
+          "label": "X 原帖分享（@dotey）",
+          "url": "https://x.com/i/status/2134778081307173318"
+        }
+      ]
+    },
+    {
+      "order": 8,
+      "categoryKey": "tip",
+      "categoryName": "实用 AI 提效技巧",
+      "title": "X 317 万浏览年末爆火提问法：用 AI 的长期记忆做一次“个人 1% 竞争力审计”",
+      "difficulty": "🟢 零代码小白即用",
+      "fact": "12 月 19 日，X 上一条关于 AI 使用方式的短帖意外引爆 **317 万+ 阅读与 7,800+ 点赞**。作者 @daniel_mac8 建议每个人在年末做一件事：找一篇高质量的行业趋势长文（例如投资人 Elad Gil 对当下 AI 趋势的深度思考），将其发给**拥有你最多历史上下文记忆的 AI Agent**（作者使用了 GPT-6.3 Astra 的持久模式 Persistent Mode），并附上这段指令：**“假设这篇文章是对的。基于你对我的一切了解，给我至少 5 条我能立刻采取的个人行动，确保我处于 AI 时代的 1% 头部行列。”**",
+      "audience": "所有职场人 / 超级个体 / 焦虑于 AI 时代被淘汰的普通学习者",
+      "painPoint": "看了一堆年度 AI 趋势文章，道理都懂却依然焦虑“这跟我自己具体有什么关系、我明天到底该干嘛”。",
+      "value": "把“高高在上的宏观趋势”和“AI 记住的你自己的过往经历/优缺点”直接碰撞，产出极其扎心且量身定制的行动清单，天然契合年底复盘与明年规划的情绪流量高峰。",
+      "titleSuggestions": [
+        "《317 万人围观的年底 AI 玩法！把趋势长文喂给最懂你的 Agent，让它给你做一次“1% 审计”》",
+        "《别再只让 AI 总结文章了！试试这句在 X 上爆火的提问词，看完它的回答后背发凉》"
+      ],
+      "hook": "年底看了无数篇 AI 趋势分析还是不知道明年怎么卷？X 上有 317 万人都在照抄这一句提问词——结果真的能把你看清醒！",
+      "outline": "年底知识焦虑共鸣 → 拆解爆款提示词核心逻辑（行业权威长文 × AI 对你的长期记忆） → 实操演示 GPT/Claude 输出的 5 条扎心个人建议 → 附可复制 Prompt 模板（CTA）。",
+      "gettingStarted": "一定要发给你平时使用频率最高、开启了 Memory（记忆）或持久模式且了解你职业背景的 AI 会话，而不是新建一个空白陌生窗口。",
+      "platformHeat": "X 平台 12 月 19 日发布，单帖狂揽 **3,174,922 浏览量、7,808 点赞**。",
+      "sources": [
+        {
+          "label": "X 爆款原帖（@daniel_mac8）",
+          "url": "https://x.com/i/status/2134103444801638642"
+        }
+      ]
+    },
+    {
+      "order": 9,
+      "categoryKey": "tip",
+      "categoryName": "实用 AI 提效技巧",
+      "title": "5 分钟用开源 Orca 组建多 AI 团队：1 张图 + 1 句话自动跑完长图、宣传片与官网",
+      "difficulty": "🟡 低门槛配置",
+      "fact": "多模型各有长处，但人工在多个窗口之间充当“搬运工”实在太累。抖音博主“阿基拉Akira”实操演示了如何用免费开源工具 **Orca**，在 5 分钟内把 **Claude、Codex、Gemini 和即梦** 编排成一个分工明确的“AI 创业团队”。使用者只需输入**一张产品图和一句话需求**，系统就能自动接力跑完**需求文档撰写 → 详情长图生成 → 15 秒宣传片制作 → 产品官网搭建**全流程，彻底告别来回复制粘贴。",
+      "audience": "一人公司创业者 / 电商视觉与运营团队 / 独立开发者",
+      "painPoint": "Claude 写文案强、Gemini 生图审美在线、即梦适合中文海报、Codex 写网页快，但平时全靠自己一个窗口一个窗口手动复制传递。",
+      "value": "把海内外顶流模型与国产爆款（即梦）串成全自动商业流水线，“一张图+一句话=全套上线物料”的演示画面极具视觉冲击力，非常适合做实操流干货。",
+      "titleSuggestions": [
+        "《别再自己当 AI 搬运工了！用开源工具 Orca 把 Claude、Gemini 和即梦组成自动打工天团》",
+        "《5 分钟搭好 AI 创业团队！丢进一张产品图，自动吐出需求文档、15 秒宣传片和官网》"
+      ],
+      "hook": "写文案找 Claude、画图找即梦和 Gemini、写网页找 Codex，你每天是不是都在当几个 AI 之间的复制粘贴员？5 分钟用这个开源工具让它们自己组队干活！",
+      "outline": "展示多窗口复制粘贴的低效痛点 → 揭秘 Orca 多 Agent 编排架构（四大模型各自角色） → 1 张产品图从需求到官网成片全流程演示 → 配置门槛与适用场景（CTA）。",
+      "gettingStarted": "需按开源文档配置 Orca 并接入各家对应模型/工具接口，建议先从一个标准化小产品落地页+宣传物料流水线跑通验证。",
+      "platformHeat": "抖音单条实操教程收获 **22,000+ 点赞**，是近期多 Agent 协同落地的热门标杆案例。",
+      "sources": [
+        {
+          "label": "抖音实操原视频",
+          "url": "https://www.douyin.com/video/7714212915049467176"
+        }
+      ]
+    },
+    {
+      "order": 10,
+      "categoryKey": "agent",
+      "categoryName": "AI 编程与 Agent 落地",
+      "title": "Google Research 开源 Harness²：让 AI 自己迭代提示词、记忆与 Skills，评测暴涨 11.5 分",
+      "difficulty": "🟡 低门槛配置",
+      "fact": "Google Research 正式以 Apache 2.0 协议开源了递归智能体优化框架 **Harness²**（arXiv 论文同步公开）。针对“AI 反复犯错还得人手去改 `AGENTS.md`、调提示词和 Skills”的痛点，Harness² 在**不改动任何模型权重**的前提下实现了双层递归自进化：任务级通过对比式 **Propose–Probe–Compose** 在同一任务上尝试多套编辑并择优组合，框架级则把有效经验持久化沉淀到记忆与 Skills 中。实测显示，在 GLM-5 与 Gemini 3.5 Flash 上办公、网页和编程综合评测最高提升 **11.5 分**，已支持 Codex 与 OpenCode，并提供无需 API Key 的本地 Demo。",
+      "audience": "Codex / OpenCode / Claude Code 深度用户 / AI Agent 开发者",
+      "painPoint": "每次遇到 Agent 反复踩同一个坑，都得人工停下来手写规则补丁、反复微调提示词，维护一套复杂的 Harness 累到怀疑人生。",
+      "value": "从“人调 AI”进化到“AI 自己给自己调 Harness”，省掉盲目花钱升级更贵模型的预算，既有顶级大厂科研背书，又有社区现成的“丢给 Codex 一键自检优化”提示词可抄。",
+      "titleSuggestions": [
+        "《别急着花钱换模型了！Google 开源 Harness²：让 AI 自己改提示词和 Skills，评测直接暴涨 11.5 分》",
+        "《Coding Agent 迎来自我进化！手把手把 Google 开源的 Harness² 接入你的 Codex 跑提效对比》"
+      ],
+      "hook": "平时用 Codex 或 Claude Code，AI 反复犯错是不是还得你自己动手改规则和提示词？Google Research 刚开源了一个框架，直接让 AI 自己优化自己！",
+      "outline": "直击“手调提示词和 AGENTS.md”的疲惫痛点 → 通俗拆解 Harness² 双层递归优化原理 → 实测成绩（GLM-5 / Gemini 3.5 Flash 涨 11.5 分） → 演示如何带安全回滚限制接入 Codex（CTA）。",
+      "gettingStarted": "可先运行官方提供的免 API Key 本地 Demo 体验效果；接入个人项目时，建议设置最大迭代次数、成本上限并要求保留原始配置备份，未经确认不覆写现有规则。",
+      "platformHeat": "GitHub Trending **Rank #8**，累计 **30,884 Stars**（单日 +352）；X 平台中文保姆级实操帖 12 月 18 日发布即获 **80,724 浏览、1,033 点赞**。",
+      "sources": [
+        {
+          "label": "GitHub - google-research/harness2",
+          "url": "https://github.com/google-research/harness2"
+        },
+        {
+          "label": "X 实战提示词解读（@Jackmudr）",
+          "url": "https://x.com/i/status/2133930537526137011"
+        }
+      ]
+    },
+    {
+      "order": 11,
+      "categoryKey": "agent",
+      "categoryName": "AI 编程与 Agent 落地",
+      "title": "Leonxlnx/cinetic：GitHub 日增 1,369 星，让 Coding Agent 写代码直出电影级发布短片",
+      "difficulty": "🟡 低门槛配置",
+      "fact": "登顶 GitHub Trending 前三甲的 **Cinetic v3**（`Leonxlnx/cinetic`）是一款专门为 Coding Agent 打造的动态图形与商业短片制作 Skill。只要在终端执行一行 `npx skills add Leonxlnx/cinetic --skill cinetic-studio` 安装，并向你的编程智能体提供一份产品发布、功能演示或科普简报，Cinetic Studio 就能驱动 Agent 自动完成**脚本撰写、画面动效编码、音乐卡点剪辑以及成片导出校验**——最终交付给你**1080p60 视频成片 + 随时可改的源代码**。",
+      "audience": "独立开发者 / 产品经理 / 技术型自媒体与 SaaS 创业团队",
+      "painPoint": "独立开发者做出好产品却不会用 AE/PR 剪出像 Apple 或线性风格那样酷炫的发布会宣传片，外包一条动效短片动辄上万元。",
+      "value": "“一行命令给 Agent 装上导演技能 + 既出 1080p60 成片又留源代码”，完美契合当下 X 上 83 万浏览的“AI Agent 做动画”热潮，实测成片展示极度吸睛。",
+      "titleSuggestions": [
+        "《GitHub 单日暴涨 1300 星！装上这个 Skill，让你的 Coding Agent 写代码拍出电影级产品发布片》",
+        "《独立开发者再也不用花钱找外包剪宣传片了！实测 Cinetic v3：一句话生成 1080p60 动效大片》"
+      ],
+      "hook": "你做了一个超酷的产品，却卡在不会剪发布宣传片？今天 GitHub 涨星最猛的技能包，直接让你的编程 Agent 兼职当动态设计导演！",
+      "outline": "展示独立开发者做宣传片的痛点与 Cinetic 惊艳 60 秒官方 Demo → 拆解“代码生成视频 + 音乐卡点 + 可二次修改源码”核心优势 → 一行命令安装 Skill 实战演示 → 商业接单与矩阵号场景拓展（CTA）。",
+      "gettingStarted": "直接运行 `npx skills add Leonxlnx/cinetic --skill cinetic-studio` 或将仓库中的 `skills/cinetic-studio` 复制到 Agent 技能目录，参考官方 `examples/launch` 案例即可上手。",
+      "platformHeat": "GitHub Trending **Rank #3**，累计 **6,827 Stars**、451 Forks，单日暴涨 **+1,369 Stars**（全榜日增最高之一）；同期 X 上“14 个让 AI Agent 精通动画的仓库”热帖浏览达 **83.7 万+**。",
+      "sources": [
+        {
+          "label": "GitHub - Leonxlnx/cinetic",
+          "url": "https://github.com/Leonxlnx/cinetic"
+        },
+        {
+          "label": "X 动画仓库热议趋势",
+          "url": "https://x.com/i/status/2133856551832093171"
+        }
+      ]
+    },
+    {
+      "order": 12,
+      "categoryKey": "agent",
+      "categoryName": "AI 编程与 Agent 落地",
+      "title": "Anthropic 免费公开 20 篇 AI Agent 工程“教科书”：从省 98.7% Token 到 16 个并行 Claude 写编译器",
+      "difficulty": "🔴 进阶开发 / 架构思维",
+      "fact": "Anthropic 自家工程团队近日无付费墙免费公开了一整套 **20 篇 AI Agent 构建深度文章**，在 X 上引发超过 53 万开发者围观收藏。全系列系统覆盖 **Patterns（工作流 vs 自主循环、Context Engineering）**、**Tools（用代码调用 MCP 将 Token 消耗从 15 万降至 2 千、暴降 98.7%；Agent Skills 渐进式按需加载）**、**Harnesses（规划者-构建者-批评者循环与大脑容器解耦）**、**Safety（OS 级沙盒隔离与 93% 提示自动分类器）** 以及 **At Scale（16 个并行 Claude 团队写出能启动 Linux 内核的 Rust C 编译器）** 五大工程章节。",
+      "audience": "Agent 架构师 / 全栈开发者 / AI 技术产品经理 / 硬核技术博主",
+      "painPoint": "市面上 Agent 概念满天飞，但真到自己上线复杂系统时，不知道什么时候用固定 Workflow、什么时候上 Multi-Agent，上下文一长 Token 就爆炸。",
+      "value": "目前全网含金量最高、最权威的官方工程一手教材，“用代码调用 MCP 省 98.7% Token”和“16 个并行 Claude 写编译器”自带硬核金句，最适合做成高客单价粉丝喜爱的深度拆解长视频或图文合集。",
+      "titleSuggestions": [
+        "《53 万人疯存！Anthropic 工程师免费放出 20 篇 Agent 教科书，看完少走一年弯路》",
+        "《Token 从 15 万降到 2 千！拆解 Anthropic 官方 Agent 实战圣经最核心的 3 个工程秘密》"
+      ],
+      "hook": "别再看二手营销号讲 Agent 概念了！Anthropic 自家工程师刚刚把压箱底的 20 篇实战教科书全部免费公开——光其中一招就能让 MCP 省掉 98.7% 的 Token！",
+      "outline": "教材权威性背书引入 → 五大篇章全景地图导览 → 精讲最值得今晚先读的 3 篇（Building effective agents / Context engineering / Code execution with MCP） → 整理好阅读清单引导收藏（CTA）。",
+      "gettingStarted": "推荐普通开发者先从《Building effective agents》《Context engineering》和《Code execution with MCP》三篇入手，直接把其中“按需加载 SKILL.md”和“结构化压缩笔记”思路用到自己的 Claude Code 或工作流中。",
+      "platformHeat": "X 平台系统导读贴单条收获 **533,378 浏览量、5,511 点赞**，成为本周末开发圈转发率最高的技术合集。",
+      "sources": [
+        {
+          "label": "X 原文 20 篇完整导览索引",
+          "url": "https://x.com/i/status/2133530353814192356"
+        }
+      ]
+    }
+  ]
+}
