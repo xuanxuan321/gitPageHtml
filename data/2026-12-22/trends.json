@@ -1,0 +1,335 @@
+{
+  "date": "2026-12-22",
+  "fetchedAt": "2026-12-22 08:01 CST",
+  "platforms": [
+    "AIbase 日报",
+    "36氪",
+    "Product Hunt",
+    "GitHub Trending",
+    "小红书",
+    "抖音",
+    "YouTube",
+    "X (Twitter)"
+  ],
+  "editorialLead": "今天全网 AI 圈呈现**“大厂双线落地 + Agent 工程自我进化”**的鲜明风向：**模型与应用端**，Anthropic 突然发布 **Claude Opus 5.6 与 Sonnet 5.6**（编程与视觉设计能力升级且 API 不涨价），OpenAI 推出全双工 **GPT-Live-1.2** 为 ChatGPT 增加实时视频与屏幕共享，美团则上线自带 AI 钱包闭环履约的个人生活智能体 **「小美」**；**工程与生产力端**，GitHub 榜首 **Cinetic** 让 Coding Agent 写代码直接导演电影级产品发布片，Google Research 开源 **Harness²** 让 Agent 自我优化提效 11.5 分，斯坦福 **CS329Z** 200 万播放硬核工程课也已全套免费开放。",
+  "topPick": {
+    "title": "《加量不加价！Claude Opus 5.6 / Sonnet 5.6 突然发布：编程和视觉设计强到离谱？》",
+    "reason": "当地时间 12 月 21 日晚官宣、今天（12 月 22 日）早晨 36氪第一时间快讯跟进，正处于中文自媒体第一波信息差抢发窗口期；核心升级精准踩中“编程、视觉理解、网页设计与 API 定价不变”四大高关注点，既能单测复杂前端与代码重构，又可顺势与近期 GPT-6.3 Astra 形成旗舰对比叙事，是今天抢占头部流量的最稳首选。",
+    "sourceLabel": "36氪 Claude 5.6 快讯",
+    "sourceUrl": "https://36kr.com/newsflashes/4122615879110918?f=rss"
+  },
+  "items": [
+    {
+      "order": 1,
+      "categoryKey": "feature",
+      "categoryName": "AI 新功能速递",
+      "title": "Anthropic 发布 Claude Opus 5.6 与 Sonnet 5.6：强化编程与视觉设计能力，API 加量不加价",
+      "difficulty": "🟢 零代码小白即用",
+      "fact": "当地时间 12 月 21 日，Anthropic 正式发布新一代主力模型 **Claude Opus 5.6** 与 **Claude Sonnet 5.6**，重点提升复杂编程、深度分析、视觉理解及网页/UI 设计能力，并在高风险领域强化安全防护。尤为关键的是，新模型 **API 定价与前代完全一致**（其中 Opus 5.6 为每百万输入 Token 4 美元），发布后迅速在 X 平台引发开发者实测与提示词热潮。",
+      "audience": "AI 编程玩家 / 产品与 UI 设计师 / 独立开发者 / 大模型对比测评受众",
+      "painPoint": "前代模型在复杂前端视觉还原与长链路代码重构上仍有瓶颈，且开发者普遍担心新一代旗舰模型发布伴随涨价。",
+      "value": "“代际升级 + 编程与视觉设计双强化 + API 不涨价”，自带强破圈新闻热度，极适合第一时间做前端复刻、代码重构或与 GPT-6.3 Astra 的同题横评内容。",
+      "titleSuggestions": [
+        "《加量不加价！Claude Opus 5.6 / Sonnet 5.6 突然发布：编程和视觉设计强到离谱？》",
+        "《别只盯着 GPT-6.3 了！Anthropic 深夜放出 Claude 5.6 双雄，前端与 Coding 实测谁更顶？》"
+      ],
+      "hook": "就在刚刚，Anthropic 甩出 Claude Opus 5.6 和 Sonnet 5.6 两张王牌——关键是编程和视觉设计能力大幅增强，API 价格居然一分没涨！",
+      "outline": "凌晨突发快报 → 四大核心升级拆解（编程、分析、视觉理解、设计能力与安全防护） → 同题实战对比（复刻复杂网页/修 Bug） → 行动号召（评论区留言你最想测的任务）。",
+      "gettingStarted": "已在 Claude 官方对话端与 API 同步上线，可直接切换至 Opus 5.6 或 Sonnet 5.6 体验；若做工作流搭建测试，可结合 X 热门的 Agent 团队构建提示词一起验证。",
+      "platformHeat": "36氪 12 月 22 日早间快讯第一时间报道；X 平台 `@claudeai` 官方公告引爆转发，海外博主连夜分享 Claude Opus 5.6 实测指令贴。",
+      "sources": [
+        {
+          "label": "36氪官方快讯",
+          "url": "https://36kr.com/newsflashes/4122615879110918?f=rss"
+        },
+        {
+          "label": "X @claudeai 官方原帖",
+          "url": "https://x.com/claudeai/status/2135097185549070631"
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "categoryKey": "feature",
+      "categoryName": "AI 新功能速递",
+      "title": "美团推出个人智能体 App「小美」：一句话点外卖打车订座 + AI 钱包闭环履约",
+      "difficulty": "🟢 零代码小白即用",
+      "fact": "12 月 21 日，美团正式推出面向个人用户的生活智能体 App **「小美」**，主打“一句话搞定外卖、打车与餐厅订座”等高频刚需场景。与传统仅停留在对话推荐的助手不同，美团同步上线了 **AI 钱包**，打通了从自然语言下单到自动支付履约的完整商业闭环。",
+      "audience": "日常通勤上班族 / 效率党 / 国产 AI 应用观察者 / 生活方式自媒体受众",
+      "painPoint": "多数聊天 AI 只能给出文字推荐，点外卖、打车、订餐厅依然要人手切回多个 App 逐个点选付款。",
+      "value": "把 AI Agent 拉进普通人每天都会遇到的“吃喝出行”大众场景，且自带“AI 钱包自动花钱”的天然争议话题（便利性 vs 消费安全），评论区互动率极高。",
+      "titleSuggestions": [
+        "《美团也下场做个人 Agent 了！实测新 App「小美」：一句话点外卖打车，居然还自带 AI 钱包？》",
+        "《以后不用自己划手机点外卖了？美团「小美」上线，让 AI 替你花钱订座到底靠不靠谱！》"
+      ],
+      "hook": "当海外还在卷 AI 帮写代码，美团直接把 AI 塞进了你的生活——现在说一句话，它连外卖、打车带付钱全给你包圆了！",
+      "outline": "生活繁琐痛点引入 → 实测「小美」三大核心场景（外卖、打车、订座） → 深扒「AI 钱包」闭环履约与二次确认安全边界 → 行动号召（投票：你敢把钱包授权给 AI 吗？）。",
+      "gettingStarted": "下载体验美团「小美」App 后，建议先用低客单价的日常点餐或通勤打车测试语义理解准确度，并重点查看 AI 钱包的额度限制与确认机制。",
+      "platformHeat": "12 月 21 日登上 AIbase 日报头版头条，单日连占三条热点新闻（App 上线、生活场景落地、AI 钱包闭环）。",
+      "sources": [
+        {
+          "label": "AIbase：小美 App 与 AI 钱包",
+          "url": "https://www.aibase.com/zh/news/33010"
+        },
+        {
+          "label": "AIbase：一句话外卖打车订座",
+          "url": "https://www.aibase.com/zh/news/33014"
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "categoryKey": "feature",
+      "categoryName": "AI 新功能速递",
+      "title": "OpenAI 发布全双工模型 GPT-Live-1.2：ChatGPT 新增实时视频与屏幕共享",
+      "difficulty": "🟢 零代码小白即用",
+      "fact": "OpenAI 正式推出全新全双工多模态模型 **GPT-Live-1.2**，为 ChatGPT 新增低延迟的**实时视频对话与屏幕共享**能力，使 AI 能够像真人视频连线一样实时观察用户的摄像头画面或电脑屏幕并随时语音回应。同期消息还显示，OpenAI 正为三星开发免动手语音唤醒功能 **“Hey ChatGPT”**，持续抢占移动端系统级入口。",
+      "audience": "ChatGPT 日常用户 / 职场办公族 / 数码科技观众 / 软件与外语学习者",
+      "painPoint": "遇到复杂软件操作、英文网页或报错界面时，来回截图贴进聊天框不仅费时，还常常说不清楚鼠标点哪里。",
+      "value": "“AI 实时看屏幕 + 语音随时指点”是极富视觉冲击力的短视频演示题材，一镜到底实测教软件操作或排查问题，极易吸引大众点赞收藏。",
+      "titleSuggestions": [
+        "《ChatGPT 长眼睛了！GPT-Live-1.2 上线实时视频+屏幕共享，遇到问题直接语音指屏幕！》",
+        "《OpenAI 杀向手机底层！GPT-Live-1.2 实测 + “Hey ChatGPT” 曝光，Siri 坐得住吗？》"
+      ],
+      "hook": "以后用电脑遇到不会的操作，真不用截图问 AI 了——直接把屏幕共享给 GPT-Live-1.2，它能看着你界面实时教你点！",
+      "outline": "对比传统“截图提问”的笨重流程 → 一镜到底演示 GPT-Live-1.2 屏幕共享与实时视频识别 → 解析全双工交互与三星“Hey ChatGPT”战略布局 → 行动号召（CTA）。",
+      "gettingStarted": "在支持最新实时功能的 ChatGPT 客户端开启语音对话后，点击屏幕共享或摄像头图标即可体验，建议用复杂软件操作作为实测案例。",
+      "platformHeat": "AIbase 重点新闻双条收录（GPT-Live-1.2 发布与三星“Hey ChatGPT”曝光），引发多模态实时交互广泛关注。",
+      "sources": [
+        {
+          "label": "AIbase：GPT-Live-1.2 发布",
+          "url": "https://www.aibase.com/zh/news/32993"
+        },
+        {
+          "label": "AIbase：三星 Hey ChatGPT 曝光",
+          "url": "https://www.aibase.com/zh/news/33017"
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "categoryKey": "tool",
+      "categoryName": "新颖实用 AI 工具",
+      "title": "Raycast Agents：登顶 Product Hunt 今日榜首，一个 Mac 快捷键统管 Claude Code 与 Codex",
+      "difficulty": "🟡 低门槛配置",
+      "fact": "今日登顶 Product Hunt 榜单第 1 名的 **Raycast Agents**（由 Raycast 团队亲自推出），允许 Mac 用户直接在一个桌面效率启动器内同时运行与调度 **Claude Code** 和 **Codex** 编程智能体，彻底告别在十几个终端标签页之间来回切换的割裂感。",
+      "audience": "macOS 重度用户 / Claude Code 与 Codex 开发者 / Vibe Coding 创业者",
+      "painPoint": "同时用 Claude Code 做重构、Codex 写脚本时，终端窗口开满屏幕，查看任务状态和切换上下文极其混乱。",
+      "value": "Mac 效率圈顶流软件 Raycast 与两大顶尖 Coding Agent 的结合，兼具高颜值 UI 演示效果与真实开发提效价值，非常吸粉极客与效率受众。",
+      "titleSuggestions": [
+        "《Mac 党狂喜！今天 Product Hunt 第一名：用 Raycast 一键召唤 Claude Code 和 Codex！》",
+        "《别再开十几个黑框终端了！Raycast Agents 实测：一个快捷键统管两大顶级 Coding Agent》"
+      ],
+      "hook": "Mac 上用 AI 写代码，最烦的就是终端窗口开了一堆切来切去——今天 Product Hunt 榜首直接把 Claude Code 和 Codex 塞进了 Raycast！",
+      "outline": "多终端切换混乱痛点 → 演示 Raycast Agents 快捷键统一呼出 Claude Code 与 Codex → 并行任务管理实测 → 安装前置条件与避坑（CTA）。",
+      "gettingStarted": "需在 macOS 上安装 Raycast 并提前配置好 Claude Code 或 Codex CLI 环境，通过 Product Hunt 页面即可直达官方更新入口。",
+      "platformHeat": "Product Hunt 今日新品榜单 **Rank #1**。",
+      "sources": [
+        {
+          "label": "Product Hunt - Raycast Agents",
+          "url": "https://www.producthunt.com/products/raycast"
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "categoryKey": "tool",
+      "categoryName": "新颖实用 AI 工具",
+      "title": "VoiceStudio：13.3 万星开源全本地 ElevenLabs 平替，支持 646 种语言配音与声音克隆",
+      "difficulty": "🟡 低门槛配置",
+      "fact": "位列今日 GitHub Trending 第 4 名的 **debpalash/VoiceStudio**，是一款完全开源、支持 100% 本地离线运行的 **ElevenLabs 平替方案**。它集成了声音克隆、音色设计、视频配音（Video Dubbing）、语音听写转录与有声书制作等功能，支持多达 **646 种语言**，让个人创作者无需再为高昂的云端配音按字计费买单。",
+      "audience": "短视频与有声书创作者 / 出海内容译制团队 / 独立开发者 / 本地 AI 部署玩家",
+      "painPoint": "商用 AI 配音服务价格不菲，且涉密或商业项目素材直接上传云端存在数据与隐私顾虑。",
+      "value": "“13.3 万星 + 开源平替 ElevenLabs + 646 种语言 + 全本地运行”，直接帮创作者省掉真金白银的订阅费，天然自带高收藏保姆教程属性。",
+      "titleSuggestions": [
+        "《13 万星爆火开源！完全免费的本地 ElevenLabs 平替 VoiceStudio，支持 646 种语言配音克隆！》",
+        "《别再花冤枉钱买配音会员了！本地部署 VoiceStudio 实测：几秒克隆音色+一键给视频配多语种》"
+      ],
+      "hook": "做视频配音、有声书还在每月给海外平台交高昂订阅费？GitHub 上这个 13 万星的开源神器，断网在本地就能直接平替 ElevenLabs！",
+      "outline": "展示商用配音高昂账单痛点 → 拆解 VoiceStudio 五大核心能力 → 实测声音克隆与视频配音自然度 → GitHub 仓库与本地硬件要求指路（CTA）。",
+      "gettingStarted": "项目基于 Python 开发，建议按 GitHub README 使用隔离环境安装依赖，具备独立显卡的本地设备可获得更流畅的推理速度。",
+      "platformHeat": "GitHub Trending 今日 **Rank #4**，累计 **133,111 Stars**、14,963 Forks，单日新增 **+1,640 Stars**。",
+      "sources": [
+        {
+          "label": "GitHub - debpalash/VoiceStudio",
+          "url": "https://github.com/debpalash/VoiceStudio"
+        }
+      ]
+    },
+    {
+      "order": 6,
+      "categoryKey": "tool",
+      "categoryName": "新颖实用 AI 工具",
+      "title": "腾讯设计 Ardot 正式登陆 WorkBuddy：改文案不用重新出图，设计稿可逐层编辑并直出代码",
+      "difficulty": "🟢 零代码小白即用",
+      "fact": "12 月 21 日，腾讯设计智能体 **Ardot** 正式接入 **WorkBuddy** 工作台。针对传统 AI 生图“改一个字就要重画整张图”的痛点，Ardot 支持对生成的设计稿进行**逐层编辑**，修改文案与局部组件完全不影响既有画面质感，并且能够**直接输出工程代码**，将海报、网页与 UI 设计直接变为可部署页面。",
+      "audience": "电商美工 / 自媒体封面创作者 / 产品经理 / 独立开发者",
+      "painPoint": "用 AI 出完海报或界面图后，哪怕只改一个错别字或换个按钮位置，都得重新抽卡甚至进 PS 精修，拿到图还得让前端从头写代码。",
+      "value": "“改文案不用重新出图 + 分层编辑 + 直出代码”，精准打中所有内容运营与设计开发协作痛点，前后对照演示效果极佳，且国内直连零门槛。",
+      "titleSuggestions": [
+        "《做图再也不用抽卡了！腾讯设计 Ardot 登陆 WorkBuddy：支持逐层改字，还能直出代码！》",
+        "《设计师和前端都要看呆了：AI 生成的画面终于能分层修改，改个文案再也不用重画整张图！》"
+      ],
+      "hook": "用 AI 画海报最崩溃的瞬间是什么？图很好看，但错了一个字，改完重画整张脸都变了！腾讯刚刚上线的这个功能终于把这事儿解决了！",
+      "outline": "还原 AI 生图改字崩坏名场面 → 拆解 Ardot 在 WorkBuddy 中的两大突破（逐层编辑 + 直出工程代码） → 实战落地场景展示（封面/活动落地页） → 行动号召（CTA）。",
+      "gettingStarted": "在 WorkBuddy 平台中直接调用腾讯设计 Ardot 能力即可，先生成基础设计稿再逐层调整文字与元素，最后按需导出前端代码。",
+      "platformHeat": "12 月 21 日登上 AIbase 日报头版推荐，与近期爆火的 WorkBuddy 生态形成强协同效应。",
+      "sources": [
+        {
+          "label": "AIbase：腾讯设计 Ardot 登陆 WorkBuddy",
+          "url": "https://www.aibase.com/zh/news/33009"
+        }
+      ]
+    },
+    {
+      "order": 7,
+      "categoryKey": "tip",
+      "categoryName": "实用 AI 提效技巧",
+      "title": "年底必存「AI 个人系统架构师」元提示词：5 分钟让 ChatGPT/Claude 自动沉淀记忆与 Skills",
+      "difficulty": "🟢 零代码小白即用",
+      "fact": "X 平台一条爆火实操帖提供了一段可直接复制的**“个人 AI 系统架构师”元提示词（Meta-Prompt）**：只需将其发给 ChatGPT 或 Claude，AI 就会自动扫描它能访问到的聊天历史、记忆、项目文件与日常工作流，找出你反复手动操作、重复解释背景的环节，并**按“每周节省小时数”排序，直接帮你写出可移植记忆文件、可复用 Skills、专属 Agent 与自动化脚本**。",
+      "audience": "ChatGPT / Claude 重度用户 / 年终复盘职场人 / 一人公司与自媒体博主",
+      "painPoint": "用了一年 AI 却积累了一堆碎片对话，每天新开窗口还得重新介绍自己，想自动化提效又不知道从哪一步开始整理。",
+      "value": "精准踩中“年末复盘 + 2027 新年提效”的情绪拐点，且 Prompt 强制要求 AI“别给我列 30 天学习计划，直接帮我把文件和脚本建好”，实操感拉满，收藏转发率极高。",
+      "titleSuggestions": [
+        "《70 万人围观的神级提示词！新年之前发给 ChatGPT/Claude，5 分钟把一整年的活全自动化！》",
+        "《别让你的 AI 聊天记录吃灰了！用这段“系统架构师”指令，让它自己把你重复干的活写成 Skills》"
+      ],
+      "hook": "如果你平时嫌学搭 Agent 太麻烦，千万别错过这条刚刚火遍外网的提示词——只需 5 分钟，让你的 AI 翻完你一年的记录，自己给自己写好自动化技能！",
+      "outline": "年底碎片对话痛点引入 → 拆解 Meta-Prompt 的四大狠招（盘点重复劳动/沉淀可移植记忆与 Skills/按省时排序/拒绝教程直接交付） → 实测生成效果展示 → 评论区领汉化版提示词（CTA）。",
+      "gettingStarted": "直接把原帖中的系统架构师提示词复制到已开启记忆（Memory）或挂载了个人项目目录的 ChatGPT / Claude 中运行，遇到高风险权限操作时它会自动停下等你确认。",
+      "platformHeat": "X 平台 12 月 20 日发布后单帖收获 **68.2 万+ 浏览量、1,651 点赞**。",
+      "sources": [
+        {
+          "label": "X 爆款元提示词原帖",
+          "url": "https://x.com/i/status/2134647159907889222"
+        }
+      ]
+    },
+    {
+      "order": 8,
+      "categoryKey": "tip",
+      "categoryName": "实用 AI 提效技巧",
+      "title": "零成本让 AI Agent 秒读 X 推文与长文章：提示词里加上 `fxtwitter API`",
+      "difficulty": "🟢 零代码小白即用",
+      "fact": "AI 博主宝玉（`@dotey`）12 月 20 日分享了一项立竿见影的情报工作流技巧：由于 X（Twitter）存在抓取限制，直接丢链接给 Agent 经常失败，其实只需在提示词中告知 Agent **调用开源免费的 `fxtwitter API`** 即可稳定读取推文及 X Article 长文章。该接口限流极其宽松（每 IP 每分钟高达 **1,000 次请求**），个人日常完全够用。",
+      "audience": "AI 自媒体创作者 / 行业情报追踪者 / Antigravity、Claude Code 及自建 Agent 用户",
+      "painPoint": "海外一手 AI 动态大多首发在 X 上，但普通大模型或脚本直接读 X 链接频繁报错，导致整理选题还得人工一条条复制。",
+      "value": "零费用、零 API Key 申请门槛、真正的一句话提效干货！任何用 Agent 做信息搜集的人看到都会立刻收藏试跑。",
+      "titleSuggestions": [
+        "《别再手动复制 X 长文章了！一句话让你的 AI Agent 免费抓推文，每分钟 1000 次随便用！》",
+        "《搞情报效率翻 10 倍！用开源免费的 fxtwitter API，让 AI 自动帮你读懂外网一手动态》"
+      ],
+      "hook": "每次丢个 X 链接给 AI，它都跟你说“无法访问”？其实根本不用花钱买官方 API，只需要在提示词里加这一个词，你的 Agent 就能秒抓长推文！",
+      "outline": "展示 Agent 读 X 链接失败的普遍痛点 → 介绍开源免费 `fxtwitter API`（每分钟 1000 次配额、支持 X Article） → 演示写入提示词/Skill 前后的抓取对比 → 行动号召（CTA）。",
+      "gettingStarted": "向支持联网或命令行工具的 Agent 发送 X 链接时，只需附带一句“请使用 fxtwitter API 获取该推文/文章内容”，或将其直接写入日常情报 Skill。",
+      "platformHeat": "X 平台 12 月 20 日发布即收获 **24.7 万+ 浏览量、3,831 点赞**。",
+      "sources": [
+        {
+          "label": "X @dotey 实操分享原帖",
+          "url": "https://x.com/i/status/2134778081307173318"
+        }
+      ]
+    },
+    {
+      "order": 9,
+      "categoryKey": "tip",
+      "categoryName": "实用 AI 提效技巧",
+      "title": "把 $200 额度当 $2000 用：Coding Agent「确定性约束」省 Token 核心工作流",
+      "difficulty": "🟡 低门槛配置",
+      "fact": "X 平台 12 月 21 日一篇引发热烈讨论的工程经验指出：在只有 200 美元/月有限额度时，高效驾驭 AI Agent 的核心在于**“把能交给确定性工具的事，绝不浪费 Token 让模型反复处理”**。具体包括五大原则：把 Agent 犯过的错写成 lint 规则或接口约束、确定性检查自动跑、用强类型和 lint 压缩模型自由发挥空间、严格控制无意义注释、把规范融入目录结构与文件命名。",
+      "audience": "Claude Code / Codex / Cursor 付费开发者 / 独立开发创业者 / 技术团队负责人",
+      "painPoint": "一遇到 Agent 写错代码就想着充值加预算或换更贵模型，结果 Token 账单飙升，代码质量却越来越失控。",
+      "value": "极具实战含金量的“反内耗省钱法”，用确定性工程护栏代替盲目烧钱，直接帮助付费用户省钱并提升代码一次通过率。",
+      "titleSuggestions": [
+        "《别再盲目充值加额度了！顶级开发者的省 Token 秘诀：把 AI 犯过的错全写进 Lint 规则！》",
+        "《为什么别人 $200 额度能干完你 $2000 的活？揭秘 AI Coding 省钱又稳的 5 条工程铁律》"
+      ],
+      "hook": "AI 写代码总是反复犯同一个低级错误、把你额度瞬间烧光？真正的高手从不靠多花钱堆算力，而是用确定性工具把 AI 的胡乱发挥锁死！",
+      "outline": "戳破“烧更多 Token 就能解决质量问题”误区 → 拆解 5 条确定性约束心法（Lint 堵错、强类型限位、目录命名即文档、精简注释） → 实际项目落地演示 → 行动号召（CTA）。",
+      "gettingStarted": "每次发现 Coding Agent 踩了同一个坑，不要仅在聊天窗口头纠正，直接让它把约束写进项目 lint 规则或 TypeScript 严格检查配置中。",
+      "platformHeat": "X 平台 12 月 21 日发布即收获 **22.6 万+ 浏览量、1,784 点赞**。",
+      "sources": [
+        {
+          "label": "X 省 Token 工作流原帖",
+          "url": "https://x.com/i/status/2134823746607431924"
+        }
+      ]
+    },
+    {
+      "order": 10,
+      "categoryKey": "agent",
+      "categoryName": "AI 编程与 Agent 落地",
+      "title": "Cinetic 登顶 GitHub Trending 第一：用 Coding Agent 写代码直接“导演”电影级产品大片",
+      "difficulty": "🟡 低门槛配置",
+      "fact": "今日强势登顶 GitHub Trending 总榜 **Rank #1** 的开源项目 **Leonxlnx/cinetic**（单日狂涨 +1,926 Stars），主打 **“Cinematic launch films and motion design from code, directed by your coding agent”**。它让开发者可以直接指挥 Claude Code、Codex 等 Coding Agent 通过编写 TypeScript 代码，精准生成带有高级动效与镜头语言的产品发布宣传片。",
+      "audience": "独立开发者 / SaaS 创始人 / 技术型自媒体团队 / 动效与前端创作者",
+      "painPoint": "独立开发做完产品后，找外包做发布会级别宣传片动辄数万元，而纯生成式 AI 视频又难以精准控制产品界面、文字排版与转场节奏。",
+      "value": "把“代码即视频”推向电影级商业发布片高度，既有 GitHub 榜首背书，又自带极强的视频演示冲击力，极其适合做“AI 写代码拍宣传片”的视觉爆款内容。",
+      "titleSuggestions": [
+        "《单日暴涨近 2000 星登顶 GitHub 第一！Cinetic 让 Claude Code 直接帮你“导演”电影级产品发布片！》",
+        "《以后做产品宣传片真不用找外包了？用 Coding Agent 写几行 TypeScript 直接渲染大片！》"
+      ],
+      "hook": "刚在 GitHub 冲上总榜第一的项目有多离谱？你甚至不用打开剪辑软件，直接让你的 AI 编程助手写代码，就能导出 Apple 发布会级别的动效大片！",
+      "outline": "独立开发宣传片昂贵痛点引入 → 揭秘 GitHub 榜首 Cinetic 如何让 Coding Agent 导演视频 → 实测演示代码驱动电影级动效 → 商业变现与矩阵玩法（CTA）。",
+      "gettingStarted": "项目基于 TypeScript 构建，拉取仓库后让你的 Coding Agent 阅读文档，传入产品截图、文案卖点与镜头节奏需求即可迭代渲染。",
+      "platformHeat": "GitHub Trending 今日总榜 **Rank #1**，累计 **8,781 Stars**、568 Forks，单日新增 **+1,926 Stars**（全榜最高日增）。",
+      "sources": [
+        {
+          "label": "GitHub - Leonxlnx/cinetic",
+          "url": "https://github.com/Leonxlnx/cinetic"
+        }
+      ]
+    },
+    {
+      "order": 11,
+      "categoryKey": "agent",
+      "categoryName": "AI 编程与 Agent 落地",
+      "title": "Google Research 开源 Harness²：让 AI 自己迭代提示词与 Skills，不换模型评测最高涨 11.5 分",
+      "difficulty": "🟡 低门槛配置",
+      "fact": "Google Research 正式以 Apache 2.0 协议开源自我进化框架 **Harness²**。针对平时使用 Claude Code、Codex 时需人工反复修改规则与 Skills 的痛点，Harness² 让 AI 自己在执行任务过程中自动修改并测试不同的提示词、工具与 Skills 组合，把有效的优化经验持久化保存。在 GLM-5 与 Gemini 3.5 Flash 评测中，不改模型权重最高提分 **11.5 分**，已支持 Codex 和 OpenCode 并提供免 API Key 本地 Demo。",
+      "audience": "Codex / OpenCode / Claude Code 深度玩家 / Agent 工程开发者 / 自动化工作流构建者",
+      "painPoint": "Agent 反复在高频任务上犯错，人工逐条手改 `AGENTS.md`、提示词和 Skills 效率极低且全靠经验猜。",
+      "value": "“不花钱换更贵模型，靠优化 Harness 自身就能提分 11.5 分”，不仅踩中当前 Agent Harness 最热赛道，原帖还附带了可直接丢给 Codex 的自动化调优指令。",
+      "titleSuggestions": [
+        "《谷歌开源让 AI“自我进化”的框架 Harness²：自己改提示词和 Skills，不换模型实力暴涨 11.5 分！》",
+        "《别急着花钱升级贵模型了！试试 Google Research 开源的 Harness²，让你的 Codex 越干越聪明》"
+      ],
+      "hook": "你的 Agent 还在靠你手动改提示词擦屁股？谷歌刚刚开源的 Harness²，能直接让 AI 自己测试并重写自己的记忆和 Skills，硬生生把同一款模型跑高 11.5 分！",
+      "outline": "人工调优 Agent 的苦恼 → 揭秘 Harness² 自我迭代原理（自动试错组合 + 经验持久化） → 展示 Google 11.5 分提效数据与成本上限/回滚安全设计 → 附上即用 Codex 指令（CTA）。",
+      "gettingStarted": "可先运行无需 API Key 的官方本地 Demo 体验原理；接入个人 Codex 或 OpenCode 时，务必限定最大迭代次数、成本上限并开启回滚保护。",
+      "platformHeat": "X 平台详细实操解析贴收获 **8.4 万+ 浏览量、1,042 点赞**，成为近日 Agent Harness 领域高转发热点。",
+      "sources": [
+        {
+          "label": "X 平台 Harness² 深度解析原帖",
+          "url": "https://x.com/i/status/2133930537526137011"
+        }
+      ]
+    },
+    {
+      "order": 12,
+      "categoryKey": "agent",
+      "categoryName": "AI 编程与 Agent 落地",
+      "title": "斯坦福硬核新课 CS329Z《Engineering AI Agents》全套免费开源：作业禁用框架手搓 Harness",
+      "difficulty": "🔴 进阶开发 / 架构思维",
+      "fact": "12 月 21 日，斯坦福大学新课 **CS329Z《Engineering AI Agents》** 正式结课并公开全套资源：涵盖 18 节课堂录像（YouTube 总播放破 **200 万**）、课件、百余篇论文短讲、开源作业及 700+ 星民间学习百科。课程由杨笛一、SWE-agent 核心作者 John Yang、DSPy 核心贡献者 Michael Ryan 主讲并邀吴恩达客座；作业设计极其硬核——**作业一禁用任何现成框架，要求从零手写检索、工具、记忆、隔离与预算止损完整 Agent Harness**，作业二专攻 Harbor 自动评测。",
+      "audience": "AI 工程开发者 / Agent 产品架构师 / 想摆脱框架黑盒的技术学习者",
+      "painPoint": "市面上 Agent 教程要么过于科普，要么一上来就教套用现成框架，导致线上出 Bug 或评测不达标时根本无从下手。",
+      "value": "顶配学术+工业界师资阵容与 200 万播放背书，加上“禁用框架手搓 Harness + 评测体系 + 闭卷口试”的反套路工程训练，是极具传播力的系统性干货选题。",
+      "titleSuggestions": [
+        "《播放破 200 万！斯坦福最新 Agent 工程神课 CS329Z 全套免费放出，作业竟直接禁用现成框架？》",
+        "《为什么顶级高校教做 Agent 第一步不让用框架？拆解斯坦福 CS329Z 的工程化底层逻辑》"
+      ],
+      "hook": "当外面还在教你怎么拖拉拽套壳做 Agent，斯坦福最新结课的这门 200 万播放神课，第一份作业就直接禁用所有框架，逼你从零手搓完整的 Agent Harness！",
+      "outline": "斯坦福顶配师资与 200 万播放引入 → 深度拆解课程三大反常识设计（禁用框架手搓、Harbor 评测体系、10 分钟口试防 AI 糊弄） → 零基础与进阶学习路径建议 → 资源免费直达指路（CTA）。",
+      "gettingStarted": "完整跑通开源作业需要编程基础与少量 API 费用；若想快速建立一线 Agent 工程认知，优先观看第 15 讲等核心录像与民间导学笔记即可。",
+      "platformHeat": "YouTube 公开课总播放超 **200 万**（单集最高超 20 万），X 平台 `@dotey` 资源帖 12 月 21 日发布即获 **9.4 万+ 浏览、1,783 点赞**，民间学习百科超 **700 Stars**。",
+      "sources": [
+        {
+          "label": "X @dotey 课程全套资源推荐帖",
+          "url": "https://x.com/i/status/2134900191434096957"
+        }
+      ]
+    }
+  ]
+}

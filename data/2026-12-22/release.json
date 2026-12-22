@@ -1,0 +1,53 @@
+{
+  "date": "2026-12-22",
+  "checkedAt": "2026-12-22 08:02 CST",
+  "filterNote": "仅关注新功能，已过滤 Bug 修复与常规优化增强",
+  "tools": [
+    {
+      "key": "antigravity-2",
+      "name": "Antigravity 2.0",
+      "from": "2.42.0",
+      "to": "2.42.0",
+      "note": "暂无新版本发布（当前最新仍为 v2.42.0）。",
+      "features": []
+    },
+    {
+      "key": "antigravity-cli",
+      "name": "Antigravity CLI",
+      "from": "1.5.30",
+      "to": "1.5.30",
+      "note": "暂无新版本发布（当前最新仍为 v1.5.30）。",
+      "features": []
+    },
+    {
+      "key": "openai-ecosystem",
+      "name": "OpenAI 生态",
+      "from": "2026-12-17",
+      "to": "2026-12-17",
+      "note": "暂无新版本或新日志发布（当前最新日志日期仍为 2026-12-17）。",
+      "features": []
+    },
+    {
+      "key": "claude-code",
+      "name": "Claude Code",
+      "from": "v2.1.353",
+      "to": "v2.1.354",
+      "features": [
+        "新增 **Claude Opus 5.6**（`claude-opus-5-6`），现已成为大多数订阅计划与云提供商的默认 Opus 模型——支持 1M 上下文，定价 $4/$20 每百万 tokens。",
+        "新增 **Claude Sonnet 5.6**（`claude-sonnet-5-6`），现已成为大多数订阅计划与云提供商的默认 Sonnet 模型——支持 1M 上下文，定价 $2/$10 每百万 tokens。",
+        "为 Google Cloud Agent Platform（Vertex）及 Google Cloud 上的 Claude 模型（Anthropic 托管）上的 Opus 5.6 新增快速模式（fast mode）。",
+        "新增向支持的连接器（connectors）发送本地文件的功能（支持终端、VS Code 和桌面端，不支持 `-p`）。向每个连接器发送首个文件前 Claude 会先征询确认；Team 和 Enterprise 计划需由管理员开启 File transfers。",
+        "新增将连接器提供的文件保存至 `~/.claude/projects` 下的 `connector-downloads` 目录的功能（支持终端、VS Code 和桌面端，不支持 `-p`）；Team 和 Enterprise 计划需由管理员开启 File transfers。",
+        "新增快捷键 `Shift+Up`/`Shift+Down`（Apple Terminal 中为先按 `Ctrl+X` 再按 `=` 或 `-`）用于调节推理强度（effort），仅限云端及最新模型，不支持 Claude apps gateway 或关闭了遥测的 Claude API（`anthropics/claude-code#61904`）。",
+        "新增 `sandbox.filesystem.ask` 配置项：用于指定沙箱内命令在通过弹窗授权前无法打开的路径。",
+        "新增会话冲突提示：当在终端中恢复一个仍在桌面端或其他终端中打开的会话时显示提醒，因为两端无法看到彼此的操作。",
+        "新增自动记忆（auto memory）超限提醒：当 `MEMORY.md` 超出 200 行或 25KB 加载上限时，显示启动警告并在 `/status` 中展示提示行。",
+        "全屏模式下新增鼠标水平滚动支持，可用于查看宽表格和代码块（第三方提供商暂不支持）；设置 `CLAUDE_CODE_HORIZONTAL_SCROLL=0` 可恢复为自动换行。",
+        "在 iTerm2 3.7.9 及以上版本的全屏 transcript 中新增图片缩略图显示（tmux 内及第三方提供商暂不支持）。",
+        "[VSCode] 为新版界面新增可选系统通知：当你在其他窗口工作且 Claude 需要你操作时发出提醒（开启 `claudeCode.systemNotifications`）。",
+        "[VSCode] 当 `DISABLE_PROMPT_CACHING` 或单模型变量（如 `DISABLE_PROMPT_CACHING_OPUS`）关闭了提示词缓存时，新增可手动关闭的警告提示。",
+        "[Code Review] 在 Code Review 管理设置中新增按仓库配置的可选月度消费上限：可为每个仓库设置默认上限，或单独为某个仓库设定上限，避免高负载仓库耗尽预算。"
+      ]
+    }
+  ]
+}
