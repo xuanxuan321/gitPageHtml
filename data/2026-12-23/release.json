@@ -1,0 +1,53 @@
+{
+  "date": "2026-12-23",
+  "checkedAt": "2026-12-23 08:03 CST",
+  "filterNote": "仅关注新功能，已过滤 Bug 修复与常规优化增强",
+  "tools": [
+    {
+      "key": "antigravity-2",
+      "name": "Antigravity 2.0",
+      "from": "2.42.0",
+      "to": "2.43.0",
+      "note": "本周期版本更新（v2.43.0）仅包含常规优化与问题修复，无新功能。",
+      "features": []
+    },
+    {
+      "key": "antigravity-cli",
+      "name": "Antigravity CLI",
+      "from": "1.5.30",
+      "to": "1.6.2",
+      "features": [
+        "[v1.6.2] 为 `--remote-agent` 会话新增 `/rewind`（及 `/undo`）命令与双击 `Esc` 回溯功能，可将远程会话回退到更早的消息，并在回溯失败时恢复你的提示词草稿。",
+        "[v1.6.2] 在 `/plugin` 中新增审核步骤：在安装插件或启用待审核插件前展示其钩子及将运行的命令，并为需要审核后才可启用的插件显示 `needs review` 徽章。",
+        "[v1.6.2] 新增子代理模型支持：当个人 Google 账号的主对话使用 Gemini 模型时，子代理除内置模型层级外，还可在模型选择器中已启用的任意 Gemini 模型上运行。",
+        "[v1.6.1] 新增加载 **Agent Plugins 1.1.0** 插件及其可移植 `hooks.json` 文件的支持（此前会因版本不受支持而被拒绝），支持在本地会话（不含 `--remote-agent`）中运行 `SessionStart`、`PreToolUse`、`PostToolUse`、`Stop` 及 `UserPromptSubmit` 钩子；规范格式的 `hooks.json` 条目不会列在 `/hooks` 中。",
+        "[v1.6.1] 在交互式对话中新增提交与渲染纯图片及其他纯媒体提示词（无文字）的支持：使用 `Up` 或 `Esc` 召回排队中或未送达的轮次消息时可恢复附带媒体，在排队列表、`/rewind` 及固定提示词标题中标注为 `\"(attached media)\"`，且纯媒体轮次同样纳入对话回溯。",
+        "[v1.6.1] 在使用 Kitty 键盘协议的终端（如 Windows Terminal）中，为提示词编辑器（含选中文本与 Vim 可视模式）及 MCP 认证码输入框新增 `Shift+Backspace` 向后删除支持，同时保留自定义的 `Shift+Backspace` 快捷键绑定。",
+        "[v1.6.0] 新增 **Agent View**（可通过 `agy agentview` 配合可选的 `--needs-you` 和搜索词启动，或在交互式会话中按 `Alt+[` 打开，使用 `Alt+[` 与 `Alt+]` 在仅列表、分屏与仅对话布局间切换，并在 `/config` 中提供可选的 `Agent View on Start` 设置）：全屏分屏界面在实时对话窗格旁按 `Pinned`、`Needs you`、`Working`、`Unread`、`Recent` 与 `Older` 分组展示会话，支持内联摘要、审批、搜索、置顶/未读/重命名/停止/归档/删除操作、跨会话切换保留各自模型选择，并在状态栏与终端标题显示待处理计数，同时保留独立会话已保存的行内 `Rendering Mode` 偏好。",
+        "[v1.6.0] 新增共享本地 CLI 服务器（`agy server` 提供 `start`、`status`、`stop`、`restart` 和 `run` 子命令、`--server` 与 `--no-server` 参数、`/detach` 斜杠命令，以及 `/config` 中提供 `off`、`attach`、`auto-start` 选项的 `Shared Server` 设置），允许你在活跃轮次后台持续运行时脱离交互式会话，并在多个终端间共享同一本地服务器；直接运行 `agy` 默认仍为独立模式（`Shared Server` 默认为 `off`）。",
+        "[v1.6.0] 新增 `--hub` 和 `--hub-port` 参数，可在本地端口（默认 `4400`）启动内置 Web UI 替代终端界面，支持 `--add-dir` 工作区文件夹，并可与 `--remote-control` 组合在同一会话中同时提供本地浏览器访问与远程控制，附带仅限本地提示与 `ssh -L` 转发说明（在非托管云环境中绑定 `0.0.0.0` 时会发出警告）。",
+        "[v1.6.0] 新增用户自定义配色方案，存放于 `~/.gemini/antigravity-cli/themes/`（支持 Base16/Base24 YAML、Ghostty、Windows Terminal JSON、iTerm2 `.itermcolors` 以及带自适应浅/深色主题与实时自动重载的原生 JSON），可通过 `/theme import`、`/theme new`、`/theme delete` 及 `/theme` 与 `/config` 选择器内的创建/删除功能进行管理。",
+        "[v1.6.0] 为个人账号的 `--remote-agent` 会话新增 `/btw` 旁路提问功能，可在首条消息之后提供不触发工具调用的单次快速回答。",
+        "[v1.6.0] 为 Business 许可的 CLI 账号新增语音听写支持；当账号未启用听写模型时，自动隐藏 `/record`、`F5` 及听写提示，避免直到开始录音才报错。",
+        "[v1.5.32] 新增从 MDM 部署的 `admin_settings.json` 文件强制实施代理、浏览器、MCP 及功能治理策略（`agentControls`、`browserControls`、`mcpControls` 与 `featureControls`）的支持，适用于未启用 Gemini Enterprise 云端管理控制的组织；在云端管理控制适用时仍以云端策略优先。",
+        "[v1.5.31] 为 `agy acp` 新增 `/usage` 命令支持（在 `available_commands_update` 中声明），无需发起模型调用即可返回实时会话上下文用量、累计 token 数（含恢复与分叉历史）及刷新后的账号配额。"
+      ]
+    },
+    {
+      "key": "openai-ecosystem",
+      "name": "OpenAI 生态",
+      "from": "2026-12-17",
+      "to": "2026-12-17",
+      "note": "暂无新版本或新日志发布（当前最新日志日期仍为 2026-12-17）。",
+      "features": []
+    },
+    {
+      "key": "claude-code",
+      "name": "Claude Code",
+      "from": "v2.1.354",
+      "to": "v2.1.356",
+      "note": "本周期版本更新（v2.1.355、v2.1.356）仅包含问题修复与可靠性优化，无新功能。",
+      "features": []
+    }
+  ]
+}

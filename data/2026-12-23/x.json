@@ -1,0 +1,126 @@
+{
+  "date": "2026-12-23",
+  "generatedAt": "2026-12-23 08:02 CST",
+  "streams": [
+    {
+      "key": "following",
+      "title": "Following 关注流精选",
+      "totalScanned": 58,
+      "timeSpan": "2026-12-22 07:47 UTC ~ 23:56 UTC（北京时间 12-22 15:47 ~ 12-23 07:56）",
+      "overviewIntro": "今日关注流整体呈现“端云协同 Agent 产品化加速 + 代码直接生成 3D/游戏世界”两条主线：",
+      "themes": [
+        {
+          "title": "多厂 Agent 产品化密集更新",
+          "detail": "Antigravity 上线移动端 App 实操指南（支持远程/本地实例切换、语音发起 `/swarm`、追踪实时 Subagents 与 Artifacts 及一键部署）；Claude 推出 **3D Builds**（Beta）、Artifacts 开放摄像头与麦克风权限、Passkey 确认的网站登录态保存、Messages API **Resumable Messages**（断点续传应对长任务输出/时间上限），并披露 **OSS Scanner** 两个月内已帮助近 600 个开源项目修复超 2.1 万个漏洞；Grok Bot 则正式接入 iMessage 支持私聊与群聊。"
+        },
+        {
+          "title": "大规模 Agent 工程编排与长程运行",
+          "detail": "xAI `@build` 披露 2 名工程师借助 7 个协同 Grok Build Projects 在 1 个月内合并 6,806 个 PR 完成 Android 客户端（全部经过 CI、独立 Agent Review 与运行态 App 测试）；`@dotey` 分享 Lee Robinson 在斯坦福 CS146S 关于数周/数月常驻型 Agent 的 45 分钟拆解；`@bcherny` 转发 METR 在 Anthropic 内部驻场两个多月的独立评估发现。"
+        },
+        {
+          "title": "代码驱动 3D / 游戏与前端调试新工具",
+          "detail": "OpenAI 发布 Voyager 计划首个游戏开发模型 **GPT-Ada**（两周用 Unreal Engine 做出 *Bite Size Town* 等两款游戏）；社区同步出现 `Opus 5.6` 纯代码（2,479 行 Python + Blender Cycles）运行 10 小时 40 分钟生成《松鼠眼中的世界》的案例；Chrome 159+ DevTools 则演示了直接在 DOM 节点和网络请求上给编码 Agent 留 Review 批注的新特性。"
+        },
+        {
+          "title": "高热开源与开发者工具动态",
+          "detail": "多 Agent 桌面/协同工具 **Orca**（`@orca_build`）9 个月 GitHub Stars 突破 **20 万**（超越 VS Code），多名开发者分享从 Ghostty + tmux 迁往 Orca 并用其做自动化 Code Review 与多设备编排的体验。"
+        }
+      ],
+      "picks": [
+        {
+          "handle": "@build",
+          "title": "2 人 1 个月合并 6,806 个 PR：Grok Build Projects 多 Agent 编排实战",
+          "url": "https://x.com/build/status/2135497703597772862",
+          "summary": "xAI 团队公开 Android App 的工程实战：仅靠 2 名工程师统筹 7 个分模块协作的 Grok Build Projects，让 Agent 在一个月内合并了 6,806 个 PR，且每个 PR 都必须经过 CI 校验、独立 Agent 审查以及在真实运行态 App 中的测试，并公开了保持 Kotlin 代码一致性的构建规则。",
+          "reason": "极度契合你的 Harness Engineering 与 Git Worktree 并行工程研究，展示了一套“分域治理 + 自动化验证信号 + 独立审查Agent”的高密度工业级落地范式。"
+        },
+        {
+          "handle": "@ChromiumDev",
+          "title": "Chrome 159+ DevTools 原生联动编码 Agent：DOM/网络节点直接批注",
+          "url": "https://x.com/ChromiumDev/status/2135445401280872939",
+          "summary": "Chrome 官方演示 Chrome 159+ 的 Agent Context Comments：开发者可直接在 DevTools 的 DOM 节点或网络请求上留下评审批注并交给编码 Agent 处理与实时回显结果；同批年终亮点还包括 CSS 锚点定位可视化色块、ECMA-426 source map 原始变量名还原及大 Trace 解析提速约 26%。",
+          "reason": "直击你九年前端架构经验与 AI 编程日常痛点，彻底省去“截图→贴上下文”的割裂感，也是前端开发者极易上手的高价值效率选题。"
+        },
+        {
+          "handle": "@ClaudeDevs",
+          "title": "Messages API 公测 Resumable Messages：突破长任务断点续传限制",
+          "url": "https://x.com/ClaudeDevs/status/2135465622318596371",
+          "summary": "Anthropic 在 Messages API 公测 Resumable Messages：当模型因输出长度或时间限制暂停时，开发者可通过返回 `resumption token` 让 Claude 从断点继续执行，适用于深度研究与复杂长推理；同时明确说明每次恢复本质上是新请求，原提示词与前序输出会按输入计费，且新版 SDK 已内置支持。",
+          "reason": "你在用 Vercel AI SDK + Next.js/Supabase 构建 AI Chat 与长程 Agent 模块，理解这套断点续传状态机制与计费边界，对工程架构选型和成本控制非常关键。"
+        },
+        {
+          "handle": "@dotey",
+          "title": "前 Vercel/Cursor 高管斯坦福讲座：拆解可连续运行数月的常驻型 Agent",
+          "url": "https://x.com/dotey/status/2135489243652686265",
+          "summary": "Lee Robinson（前 Vercel 产品副总裁、曾任 Cursor 产品、现于 SpaceX 参与搭建 Grok Bot）在斯坦福 CS146S 的 45 分钟系统性讲座，全面剖析能够连续工作数周甚至数月的常驻型（Always-on）智能体架构设计与落地细节。",
+          "reason": "主讲人横跨 Vercel、Cursor 与 Grok Bot 三大你高度关注的生态，其长程运行架构思考能直接反哺你的 Compound Engineering 与智能体系统设计。"
+        },
+        {
+          "handle": "@MinLiBuilds",
+          "title": "实测 Claude 3D Builds 与 Opus 5.5 复刻 GPT-Ada：摸清代码生 3D 的真实边界",
+          "url": "https://x.com/MinLiBuilds/status/2135401479632765276",
+          "summary": "博主实测 Anthropic 新功能 **Claude 3D Builds**：10 分钟内从动画原型生成直径 15cm、外环可转、太阳能板可拆的拓竹 3D 打印空间站（含物理仿真拖拽、主动修正底座防翻倒及 8 步无胶水组装说明），目前正实际打印验证；其同日另一组对照测试还记录了 Opus 5.5 逐帧复刻 GPT-Ada 拉力赛车视频时的穿模与物理震动短板。",
+          "reason": "既有“一句话从网页对话走到物理 3D 打印成品”的强视觉传播点，又客观标出了模型能力边界与翻车细节，非常适合你做“去魅+实操”的自媒体选题。"
+        }
+      ]
+    },
+    {
+      "key": "foryou",
+      "title": "For You 算法流精选",
+      "totalScanned": 42,
+      "timeSpan": "2026-12-22 00:16 UTC ~ 23:16 UTC（北京时间 12-22 08:16 ~ 12-23 07:16）",
+      "overviewIntro": "今日算法流中中文开发者与 AI 创作者的实测反馈非常密集，重点集中在 Antigravity 生态跃迁、Harness 约束理念反思与跨境工具链避坑：",
+      "themes": [
+        {
+          "title": "Antigravity 生态全面提速（CLI / Mobile / Gemini 后台统一）",
+          "detail": "Google 团队确认 **Gemini App Task 模式后台已统一采用 Antigravity prod harness**；Antigravity CLI v1.6.1~v1.6.2 迎来 **16 路并行工具调用、Subagent 指定具体模型、压缩后重读 Skill 提示、64 MiB 多模态输入** 等关键改进；移动端实测不仅支持 Remote Control 控本机与云端 4 vCPU/15GB RAM Ubuntu 沙盒，还提供了**一键可逆迁移 Claude Code 配置**的官方插件与隐藏斜杠命令盘点。"
+        },
+        {
+          "title": "Harness 理念演进与 MCP 工具设计复盘",
+          "detail": "围绕 Anthropic Opus 5.6 指南的讨论指出，对强模型过度拆解步骤反而限制最优解探索，应转向“目标+硬约束+自验证机制”；`@dotey` 推荐的长文则梳理了 **MCP 从年初被嫌弃到如今生态繁荣** 的原因，系统讲解如何设计面向 Agent 的工具接口；同时 Boris Cherny《我们正在进入软件奇点》也引发中文圈热议。"
+        },
+        {
+          "title": "跨境订阅封号风险与国产/开源替代加速",
+          "detail": "一名在华英国开发者披露长期付费 $200/月的 Claude 账号因使用 VPN 被无预警封禁且零退款；Google AI 黑五套餐亦曝出疑似因非美区/VPN 触发集体退订退款；与此同时，**Orca Bot + Tailscale** 多设备编排、“卡比的 Kaze 浏览器”（网页零门槛转 MCP/CLI）、HeyGen Computer MCP 及 LTX 视频局部精修等工具链关注度攀升。"
+        }
+      ],
+      "picks": [
+        {
+          "handle": "@JJBondBuilds",
+          "title": "Opus 5.6 官方指南反直觉启示：别替强模型微操拆步骤",
+          "url": "https://x.com/JJBondBuilds/status/2135221036618490299",
+          "summary": "提炼 Anthropic 官方 Opus 5.5 vs 5.6 对比指南的核心发现：只给目标（1 小时做国际象棋引擎）而不规定实现路径时，Opus 5.6 会自主训练小型神经网络并以 98:2 击败 Opus 5.5。作者据此分享了一套让 AI 自我审查全局指令、Skills 与工作流的提示词，删除冗余步骤微操，只保留目标、硬约束、可量化验收标准与自验证机制。",
+          "reason": "直接启发你的 Harness Engineering 与 PLAN.md 设计思路：区分“必须锁死的验证与安全边界”和“应留给模型的求解自由度”，概念边界极清，也适合写成面向 AI 编程用户的干货拆解。"
+        },
+        {
+          "handle": "@dotey",
+          "title": "MCP 为何从“被嫌弃”走向真香？重新理解 Agent 工具接口设计",
+          "url": "https://x.com/dotey/status/2135193408327340427",
+          "summary": "宝玉力荐 `@yan5xu` 的深度技术复盘文章，正面回应年初部分框架（如小龙虾）对 MCP 的质疑，从协议定位、上下文开销与生态演进角度，解析为什么如今 MCP 生态反而越做越好，以及开发者今天应该如何理解并设计给 Agent 使用的工具。",
+          "reason": "直接对应你长期关注的 **Skills 与 MCP 架构取舍** 问题，帮你用清晰的工程边界破除“MCP 已死 / 一切皆 CLI”的片面论调。"
+        },
+        {
+          "handle": "@fly3nn",
+          "title": "Antigravity CLI v1.6.1~v1.6.2 更新实测：16 路并行与压缩重读 Skill",
+          "url": "https://x.com/fly3nn/status/2135407142320660652",
+          "summary": "精炼拆解 Antigravity CLI 最新四项直击痛点的升级：① 最高支持 16 路工具调用并行执行；② Subagent 支持按个人账号可用清单指定具体 Gemini 模型（不再局限于粗粒度档位）；③ 上下文压缩时记录已读 Skills 并提醒 Agent 重读，缓解长会话“失忆”；④ 多模态输入上限由 24 MiB 提升至 64 MiB。",
+          "reason": "每一项都精准踩在多 Subagent 编排和长上下文 Skill 持久化的工程痛点上，同时能配合社区已有的移动端实测（`@RainG999`）做一套完整工具链科普。"
+        },
+        {
+          "handle": "@MischiefFinance",
+          "title": "真实警示：国内使用 VPN 访问 Claude $200/月账号遭无预警封号且零退款",
+          "url": "https://x.com/MischiefFinance/status/2135181288424235441",
+          "summary": "一位在华工作的英国开发者实名反馈：自己连续一年多每月向 Anthropic 支付 $200 订阅费，此前从未收到 VPN 风险警告，先被限制账号两天后直接永久封禁且不予退款，引发海外内开发者对海外大模型风控与合规边界的广泛讨论。",
+          "reason": "为你“中国大陆项目更倾向用 Mastra 等可灵活替换底座的方案、而非强绑定 Claude Agent SDK”的架构判断提供了极具说服力的现实注脚，也是自媒体帮普通用户规避封号踩坑的高共鸣选题。"
+        },
+        {
+          "handle": "@MinLiBuilds",
+          "title": "LTX Shot Edit & Alpha Gen v2 实测：AI 视频终于能局部精修与免绿幕抠像",
+          "url": "https://x.com/MinLiBuilds/status/2135189024486944780",
+          "summary": "转发 `@Lonely__MH` 一线实测：LTX 新上线的 **Shot Edit** 允许仅替换几帧参考图来修改已有 AI 视频中的颜色或道具，同时保持原镜头运镜与角色动作一帧不动；搭配 **Alpha Gen v2** 可免绿幕直接抠出人物进剪映单独调色，且同批的 Layout to Render、光影自动匹配合成等能力全部支持 API 调用。",
+          "reason": "直击 AI 短视频创作者“想改局部就得重抽毁全局”的最大痛点，既有直观对比画面适合做传播演示，也能直接用于你自己的 AI 自媒体视频工作流。"
+        }
+      ]
+    }
+  ]
+}

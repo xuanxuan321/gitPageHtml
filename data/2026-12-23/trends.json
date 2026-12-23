@@ -1,0 +1,354 @@
+{
+  "date": "2026-12-23",
+  "fetchedAt": "2026-12-23 08:01 CST",
+  "platforms": [
+    "AIbase 日报",
+    "36氪",
+    "Product Hunt",
+    "GitHub Trending",
+    "小红书",
+    "YouTube",
+    "X (Twitter)"
+  ],
+  "editorialLead": "今天全网 AI 圈呈现三大清晰风向：**一是“年底大模型硬核能力下沉与分流”**（Anthropic 连发 Claude Sonnet/Opus 5.6 加量不加价且支持一句话做 3D 打印件，OpenAI 启动 Voyager 计划推出能两天手搓 JS 引擎的 GPT-Ada，Kimi 发布百万上下文高性价比模型 K3.2Flash）；**二是“跨端与多模态控制精细化”**（Google Antigravity 推出双端原生手机 App 实现“躺着管 AI 写代码”，Suno Studio 2.1 与 Eleven Lipsync 霸榜 Product Hunt 前二）；**三是“Agent 工程从堆模型转向控成本与自进化”**（NVIDIA 开源五重安全沙箱电脑智能体 NOCA 登顶 GitHub，Google Research 开源自进化框架 Harness²，X 平台热议如何用确定性工具替 Coding Agent 省 Token）。",
+  "topPick": {
+    "title": "《加量不加价！Claude 5.6 正式发布：免费用上 Sonnet 5.6，一句话还能直接生成 3D 打印件？》",
+    "reason": "12 月 22 日国内 AIbase、36氪同步报道，Product Hunt 今日热榜第 6 名，X 平台引用贴单贴浏览超 47.6 万，YouTube 解读 1 天破 11 万播放。既有“Sonnet 5.6 成免费默认模型”的全民普惠看点，又有“一句话生成外露齿轮 3D 打印模型并导出 CAD”的强视觉演示张力，还顺带和同日 OpenAI GPT-Ada 形成天然对比，今天出片最容易同时拿下泛科技流量与硬核粉丝收藏。",
+    "sourceLabel": "AIbase 官方新闻详情",
+    "sourceUrl": "https://www.aibase.com/zh/news/33028"
+  },
+  "items": [
+    {
+      "order": 1,
+      "categoryKey": "feature",
+      "categoryName": "AI 新功能速递",
+      "title": "Claude Sonnet 5.6 & Opus 5.6 发布：加量不加价，一句话做 3D 打印件",
+      "difficulty": "🟢 零代码小白即用",
+      "fact": "Anthropic 时隔约三个月正式推出 **Claude Sonnet 5.6** 与 **Opus 5.6** 两款新模型，定价均未上调，其中 Sonnet 5.6 直接成为免费用户的默认模型。本次更新最亮眼的是全新交互形态 **3D Builds**——用户只需用自然语言描述物品（如靠外露齿轮驱动的家用 3D 打印步行飞马），即可生成可编辑、可分享的 3D 模型，还能导出至独立 CAD 软件继续加工；Unity Technologies 也已用 Opus 5.6 预发布版建出可实时渲染的办公室 3D 模型。",
+      "audience": "3D 打印爱好者 / 工业与游戏设计师 / 日常免费 AI 用户 / 科技博主",
+      "painPoint": "以往用 AI 做 3D 建模只能生成不可编辑的死板网格，或需要复杂的专业 CAD 技能，普通人完全摸不到门槛。",
+      "value": "“免费默认升级 + 一句话出可编辑 3D CAD 资产”，把生成式 AI 从二维图文直接推向物理制造端，画面展示效果极其吸睛。",
+      "titleSuggestions": [
+        "《加量不加价！Claude 5.6 正式发布：免费用上 Sonnet 5.6，一句话还能直接生成 3D 打印件？》",
+        "《AI 开始卷进实体制造了！实测 Claude 5.6 全新 3D Builds，一句话搓出带齿轮的 3D 模型》"
+      ],
+      "hook": "昨天刚升级的 Claude 5.6，不仅没涨价还把新模型直接塞进了免费版——最离谱的是，现在打一句话就能直接给你画出一个能 3D 打印的带齿轮机械马！",
+      "outline": "免费升级热点引入 → 演示 `3D Builds` 自然语言生成与 CAD 导出 → 对比编程与专业基准提升 → 行动号召（评论区聊聊你想用它打印什么）。",
+      "gettingStarted": "Sonnet 5.6 已作为免费用户默认模型上线，进入对话界面即可体验；生成 3D 模型后可导出至独立 CAD 软件做进一步加工或切片打印。",
+      "platformHeat": "Product Hunt 今日新品榜单 **Rank #6**；AIbase 与 36氪重点报道；X 平台相关发布引用贴浏览 **47.6 万+**；YouTube `WorldofAI` 解读 1 天播放 **11.1 万+**。",
+      "sources": [
+        {
+          "label": "AIbase 官方新闻详情",
+          "url": "https://www.aibase.com/zh/news/33028"
+        },
+        {
+          "label": "Product Hunt - Claude Opus 5.6",
+          "url": "https://www.producthunt.com/products/claude"
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "categoryKey": "feature",
+      "categoryName": "AI 新功能速递",
+      "title": "OpenAI 推出 GPT-Ada：两天搓出 JS 引擎、从零设计 64 位芯片核心",
+      "difficulty": "🔴 进阶开发 / 架构思维",
+      "fact": "OpenAI 于 12 月 21 日宣布启动邀请制合作项目 **Voyager**，率先向少数企业与研究机构开放前沿模型 **GPT-Ada**（暂不向普通用户开放），重点攻坚芯片设计、软件工程、动画制作、游戏开发和机器人。官方披露在芯片测试中，GPT-Ada 仅凭书面规格即可从零设计高性能 64 位 RISC-V 乱序执行核心，90% 满足全部测试要求，预估指令吞吐量达参考核心的 **5 倍**（远超 GPT-6.3 Astra 的 2.1 倍）；此外它还能优化 GPU 内核使 Codex 吞吐提速超 30%，更有工程师借它在**两天内写出准备上线的 JavaScript 引擎**。",
+      "audience": "硬核科技爱好者 / 芯片与系统工程师 / 游戏与机器人从业者",
+      "painPoint": "常规大模型写写 CRUD 网页还行，一碰到芯片架构、底层内核与复杂机器人仿真就频频翻车。",
+      "value": "“两天搓出 JS 引擎 + 从零画 CPU + 20 分钟仿真练成机器人弹钢琴片段”，硬核指标拉满，天然适合和 Claude 5.6 同台做“2026 年末技术奇点盘点”。",
+      "titleSuggestions": [
+        "《两天手搓 JS 引擎、从零画 CPU！OpenAI 神秘新模型 GPT-Ada 到底强到什么程度？》",
+        "《OpenAI 突然端出“工业级怪物”GPT-Ada：开始抢芯片工程师和机器人仿真师的饭碗了？》"
+      ],
+      "hook": "以前我们让 AI 写个小网页就叫厉害，昨天 OpenAI 放出的新模型 GPT-Ada，直接两天手搓出一个能上线的 JS 引擎，甚至只看文字规格就从零画出了 64 位 CPU！",
+      "outline": "Voyager 计划与 GPT-Ada 定位介绍 → 拆解三大硬核战绩（64 位 RISC-V 芯片 / 两天 JS 引擎 / 机器人弹琴仿真） → 为什么暂不向 C 端开放 → 行动号召（投票预测下一代普及时间）。",
+      "gettingStarted": "目前处于邀请制企业合作阶段（AMD、Shopify、Higgsfield、Epic Games 等已率先接入），普通用户可先关注官方基准与演示案例，追踪 Voyager 后续反哺主线模型的节奏。",
+      "platformHeat": "Product Hunt 今日新品榜单 **Rank #7**；AIbase 日报专题报道；YouTube `Higgsfield AI` 解读视频发布 20 小时播放 **36.1 万+**。",
+      "sources": [
+        {
+          "label": "AIbase 深度报道",
+          "url": "https://www.aibase.com/zh/news/33025"
+        },
+        {
+          "label": "Product Hunt - GPT-Ada",
+          "url": "https://www.producthunt.com/products/openai"
+        },
+        {
+          "label": "YouTube 专题分析",
+          "url": "https://www.youtube.com/watch?v=yoMTeGlYce4"
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "categoryKey": "feature",
+      "categoryName": "AI 新功能速递",
+      "title": "月之暗面发布首个 Flash 模型 Kimi K3.2Flash：100 万上下文 + 输入 2 元/百万 tokens",
+      "difficulty": "🟡 低门槛配置",
+      "fact": "12 月 22 日，月之暗面发布旗下首个 Flash 模型 **Kimi K3.2Flash**，主打速度、成本与性能平衡，拥有 **100 万 tokens** 上下文并原生支持图片和视频输入。定价为每百万 token 输入 **2 元**、输出 **8 元**（命中缓存输入仅 **0.04 元**），并已针对华为昇腾 950DT、平头哥真武 890 等国产芯片完成无损高效适配。实测中用 K3.1Pro 调度 10 个 Flash 子 Agent 并行生成 72 个 Blender 场景，耗时从 3.5 小时缩至 1.8 小时且省下约 65% Token。",
+      "audience": "国内开发者 / Kimi Work 与 Kimi Code 用户 / 多 Agent 自动化玩家",
+      "painPoint": "跑批量文档抽取、多 Agent 并行拆解或高频自动化工作流时，全用旗舰 Pro 模型太慢也太贵。",
+      "value": "揭示了当前最实用的**“Pro 规划 + Flash 并发干活”分层架构**，叠加极致的 0.04 元缓存价与国产芯片适配，实用性和传播度极高。",
+      "titleSuggestions": [
+        "《输入低至 2 元还能看视频！Kimi 首款 Flash 模型上线：用“大小模型混编”直接省下 65% 成本》",
+        "《别再拿旗舰模型硬扛重复杂活了！Kimi K3.2Flash 实测：Pro 当大脑、10 个 Flash 当苦力有多爽？》"
+      ],
+      "hook": "跑个自动化 Agent 动辄烧掉几十块？Kimi 刚上的 K3.2Flash 直接把缓存输入干到 4 分钱一百万 Token，还教了大家一招“1 个 Pro 带 10 个 Flash 并发干活”的省钱绝招！",
+      "outline": "发布信息与定价亮点 → 拆解“Pro 编排 + Flash 子 Agent”实测案例（3.5h→1.8h / 31 张表变 14 页论文） → 官方提示的边界与避坑 → 行动号召（试试 Kimi Work/Code）。",
+      "gettingStarted": "已陆续覆盖 Kimi Work、Kimi Code、Kimi.com 与 Kimi App（API 与模型权重预计未来几周开放）；官方提示需在提示词中明确文件目录边界并配合沙箱控制防越界探索。",
+      "platformHeat": "AIbase 日报头条榜前排报道；Product Hunt 今日新品榜单 **Rank #19**。",
+      "sources": [
+        {
+          "label": "AIbase 报道详情",
+          "url": "https://www.aibase.com/zh/news/33036"
+        },
+        {
+          "label": "Product Hunt - Kimi K3.2 Flash",
+          "url": "https://www.producthunt.com/products/kimi-ai-assistant"
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "categoryKey": "tool",
+      "categoryName": "新颖实用 AI 工具",
+      "title": "Suno Studio 2.1：AI 音乐与视频一体化精控升级（登顶 Product Hunt 今日榜首）",
+      "difficulty": "🟢 零代码小白即用",
+      "fact": "今日空降 Product Hunt 榜单第 1 名的 **Suno Studio 2.1**，进一步扩展了 AI 音乐工作台的精细控制能力——官方核心定位为“More control over video, vocals, and tools”，重点强化对**配乐视频、人声轨与创作工具链**的精准操控。结合数日前 Suno 刚刚上线的免提示词混音能力，以及同日国产昆仑万维发布 Mureka V9.6 重回 AA 人声榜全球第一，AI 音频正从“一键盲抽歌曲”快速进化为“可控可剪的生产级工作室”。",
+      "audience": "短视频博主 / AI 漫剧创作者 / 独立音乐与播客制作人",
+      "painPoint": "以往用 AI 写歌只能靠抽卡碰运气，人声质感、局部工具调整和视频配乐衔接很难按创作者意图微调。",
+      "value": "Product Hunt 日榜冠军自带全球关注度，且能自然串联“Suno Studio 2.1 vs 国产 Mureka V9.6”做一次热门 AI 音乐工作流盘点。",
+      "titleSuggestions": [
+        "《今天登顶海外新品榜第一！Suno Studio 2.1 到底升级了啥？人声、视频控制全拉满了！》",
+        "《AI 做歌彻底告别抽卡？Suno 2.1 强势升级，同天国产 Mureka V9.6 也杀回全球人声第一！》"
+      ],
+      "hook": "昨天刚看国产音乐模型重回全球第一，今天 Suno 直接甩出 Studio 2.1 霸榜全球新品第一——AI 音乐这把火，彻底烧到专业视频和人声精控上了！",
+      "outline": "PH 榜首新品速递 → 演示 Suno Studio 2.1 在人声与视频协同上的新变化 → 横向对比国产 Mureka V9.6 亮点 → 自媒体视频配乐变现场景（CTA）。",
+      "gettingStarted": "通过 Product Hunt 页面跳转 Suno 网页端 Studio 即可体验新版控制面板，适合用于短视频主题曲、片头 BGM 及人声分轨二创。",
+      "platformHeat": "Product Hunt 今日新品榜单 **Rank #1**。",
+      "sources": [
+        {
+          "label": "Product Hunt - Suno Studio 2.1",
+          "url": "https://www.producthunt.com/products/suno"
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "categoryKey": "tool",
+      "categoryName": "新颖实用 AI 工具",
+      "title": "Eleven Lipsync：多说话人视频口型精准对齐配音（Product Hunt 今日第 2 名）",
+      "difficulty": "🟢 零代码小白即用",
+      "fact": "由语音赛道头部厂商 ElevenLabs 推出、今天登上 Product Hunt 榜单第 2 名的 **Eleven Lipsync**，专门解决视频多语种配音时的“嘴型穿帮”难题。它能够把视频中**每一位说话人的唇部动作与替换后的配音音频精准匹配**，打通多角色对话、播客切片与出海短剧的本土化翻拍链路。",
+      "audience": "出海短视频与微短剧团队 / 知识科普翻译博主 / 电商带货运营",
+      "painPoint": "用 AI 把中文视频译成英文或把海外访谈译成中文时，声音变了但嘴型对不上，观众一眼出戏、完播率暴跌。",
+      "value": "切中视频出海与内容跨语种搬运/二创的最强刚需，演示对比“开启前 vs 开启后”效果立竿见影，完播率与收藏率天然高。",
+      "titleSuggestions": [
+        "《做视频出海和双语翻译的看过来！ElevenLabs 新工具登顶榜二，多人对口型居然这么丝滑？》",
+        "《再也不用怕 AI 配音“嘴型穿帮”了！实测 Eleven Lipsync：连多个人同框对话都能精准对齐》"
+      ],
+      "hook": "把国内爆款短剧或口播直接翻成英文发海外，最大的破绽是什么？嘴型对不上！今天刚冲上热榜第二的这个工具，直接把每个人的口型一帧一帧给你改过来了！",
+      "outline": "展示普通配音口型错位的尴尬 → 演示 Eleven Lipsync 多说话人对齐效果 → 出海短剧/外贸带货/知识出海 3 个落地场景 → 上手提示（CTA）。",
+      "gettingStarted": "上传原视频并匹配目标配音音轨即可处理，特别适合多人访谈、双人口播及微短剧对白场景的本土化制作。",
+      "platformHeat": "Product Hunt 今日新品榜单 **Rank #2**。",
+      "sources": [
+        {
+          "label": "Product Hunt - Eleven Lipsync",
+          "url": "https://www.producthunt.com/products/elevenlabs"
+        }
+      ]
+    },
+    {
+      "order": 6,
+      "categoryKey": "tool",
+      "categoryName": "新颖实用 AI 工具",
+      "title": "Google Antigravity 原生移动 App：手机躺着盯进度、看 Diff、管 AI 写代码",
+      "difficulty": "🟡 低门槛配置",
+      "fact": "谷歌近日为旗下 AI 编程智能体工具 **Antigravity** 正式推出原生移动应用（**Google Antigravity Mobile**），同步上线 Android 与 iOS 平台并冲上 Product Hunt 今日第 4 名。应用在同一界面整合本地与云端项目：在远程智能体模式下，即使合上笔记本，构建也能在谷歌托管隔离环境中持续推进并看实时预览；在远程控制模式下，手机可通过加密连接配对 macOS、Windows 或 Linux 桌面端/CLI，单手回复澄清问题、确认关键操作，并支持带语法高亮的逐行代码 Diff 与折叠屏/iPad 并排工作区。",
+      "audience": "Vibe Coding 玩家 / 全栈开发者 / 独立开发者 / 效率党",
+      "painPoint": "让 AI 跑长任务或重构项目时必须死守在电脑屏幕前，一旦离开工位遇到弹窗确认或报错就只能干等。",
+      "value": "“合上笔记本继续写代码，躺床上用手机审 Diff 放行”，把“随时随地当 AI 老板”的爽感画面化，极易在小红书和短视频引发共鸣。",
+      "titleSuggestions": [
+        "《躺着也能管 AI 写代码了！谷歌 Antigravity 原生手机 App 上线：合上电脑照样自动构建》",
+        "《程序员彻底不用守着工位了？实测 Antigravity 手机端：加密连电脑看代码 Diff 太丝滑！》"
+      ],
+      "hook": "以前让 AI 干活，你还得坐在电脑前盯着进度条；谷歌刚把 Antigravity 搬上了手机，现在合上笔记本去喝杯咖啡，手机上点一下就能远程验收代码！",
+      "outline": "离开电脑任务卡住的痛点 → 演示 Antigravity Mobile 两大模式（云端托管构建 + 加密配对本地桌面） → 亮眼细节（逐行语法高亮 Diff、iPad 并排视图） → 行动号召（CTA）。",
+      "gettingStarted": "在 Android 或 iOS 安装 Antigravity 原生 App，登录同一账号或通过加密配对连接本地工作站桌面端/CLI 即可开启远程协作。",
+      "platformHeat": "Product Hunt 今日新品榜单 **Rank #4**；AIbase 日报同步深度报道。",
+      "sources": [
+        {
+          "label": "AIbase 报道详情",
+          "url": "https://www.aibase.com/zh/news/33033"
+        },
+        {
+          "label": "Product Hunt - Google Antigravity Mobile",
+          "url": "https://www.producthunt.com/products/google-antigravity"
+        }
+      ]
+    },
+    {
+      "order": 7,
+      "categoryKey": "tip",
+      "categoryName": "实用 AI 提效技巧",
+      "title": "“把确定性交给工具”：200 美元月费逼出的省 Token AI Coding 5 条铁律",
+      "difficulty": "🟡 低门槛配置",
+      "fact": "12 月 21 日 X 平台一篇探讨“没有无限 Token 和算力时怎么用好 AI Agent”的长帖引发近 30 万人围观。文中转述了“土豆姐”在仅靠 200 美元/月订阅额度开发时总结的核心方法论：**能交给确定性工具处理的事，绝不浪费 Token 让 Agent 反复瞎猜和试错**。具体包括：把 Agent 犯过的错沉淀成 `lint` 规则或接口约束、用强类型收缩模型自由发挥空间、把约束融入目录结构与文件命名、严控废话注释，以及开发交给云端 Agent 而确定性检查自动跑。",
+      "audience": "Claude Code / Codex / Cursor 重度用户 / Vibe Coding 开发者",
+      "painPoint": "一遇到 AI 写错或效果不好就想着换更贵模型、加 Token 预算，结果越烧钱代码越乱、上下文越快爆。",
+      "value": "反焦虑、极度干货的“工程降本增效心法”，5 条原则条条可抄，直接帮受众省下真金白银的订阅/API 费用。",
+      "titleSuggestions": [
+        "《别再盲目充更高额度的会员了！200 美元逼出的 AI 编程 5 条铁律：用确定性工具替你省 Token》",
+        "《为什么高手用 AI 写代码又准又省额度？秘密全在“不让模型自由发挥”这 5 个细节里》"
+      ],
+      "hook": "AI 写代码老出错、额度掉得飞快，你的第一反应是不是加钱换更强模型？别急，真正的高手都在用 5 条“穷鬼铁律”逼 AI 少走弯路！",
+      "outline": "戳破“无限烧 Token”误区 → 逐条拆解 5 条确定性约束技巧（Lint 固化错题、强类型、目录命名约束、精简注释、自动检查） → 实操落地清单 → 行动号召（收藏自查仓库）。",
+      "gettingStarted": "无需复杂插件，下次 AI 在项目里反复犯同一个格式或接口错误时，直接让它把该规范写进 ESLint/Ruff 规则或 TypeScript 强类型里，从源头锁死错误空间。",
+      "platformHeat": "X 平台单帖收获 **29.2 万+ 浏览、2,011 点赞**。",
+      "sources": [
+        {
+          "label": "X 原帖分享",
+          "url": "https://x.com/i/status/2134823746607431924"
+        }
+      ]
+    },
+    {
+      "order": 8,
+      "categoryKey": "tip",
+      "categoryName": "实用 AI 提效技巧",
+      "title": "粘贴即用！适配 Claude Opus 5.6 / GPT-6.3 Astra 的“一键组建 Agent 团队”元提示词",
+      "difficulty": "🟢 零代码小白即用",
+      "fact": "伴随着 Claude Opus 5.6 与 GPT-6.3 Astra 等新旗舰陆续上线，X 平台两位海外创作者分别晒出的同款“元提示词（Meta-Prompt）”长图教程在近 3 天内疯狂刷屏。玩法非常简单粗暴：不再手写几十个繁琐的 Agent 配置文件，而是直接把整套引导提示词粘贴进 Opus 5.6 或 Astra/Codex，让顶级模型一次性为你拆解并生成一整套包含**角色提示词、工具清单与自动化工作流**的完整 AI Agent 团队，让单人创业者几分钟拥有一支自动化小分队。",
+      "audience": "想搭多 Agent 工作流的超级个体 / 自媒体创作者 / 独立开发者",
+      "painPoint": "看懂了多 Agent 很强，但一到自己动手写每个角色的系统提示词、工具分工和流转逻辑就卡壳放弃。",
+      "value": "“用最聪明的 AI 帮你造 AI 团队”，天然具备强传播属性（Steal this prompt），非常适合做成图文轮播或“跟着抄作业”实测视频。",
+      "titleSuggestions": [
+        "《90 万人围观疯转！往新发布的 Claude 5.6 里粘贴这段提示词，直接帮你搭出整套 AI 团队？》",
+        "《别再自己一条条憋提示词了！2027 年最偷懒玩法：让顶级模型一键给你生成全自动 Agent 流水线》"
+      ],
+      "hook": "全网都在教你搭 AI 团队，但写十几个提示词简直要命！X 上刚爆火的一个懒人玩法，直接把这段“元提示词”喂给 Claude Opus 5.6，它自己就把整支团队的提示词和流程全写好了！",
+      "outline": "展示手写多 Agent 配置的痛苦 → 拆解“元提示词让 AI 造 Agent”的核心结构（目标输入→角色分工→工具编排→校验规则） → 用 Opus 5.6 现场实测跑出结果 → 行动号召（CTA）。",
+      "gettingStarted": "建议根据原帖提供的模板结构，补充清楚你自己的具体业务目标（如“自媒体选题+写稿+排版”或“全栈建站+测试”），让模型先输出方案确认后再生成子提示词。",
+      "platformHeat": "X 平台两条热帖分别收获 **47.6 万+ 浏览（3,494 赞）** 与 **44.3 万+ 浏览（1,605 赞）**，合计超 **91.9 万浏览**。",
+      "sources": [
+        {
+          "label": "X Opus 5.6 版本原帖",
+          "url": "https://x.com/i/status/2135129760896348335"
+        },
+        {
+          "label": "X Astra 版本原帖",
+          "url": "https://x.com/i/status/2134360303446224981"
+        }
+      ]
+    },
+    {
+      "order": 9,
+      "categoryKey": "tip",
+      "categoryName": "实用 AI 提效技巧",
+      "title": "小白破局必备：《用 AI 从零学会 GitHub》，彻底打通免费开源神器下载门槛",
+      "difficulty": "🟢 零代码小白即用",
+      "fact": "12 月 21 日小红书科技博主“秋芝2046”发布的保姆级教程《全网最全！用 AI 从零学会 GitHub～》在短短两天内快速斩获近 3,000 点赞。教程精准击中了普通 AI 学习者每天刷到各种“GitHub 爆火免费开源神器”却对着全英文界面和命令行无从下手的痛点——手把手演示如何借助 AI 对话工具当随身助教，从看懂项目结构、下载安装到解决本地环境报错，零基础也能把开源宝库真正用起来。",
+      "audience": "非科班 AI 爱好者 / 设计师 / 运营与内容创作者 / 编程新手",
+      "painPoint": "收藏了几十个 GitHub 免费开源神器，点进去却看不懂 README、不会配环境、一报错就放弃，白白错过大量免费生产力工具。",
+      "value": "这是所有“开源工具推荐号”观众最底层的卡点技能，极易收获高收藏与“求保姆级图文”评论互动，还能顺带导流到你往期推荐的开源工具合集。",
+      "titleSuggestions": [
+        "《别再只收藏不打开了！用 AI 当助教，5 分钟零基础学会把 GitHub 免费神器装进电脑》",
+        "《看不懂代码也能白嫖全网开源 AI？手把手教你让 AI 替你跑通 GitHub 项目！》"
+      ],
+      "hook": "是不是每次刷到免费又好用的 GitHub 开源神器，点进去看到满屏英文和黑框代码就直接划走了？其实只要学会让 AI 教你装，小白 5 分钟就能跑通！",
+      "outline": "共鸣痛点（收藏夹吃灰的 GitHub 神器） → 3 步用 AI 啃下任意开源项目（喂入 README 翻译架构 → 一步一指令配环境 → 报错截图直接丢给 AI 修） → 推荐 2 个练手神器 → 行动号召（CTA）。",
+      "gettingStarted": "遇到想装的开源项目时，只需把 GitHub 仓库链接或 README 文本发给 AI，注明你的电脑系统（Mac 或 Windows）以及“我是零代码小白，请每次只给我一条命令并告诉我怎么验证成功”即可。",
+      "platformHeat": "小红书发布 2 天收获 **2,991 点赞**（12 月 21 日发布）。",
+      "sources": [
+        {
+          "label": "小红书原笔记",
+          "url": "https://www.xiaohongshu.com/search_result/6b28502a000000000b039fc1?xsec_token=ABaVJK8Pf3mECir3RLmXNz7XNCH_WqFIXcoZEMaBJGnro=&xsec_source="
+        }
+      ]
+    },
+    {
+      "order": 10,
+      "categoryKey": "agent",
+      "categoryName": "AI 编程与 Agent 落地",
+      "title": "英伟达开源 NOCA：给操作电脑的 AI 加上五重外部安全锁（GitHub Trending 榜首）",
+      "difficulty": "🔴 进阶开发 / 架构思维",
+      "fact": "12 月 21 日，英伟达以 Apache 2.0 协议开源电脑操作智能体研究框架 **NVIDIA/NOCA**（NVIDIA Open Computer Agent），今日直接冲上 GitHub Trending 总榜 **第 1 名**（累计 8,676 Stars，单日暴涨 **+2,518 Stars**）。该 Agent 运行在 OpenShell 隔离沙箱中，可通过 CLI 在目标机器上跨桌面应用、浏览器和终端执行任务；它最大的技术看点在于不靠模型“自我约束”，而是通过模型外部程序强制限制权限——内置**五重防越权护栏**、隔离认证凭据、将操作绑定到屏幕状态，并核实执行结果避免重复误操作。",
+      "audience": "Agent 系统架构师 / 企业安全合规负责人 / Computer-Use 开发者",
+      "painPoint": "让 AI 直接接管鼠标、键盘和终端虽然酷，但万一删库、误点付款或被网页提示词注入攻击，企业根本不敢上线。",
+      "value": "Computer-Use 赛道（OpenAI Skydive / Gemini Agent / NOCA）正在白热化，英伟达直接把“外部确定性安全沙箱”开源出来，代表了企业级桌面 Agent 落地的标准答案。",
+      "titleSuggestions": [
+        "《单日暴涨 2500 星登顶 GitHub 第一！英伟达开源 NOCA：终于有人敢给控电脑的 AI 上“物理锁”了》",
+        "《AI 接管电脑怕它乱删文件？拆解英伟达开源 NOCA 的五重防越权护栏架构》"
+      ],
+      "hook": "大家都想让 AI 帮自己操作电脑，但最怕的也是它突然抽风乱点一通！昨晚英伟达直接开源了 GitHub 榜首项目 NOCA，专门在模型外面套了五层硬核安全锁！",
+      "outline": "GitHub 榜首数据引入 → 为什么 Computer-Use 需要外部护栏（不能只靠 Prompt 叮嘱） → 拆解 NOCA 五大机制（OpenShell 沙箱、凭据隔离、屏幕状态绑定、结果核实、审批留证） → 总结与研究展望（CTA）。",
+      "gettingStarted": "项目基于 Python 与 OpenShell 沙箱构建，内置 5 种安全管控机制供对比测试，适合开发者用于搭建高安全要求的浏览器与桌面自动化智能体。",
+      "platformHeat": "GitHub Trending 今日总榜 **Rank #1**，累计 **8,676 Stars**、775 Forks，单日新增 **+2,518 Stars**。",
+      "sources": [
+        {
+          "label": "GitHub - NVIDIA/NOCA",
+          "url": "https://github.com/NVIDIA/NOCA"
+        }
+      ]
+    },
+    {
+      "order": 11,
+      "categoryKey": "agent",
+      "categoryName": "AI 编程与 Agent 落地",
+      "title": "Google Research 开源 Harness²：不改模型权重，让 Agent 自我进化",
+      "difficulty": "🟡 低门槛配置",
+      "fact": "由 Google Research 团队以 Apache 2.0 协议开源的 **google-research/harness2**，登上今日 GitHub Trending 榜单并引发海外与中文开发圈刷屏。它提出了一个非常超前的思路：**不改变底层模型权重，而是让 Agent 自动优化自己的运行架构**——通过两层递归，围绕任务结果自动调整系统提示词、安全规则、记忆系统、工具调用策略、子智能体、Skills、Scripts 与 Plugins 共 **8 大组成部分**，并将有效经验沉淀给未来任务。官方测试中，在 **WorkBuddy-Bench 最高提升 11.5 分**，已支持 Codex 和 OpenCode 且提供免 API Key 本地 Demo。",
+      "audience": "Claude Code / Codex / OpenCode 玩家 / Agent 框架开发者",
+      "painPoint": "平时 Agent 反复犯同一个错，只能靠人工不停去改 `AGENTS.md`、补规则、调 Skills，越维护越累。",
+      "value": "“模型不变，靠自我进化 Harness 涨分 11.5 分”，精准印证了当前行业“从拼模型参数转向拼 Harness 工程”的最大趋势，兼具技术深度和实操可玩性。",
+      "titleSuggestions": [
+        "《3 万星开源！谷歌让 AI Agent 学会“自己改自己”，不换模型照样暴涨 11.5 分！》",
+        "《别再天天手改 AGENTS.md 了！Google 开源 Harness²：AI 自己迭代提示词和 Skills》"
+      ],
+      "hook": "AI 犯错还要你手动去改提示词和 Skills？谷歌刚开源的 3 万星项目 Harness²，直接让 Agent 自己复盘任务结果，两层递归帮自己改配置！",
+      "outline": "人工调优 Agent 配置的痛点 → 拆解 Harness² 优化的 8 大组件与两层递归原理 → WorkBuddy-Bench 涨分 11.5 分实测结论 → 附带“免 Key 本地 Demo / 接入 Codex 玩法”（CTA）。",
+      "gettingStarted": "定位为研究型框架但支持 Codex 与 OpenCode，且官方仓库提供无需 API Key 的本地 Demo；接入现有项目时建议设置最大迭代次数与成本上限并保留配置回滚。",
+      "platformHeat": "GitHub Trending **Rank #8**，累计 **32,404 Stars**、3,200 Forks，单日新增 **+510 Stars**；X 平台双条中文长文解读累计 **18.9 万+ 浏览、2,077 点赞**。",
+      "sources": [
+        {
+          "label": "GitHub - google-research/harness2",
+          "url": "https://github.com/google-research/harness2"
+        },
+        {
+          "label": "X 深度拆解原帖",
+          "url": "https://x.com/i/status/2134817371177328874"
+        }
+      ]
+    },
+    {
+      "order": 12,
+      "categoryKey": "agent",
+      "categoryName": "AI 编程与 Agent 落地",
+      "title": "Leonxlnx/cinetic 开源爆火：让 Coding Agent 用代码导演产品发布大片",
+      "difficulty": "🟡 低门槛配置",
+      "fact": "今日 GitHub Trending 单日增速仅次于 NVIDIA/NOCA 的黑马项目 **Leonxlnx/cinetic**（TypeScript 编写，累计 10,414 Stars，今日暴涨 **+1,949 Stars**），核心定位是“Cinematic launch films and motion design from code, directed by your coding agent”。它与昨天 X 平台热传的“15 个把 AI Agent 变成动态视觉设计师的开源库”形成强烈共振，让开发者无需昂贵的外包团队或复杂剪辑软件，直接调度 Coding Agent 通过写代码即可导演并渲染出电影感的产品发布宣传片与高质感动态设计。",
+      "audience": "独立开发者 / SaaS 创业者 / 科技与设计类自媒体博主",
+      "painPoint": "独立开发者用 AI 快速做出了产品，但一到发 Product Hunt 或做宣发时，根本做不出苹果/大厂发布会那种丝滑高级的 Launch Film。",
+      "value": "把“写代码的 AI”直接跨界变成“免费视频宣发导演”，既能做工具测评演示（成片视觉冲击力极强），又能直击“一人公司做产品发布”的刚需痛点。",
+      "titleSuggestions": [
+        "《单日暴涨近 2000 星！这个开源神器让你的 Coding Agent 直接写代码拍出电影级产品发布片》",
+        "《独立开发者有救了！别再花几万找外包做宣发视频，开源项目 Cinetic 让 AI 帮你导演大片》"
+      ],
+      "hook": "产品做出来了却不会做发布会大片？今天 GitHub 上涨星疯了的这个项目 Cinetic，直接让你的 AI 编程助手写代码给你拍出电影级动效宣传片！",
+      "outline": "展示独立开发产品宣传片的制作痛点 → 演示 Cinetic + Coding Agent 生成动效流程 → 盘点同波“Agent 接管动态设计”开源趋势 → 行动号召（CTA）。",
+      "gettingStarted": "基于 TypeScript 构建，拉取 GitHub 仓库后可结合 Claude Code、Codex 等 Coding Agent，通过描述产品卖点、分镜节奏与动效风格直接生成可渲染的发布影片代码工程。",
+      "platformHeat": "GitHub Trending **Rank #19**，累计 **10,414 Stars**、644 Forks，单日新增 **+1,949 Stars**（今日全榜增速第 2）；X 平台同期“Agent 动态设计开源合集”贴收获 **13.8 万+ 浏览、1,595 点赞**。",
+      "sources": [
+        {
+          "label": "GitHub - Leonxlnx/cinetic",
+          "url": "https://github.com/Leonxlnx/cinetic"
+        },
+        {
+          "label": "X 动态设计开源趋势帖",
+          "url": "https://x.com/i/status/2135405099866522061"
+        }
+      ]
+    }
+  ]
+}
