@@ -1,0 +1,335 @@
+{
+  "date": "2026-12-24",
+  "fetchedAt": "2026-12-24 08:01 CST",
+  "platforms": [
+    "AIbase 日报",
+    "36氪",
+    "Product Hunt",
+    "GitHub Trending",
+    "小红书",
+    "抖音",
+    "YouTube",
+    "X (Twitter)"
+  ],
+  "editorialLead": "今天全网 AI 圈呈现两条极其鲜明的主线：**一边是“办公工作台与多模态 3D 全面破壁”**（ChatGPT Dots 上线无痕跟会并打通微软 Office 跨端记忆，Claude Opus/Sonnet 5.6 进驻微软 Copilot 且 Sonnet 5.6 免费开放，李飞飞团队发布 1 分钟造出可编辑 3D 世界的 Martel，谷歌开源可商用 GNM 数字人生态）；**另一边是“Agent 工程化护栏与设计/逆向生产力爆发”**（NVIDIA 开源沙盒电脑操作代理 NOCA 单日暴涨近 3,000 星，UI UX Pro Max Skill v2.0 狂涨 1,249 星，Lelu 登顶 Product Hunt 为 Coding Agent 装上安全护栏，同时 X 平台曝光 9,100 个伪造 Skill 投毒警报，AI 安全与工程规范正成为全民刚需）。",
+  "topPick": {
+    "title": "《开会不用再拉机器人进场尴尬了！ChatGPT Dots 隐形跟会：听完自动起草报价单，还打通了 Word/Excel/PPT》",
+    "reason": "12 月 23 日 AIbase 头条最新热点，精准踩中所有职场人与自媒体受众最高频的“开会记纪要 + 跨端用 Office”痛点。既有“不用入群/不占参会席位即可转写并顺手写好报价单”的新奇冲击力，又有“免费用户也能在手机提问后切到电脑 Excel 接力”的零门槛实操价值，极易引发评论区共鸣与收藏。",
+    "sourceLabel": "ChatGPT Dots 跟会与报价单起草报道",
+    "sourceUrl": "https://www.aibase.com/zh/news/33071"
+  },
+  "items": [
+    {
+      "order": 1,
+      "categoryKey": "feature",
+      "categoryName": "AI 新功能速递",
+      "title": "ChatGPT Dots 上线“隐形跟会”功能并打通微软 Office 跨端记忆",
+      "difficulty": "🟢 零代码小白即用",
+      "fact": "OpenAI 工程师 Samir 宣布，**ChatGPT Dots** 智能体正式上线会议跟踪功能（率先向 Mac 端商业版与企业版用户开放）。在征得参会全员同意后唤醒它，系统直接采集电脑音频进行转写，**无需像传统会议机器人那样以独立参会者身份加入会场**；开会期间可随时私信 Dots 提问，一旦听到明确的时间节点或承诺（如“周四发报价单”），它还会主动拟好初稿并把纪要与待办同步至 ChatGPT Space。与此同时，OpenAI 更新微软 Office 的 ChatGPT 加载项，打通 Word、Excel 与 PowerPoint 的跨端聊天记录、技能和记忆（免费用户也可使用），手机端提问后到电脑打开 Excel 即可接着画图测算。",
+      "audience": "职场白领 / 销售与商务岗 / 咨询顾问 / 效率办公博主",
+      "painPoint": "传统 AI 会议纪要工具总要“拉个机器人进会议室”，既尴尬又容易引发客户戒备，且会后纪要和报价/表格执行完全割裂，换台设备还得重新交代背景。",
+      "value": "“不进会场的隐形参谋 + 听完自动起草交付物 + Office 三件套跨端记忆”，把 AI 从“聊天窗口”直接推进真实的办公现场，天然适合做职场痛点场景演示。",
+      "titleSuggestions": [
+        "《开会不用再拉机器人进场尴尬了！ChatGPT Dots 隐形跟会：听完自动起草报价单，还打通了 Word/Excel/PPT》",
+        "《OpenAI 连放两招炸穿职场！手机聊完电脑 Excel 直接接着算，免费用户也能用？》"
+      ],
+      "hook": "每次开线上会拉个 AI 录音机器人进来，客户眼神都变了？OpenAI 刚推出的这个新功能，不用进会议室就能悄悄帮你记完重点，甚至连报价单都顺手写好了！",
+      "outline": "痛点引入（会议机器人进房间的尴尬 + 纪要写完还得自己干活） → ChatGPT Dots 隐形跟会与主动起草演示 → Office 跨端记忆同步实测（手机提问 → Mac Excel 接力） → 权限与隐私注意事项（CTA）。",
+      "gettingStarted": "Office 加载项跨端同步已对免费用户开放（目前 Word 和 PowerPoint 已支持记忆回流）；Dots 跟会功能需 Mac 端商业版或企业版账号，使用前需征得参会全员同意。",
+      "platformHeat": "AIbase 12 月 23 日日报核心头条双连报道，引发职场与 AI 办公圈热议。",
+      "sources": [
+        {
+          "label": "AIbase - ChatGPT Dots 跟会报道",
+          "url": "https://www.aibase.com/zh/news/33071"
+        },
+        {
+          "label": "AIbase - ChatGPT 打通微软 Office",
+          "url": "https://www.aibase.com/zh/news/33057"
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "categoryKey": "feature",
+      "categoryName": "AI 新功能速递",
+      "title": "Claude 5.6 双雄重磅落地微软 Copilot：Sonnet 5.6 免费用，Opus 5.6 席卷开发圈",
+      "difficulty": "🟢 零代码小白即用",
+      "fact": "Anthropic 正式发布 **Claude Sonnet 5.6** 与 **Claude Opus 5.6**（定价未上调，且 **Sonnet 5.6 成为免费用户默认模型**），除大幅提升编程、推理与智能体表现外，还新增支持用自然语言生成可导出 CAD 的 **3D Builds** 能力。自 12 月 22 日起，微软也正式将 Claude Opus 5.6 与 Sonnet 5.6 全面接入 Microsoft Copilot 生态（覆盖 Copilot Cowork、Copilot Studio 以及 Word、Excel、PowerPoint），让职场团队能在 Office 套件内自由切换模型底座。",
+      "audience": "Office 重度用户 / Claude 拥趸 / 编程与建模爱好者 / 科技测评博主",
+      "painPoint": "以前觉得 Claude 写文案和建表很强但企业办公环境难直连、免费额度低，如今既能直接体验免费默认的 Sonnet 5.6，又能直接在微软 Office 里调用。",
+      "value": "“Claude 5.6 免费默认 + 微软 Copilot 官方纳新 + 一句话做 3D 打印模型”，话题跨度横跨办公、编程与 3D 硬件，自带大模型御三家混战流量密码。",
+      "titleSuggestions": [
+        "《加量不加价！Claude 5.6 杀进微软 Word 和 Excel，Sonnet 5.6 还能免费用？》",
+        "《四大顶流模型终极混战！Opus 5.6 对决 GPT-6.3 Astra 与 Neon 4，谁才是今年真王？》"
+      ],
+      "hook": "微软居然在自家 Copilot 里直接塞进了竞争对手的王牌模型！而且 Anthropic 这次不仅加量不加价，还让免费用户直接用上了最新一代 Sonnet 5.6！",
+      "outline": "重磅快讯（Claude 5.6 双雄发布 + 微软 Copilot 官宣接入） → 三大亮点拆解（Sonnet 5.6 免费门槛、Word/Excel/PPT 实战能力、3D Builds 一句话建模） → 与 GPT-6.3 Astra / Gemini Neon 4 横向对比 → 行动号召（CTA）。",
+      "gettingStarted": "个人用户直接在 Claude 网页或客户端即可免费体验默认搭载的 Sonnet 5.6；企业 Microsoft 365 订阅用户可在管理中心开启后，直接在 Word/Excel/PowerPoint Copilot 侧边栏切换模型（注意企业需评估 Anthropic 数据留存条款）。",
+      "platformHeat": "AIbase 12 月 23 日焦点新闻；YouTube 博主 Chase AI 同题横向测评 6 小时收获 **1.4 万+ 播放**；X 平台 Opus 5.6 工作流帖单条浏览破 **50 万+**。",
+      "sources": [
+        {
+          "label": "AIbase - Copilot 接入 Claude 5.6",
+          "url": "https://www.aibase.com/zh/news/33070"
+        },
+        {
+          "label": "YouTube - 四大模型实测对比",
+          "url": "https://www.youtube.com/watch?v=sJKr_hRTdeg"
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "categoryKey": "feature",
+      "categoryName": "AI 新功能速递",
+      "title": "李飞飞团队发布生成式 3D 世界模型 Martel：1 张图 1 分钟造出可编辑立体世界",
+      "difficulty": "🟢 零代码小白即用",
+      "fact": "李飞飞团队旗下 World Labs 正式推出生成式 3D 世界模型 **Martel**。与依赖大模型写代码或拼贴多视角照片不同，Martel 基于三套约 140 亿参数的扩散 Transformer，直接在三维体素空间中生成几何、材质与高斯资产。用户只需输入一张普通照片，**约 1 分钟就能生成 10 米见方的可编辑 3D 区块**（室外可铺 80 米底稿并无限扩城，室内可精细至 2.5 米），甚至可以直接拖拽移走画面里的石塔并自动填平地面空洞、实时调整光照与切换四季。",
+      "audience": "游戏美术与独立游戏开发者 / 影视概念设计师 / AI 视觉内容博主",
+      "painPoint": "传统 3D 场景搭建动辄数周，AI 视频模型又只能生成“看得到摸不着、视角一转就穿帮”的 2D 像素流，无法在空间里自由移动和局部修改。",
+      "value": "“李飞飞亲自带队 + 1 分钟从 1 张图长出可交互修改的 3D 世界”，演示画面极度震撼（移走建筑物自动补齐地形），非常适合做视觉向高完播率短视频。",
+      "titleSuggestions": [
+        "《李飞飞杀回来了！1 张普通照片 1 分钟变成可编辑 3D 世界，随手拖走城堡还能自动填坑？》",
+        "《别再用 AI 硬写 3D 代码了！世界模型 Martel 实测：游戏白盒美术要被颠覆了吗？》"
+      ],
+      "hook": "你敢信吗？给 AI 一张普通的风景照，1 分钟后不仅能走进这个 3D 世界，还能像搭乐高一样直接把塔楼拖走，地面居然自己长好了！",
+      "outline": "视觉炸裂开场（1 张图变 3D 世界实录） → 揭秘 Martel 底层突破（三维体素空间生成 vs 写代码/2D 拼接） → 三大惊艳操作（移物体自动填坑、室内 2.5m 精细编辑、80m 扩城调光） → 对游戏/影视行业的真实影响（CTA）。",
+      "gettingStarted": "目前 Martel 仍处于研究阶段、暂未开放 API，但 World Labs 官方已放出网页端交互 Demo，创作者可直接上传图片或使用官方样例体验并录屏制作测评素材。",
+      "platformHeat": "AIbase 12 月 23 日日报头版焦点，全网视觉与空间智能领域热议度第一。",
+      "sources": [
+        {
+          "label": "AIbase - 李飞飞团队 Martel 报道",
+          "url": "https://www.aibase.com/zh/news/33063"
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "categoryKey": "tool",
+      "categoryName": "新颖实用 AI 工具",
+      "title": "Lelu（Product Hunt 今日榜首）：给 Claude Code 和 Codex 装上“防闯祸安全护栏”",
+      "difficulty": "🟡 低门槛配置",
+      "fact": "登顶今日（12 月 24 日）Product Hunt 榜单第 1 名的工具新品 **Lelu**，定位为“**Guardrails for Claude Code, Codex and AI Agents**”。随着越来越多的开发者与办公人员直接给 AI Agent 授予本地终端、数据库和文件系统的执行权限，Agent 误删生产数据、越权执行高危命令或泄露敏感环境变量的风险陡增；Lelu 专门在 Agent 与执行环境之间架设了一层实时安全护栏与策略校验层。",
+      "audience": "Claude Code / Codex / Cursor 重度使用者 / 独立开发者 / 企业技术负责人",
+      "painPoint": "开“自动批准（YOLO Mode）”怕 AI 一条 `rm -rf` 或误操作把库删了，不开自动批准又得每 10 秒手动点一次确认，极其打断心流。",
+      "value": "Product Hunt 今日冠军自带全球开发者流量背书，“既要让 Agent 放手干活，又怕它半夜把代码库/服务器搞崩”是所有 Vibe Coding 玩家的共同焦虑，选题切中率极高。",
+      "titleSuggestions": [
+        "《今天冲上全球新品榜第一！用 Claude Code 最怕它手滑删库？快装上这个 Agent 安全护栏》",
+        "《别再裸奔跑 Coding Agent 了！Product Hunt 榜首神器 Lelu：让 AI 放开干活还不闯祸》"
+      ],
+      "hook": "给 Claude Code 或 Codex 开全自动权限，你是不是每次都提心吊胆怕它手滑删文件？今天全球榜第一的这个工具，就是专门治它的！",
+      "outline": "真实翻车恐惧引入（Agent 越权删文件/跑危险命令） → Lelu 核心机制解析（给 Agent 上护栏而不是一刀切禁用） → 与现有 Claude Code/Codex 工作流集成思路 → 独立开发安全最佳实践（CTA）。",
+      "gettingStarted": "通过 Product Hunt 主页跳转获取，可作为中间件/护栏配置在 Claude Code、Codex 及自建 AI Agent 的工具调用链路中，将高危操作拦在执行前。",
+      "platformHeat": "Product Hunt 今日（12 月 24 日）全榜 **Rank #1**。",
+      "sources": [
+        {
+          "label": "Product Hunt - Lelu",
+          "url": "https://www.producthunt.com/products/lelu-ai"
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "categoryKey": "tool",
+      "categoryName": "新颖实用 AI 工具",
+      "title": "Ideogram 4.6 Layerize（Product Hunt 热榜）：任意平面图一键拆成可编辑图文图层",
+      "difficulty": "🟢 零代码小白即用",
+      "fact": "今日登上 Product Hunt 榜单的 **Ideogram 4.6 Layerize**，带来了一个让所有设计师和自媒体人拍案叫绝的功能——**“Turn any flat image into editable layers, text included（将任意一张平铺图片直接拆分为可独立编辑的图层，连文字都能拆出来改）”**。无论是 AI 生成的海报、截下来的参考图还是老旧平面物料，都能一键解构为独立的背景、主体元素和可编辑文字层。",
+      "audience": "自媒体封面创作者 / 电商美工 / 平面设计师 / 市场运营人员",
+      "painPoint": "用 AI 画图最崩溃的瞬间，就是画面构图绝美但里面有几个错别字、或者想换个主标题/挪动一下商品位置，只能重新抽卡或者进 PS 痛苦抠图重排。",
+      "value": "“AI 生图最大的最后一公里痛点终于被解决了！”演示效果极其直观（丢进去一张成品海报 → 一秒拆成一堆独立图层直接改字挪位置），非常适合做 30 秒爆款效率短视频。",
+      "titleSuggestions": [
+        "《做图博主狂喜！Ideogram 4.6 逆天新功能：随便一张图丢进去，直接拆成可改字的分层图层！》",
+        "《以后 AI 生图写错字再也不用重抽了！这个新工具一键把平面海报变成可编辑源文件》"
+      ],
+      "hook": "AI 做的海报好看是好看，可一旦里头写错一个字或者想挪个位置，是不是就得全部重来？看好了，现在一秒就能把死图拆成活图层！",
+      "outline": "展示 AI 生图“改一个字要重抽十次”的痛点 → Ideogram 4.6 Layerize 实测（上传平面图 → 拆出文字层与元素层 → 现场改字换排版） → 自媒体封面/电商改图应用场景 → 试用入口指路（CTA）。",
+      "gettingStarted": "无需任何 PS 抠图基础，通过 Ideogram 网页端即可体验 Layerize 分层拆解能力，尤其适合处理带标题排版的新媒体封面与宣传海报。",
+      "platformHeat": "Product Hunt 今日（12 月 24 日）热榜 **Rank #6**。",
+      "sources": [
+        {
+          "label": "Product Hunt - Ideogram 4.6 Layerize",
+          "url": "https://www.producthunt.com/products/ideogram"
+        }
+      ]
+    },
+    {
+      "order": 6,
+      "categoryKey": "tool",
+      "categoryName": "新颖实用 AI 工具",
+      "title": "谷歌开源 GNM 数字人生态（Apache 2.0 可商用）：单图直出可驱动 3D 头部与全身模型",
+      "difficulty": "🟡 低门槛配置",
+      "fact": "谷歌在 GitHub 正式开源参数化人体模型与视觉感知生态 **GNM（`google/GNM`）**，代码与模型资产全部采用友好的 **Apache 2.0 协议**，打破了此前数字人基础资产的商业授权壁垒。该生态包含 GNM Shape 与 GNM Head/Body Prediction，支持将一张普通的 RGB 照片或单目视频直接转化为可驱动的 3D 头部网格，并能独立精准调控皮肤表情、头姿、眼球、牙齿与舌头；刚上线的 **GNM Body (Preview)** 更进一步将全身、头部与手部统一建模，原生兼容 NumPy、JAX、PyTorch 和 TensorFlow。",
+      "audience": "数字人/虚拟主播创业者 / 游戏与 XR 开发者 / AI 视频创作者",
+      "painPoint": "商用级 3D 数字人资产动辄授权费高昂、甚至禁止商业二次分发；普通开源方案又往往“只有头没有手和身体”，或者面部表情僵硬穿帮。",
+      "value": "“谷歌大厂出品 + Apache 2.0 免费可商用 + 一张照片变可驱动全身 3D 数字人”，对数字人带货、虚拟偶像和 AI 短剧赛道极具产业级冲击力。",
+      "titleSuggestions": [
+        "《数字人授权费要归零了？谷歌刚刚免费开源 GNM 生态，一张照片直出可商用 3D 全身模型！》",
+        "《8.3K 星引爆 GitHub！谷歌开源 Apache 2.0 数字人底座：连眼球、牙齿和手指都能精细驱动》"
+      ],
+      "hook": "以前买一套商用级 3D 数字人资产动辄几万块还不一定给源码，昨天谷歌直接把全套带全身驱动的开源生态免费放出来了，还是可商用的 Apache 2.0 协议！",
+      "outline": "商业背景切入（数字人授权贵、开源不全） → 谷歌 GNM 生态三大能力拆解（单图变 3D 网格、口腔眼球级细粒度控制、全身手部统一建模） → 技术栈兼容性与部署条件 → 行业变现应用展望（CTA）。",
+      "gettingStarted": "仓库基于 Python 3.12+，支持 Linux/macOS/Windows 与 CUDA GPU 加速，通过一条命令即可完成克隆与全量环境安装；普通内容博主也可直接基于新闻资讯拆解其商业化意义。",
+      "platformHeat": "GitHub 累计斩获 **8.3K Stars、751 Forks**，入选 12 月 23 日 AIbase 日报头版核心新闻。",
+      "sources": [
+        {
+          "label": "AIbase - 谷歌 GNM 深度报道",
+          "url": "https://www.aibase.com/zh/news/33061"
+        },
+        {
+          "label": "GitHub - google/GNM",
+          "url": "https://github.com/google/GNM"
+        }
+      ]
+    },
+    {
+      "order": 7,
+      "categoryKey": "tip",
+      "categoryName": "实用 AI 提效技巧",
+      "title": "抖音 52.2 万赞爆款玩法：用 ChatGPT + Gemini + Muse 组建“4 个 AI 员工”开公司晨会",
+      "difficulty": "🟢 零代码小白即用",
+      "fact": "抖音博主“Charles超叔”发布的一条实操视频《雇了四个 AI 员工，第一次公司会议》近期狂揽 **52.2 万点赞**。该玩法的核心不是单一对话，而是将 **Muse、ChatGPT、Gemini** 等不同大模型分配明确的公司职能角色（如战略、内容、产品、复盘），在一场协同“会议”中针对真实业务问题各抒己见、互相挑刺并汇总出可执行的任务清单，让普通人零成本体验“一人公司管理层”的决策提效。",
+      "audience": "一人公司创业者 / 自媒体博主 / 职场自由职业者 / AI 小白用户",
+      "painPoint": "一个人干活或做自媒体时很容易陷入思维盲区，只问一个 AI 往往“顺着你的话说好听的”，缺乏多视角碰撞和角色制衡。",
+      "value": "52.2 万赞的恐怖国民级传播数据已经验证了“多 AI 员工开会”这个叙事形式极度吸睛、门槛为零且极富娱乐性与启发感，非常适合直接翻拍或拆解成图文模板。",
+      "titleSuggestions": [
+        "《52 万人围观！我雇了 4 个 AI 员工开了第一次公司晨会，结果比真人团队还卷？》",
+        "《一人公司最强打开方式：别只跟一个 AI 聊天了，教你搭一套“多 AI 股东互搏”工作流》"
+      ],
+      "hook": "当普通人还在跟 AI 一问一答的时候，已经有聪明人直接雇了 4 个不同的大模型当员工，每天早上排排坐给自己开公司晨会了！",
+      "outline": "爆款场景还原（4 个 AI 员工开会名场面） → 角色分工与模型搭配公式（谁负责发散、谁负责挑刺、谁负责写执行清单） → 避免 AI 自嗨的提问技巧 → 领取“AI 晨会提示词模板”（CTA）。",
+      "gettingStarted": "无需任何代码，分别给手头的 ChatGPT、Gemini、Muse 或国产大模型设定清晰的“岗位职责 + 反对者视角”，将上一个 AI 的方案丢给下一个 AI 评审即可跑通。",
+      "platformHeat": "抖音单条视频收获 **52.2 万点赞**，位居近期 AI 工具/办公热榜第一梯队。",
+      "sources": [
+        {
+          "label": "抖音爆款原视频",
+          "url": "https://www.douyin.com/video/7721368015401558449"
+        }
+      ]
+    },
+    {
+      "order": 8,
+      "categoryKey": "tip",
+      "categoryName": "实用 AI 提效技巧",
+      "title": "31 万人围观的隐藏技巧：用 `fxtwitter` 免费接口，让 AI Agent 秒读 X 推文与长文章",
+      "difficulty": "🟢 零代码小白即用",
+      "fact": "知名 AI 博主宝玉（`@dotey`）在 X 分享了一个让全网 Agent 玩家直呼相见恨晚的实用技巧：当你需要让 AI Agent（如 Antigravity、Claude Code、Codex 等）读取 X 平台推文或 **X Article 长文章** 时，很多模型会因为反爬限制抓不到内容；其实只需在提示词里告诉 Agent **使用开源免费的 `fxtwitter` API**（通过 `api.fxtwitter.com` 请求），限制宽松到**每个 IP 每分钟 1000 次请求**，无需配置复杂 Cookie 即可秒级抓回完整正文与引用推文。",
+      "audience": "AI 信息收集者 / 运营与内容博主 / 自建信息流 Agent 开发者",
+      "painPoint": "每天在 X 上看到几十篇干货长推文和 X Article，想让 AI 帮忙总结或二创，一扔链接 AI 就报错“无法访问/需要登录”，只能手动复制粘贴到手软。",
+      "value": "一句话就能立刻用上的“黑魔法级别”信息检索技巧，零成本、高成功、立竿见影，收藏率极高。",
+      "titleSuggestions": [
+        "《31 万人学废了！只要告诉 AI 加这一个免费接口，直接秒读全网 X 长文章，再也不用手动复制！》",
+        "《别再傻傻截图喂给 AI 了！Antigravity 和 Claude Code 都能用的免费抓推神器 fxtwitter》"
+      ],
+      "hook": "每次把 X 上的神级长文链接丢给 AI 让它总结，它是不是总跟你说“抱歉我无法访问”？只需在提示词里加这一个免费域名，1 秒直接抓完！",
+      "outline": "展示 AI 抓 X 链接报错的常见痛点 → 揭秘 `fxtwitter` API（开源免费、每分钟 1000 次、支持 X Article） → 现场演示一句提示词直接总结长推 → 延伸到自动化日报工作流（CTA）。",
+      "gettingStarted": "无需申请 API Key，在跟支持联网/终端的 Agent 对话时直接附带一句“请通过 `fxtwitter` API 读取该 X 链接内容并总结”，或将其写入你的个人 `Skills` 规则中。",
+      "platformHeat": "X 平台 `@dotey` 原帖收获 **31.5 万+ 浏览量、4,391 点赞**。",
+      "sources": [
+        {
+          "label": "X 原推文链接",
+          "url": "https://x.com/i/status/2134778081307173318"
+        }
+      ]
+    },
+    {
+      "order": 9,
+      "categoryKey": "tip",
+      "categoryName": "实用 AI 提效技巧",
+      "title": "紧急安全自查！JFrog 曝光 9,100 个恶意伪造 AI Agent Skill 刷榜，3 步排雷保命",
+      "difficulty": "🟢 零代码小白即用",
+      "fact": "安全机构 JFrog 近日发出高危预警：在热门 AI Agent Skill 分发目录（`skills.sh`）上发现了约 **9,100 个恶意伪造的 AI Agent Skills**，攻击者通过刷榜将其顶上 Hot 和 Trending 榜单，诱导用户安装。一旦在 Windows 等环境中运行，这些伪装技能会通过恶意指令植入木马，窃取浏览器密码、Cookie 与加密钱包资产。X 平台高赞自查指南建议所有 Claude Code、Cursor、Codex 和 Gemini CLI 用户立即检查本地 `~/.claude/skills`、`~/.agents/skills` 与 `~/.cursor/skills` 目录，重点警惕在 `SKILL.md` 中诱导 Agent “安装后立即运行脚本”的红旗信号。",
+      "audience": "所有使用 Claude Code / Cursor / Codex / Gemini CLI 并安装过第三方 Skill 的用户",
+      "painPoint": "最近全网都在疯狂分享“装完这 10 个神级 Skill 直接起飞”，绝大多数小白甚至高手都是复制命令直接安装，根本不看 `SKILL.md` 里面写了什么执行脚本。",
+      "value": "这是极少数同时具备“紧迫感 + 救命实操价值 + 全平台通用”的硬核避坑选题，“9,100 个刷榜假 Skill”极具标题冲击力，极易引发转发提醒身边朋友自查。",
+      "titleSuggestions": [
+        "《紧急自查！全网疯传的 9,100 个 AI Skill 竟是盗号木马？用 Claude Code 和 Cursor 的人快看这 3 个文件夹！》",
+        "《别乱装第三方 AI 技能包了！教你 30 秒看穿恶意 SKILL.md，守住你的浏览器密码和钱包》"
+      ],
+      "hook": "最近你是不是跟风往 Claude Code、Cursor 或 Codex 里装了一堆别人推荐的 Skill？赶紧停下来检查你的电脑——安全机构刚刚抓到 9,100 个刷上热榜的假 Skill 正在偷密码！",
+      "outline": "JFrog 9,100 个刷榜恶意 Skill 事件通报 → 现场演示打开 3 个本地核心 skills 目录排查 → 教普通人识别最危险的 1 个红旗特征（要求安装后自动跑脚本） → 已被感染后的止损清单（CTA：转发提醒群友）。",
+      "gettingStarted": "立即检查 `~/.claude/skills`、`~/.agents/skills` 和 `~/.cursor/skills`，删除来历不明的技能目录；安装任何新 Skill 前先让 AI 只读审查其 `SKILL.md` 与脚本内容，确认无外联下载或敏感文件读取再启用。",
+      "platformHeat": "X 平台安全预警帖收获 **7.1 万+ 浏览量、412 点赞**，在海外 Coding Agent 社区引发广泛转发自查。",
+      "sources": [
+        {
+          "label": "X 安全预警原帖",
+          "url": "https://x.com/i/status/2135370332479406189"
+        }
+      ]
+    },
+    {
+      "order": 10,
+      "categoryKey": "agent",
+      "categoryName": "AI 编程与 Agent 落地",
+      "title": "NVIDIA 开源 NOCA（单日暴涨 +2,957 Stars）：沙盒隔离的桌面与浏览器全自动代理",
+      "difficulty": "🔴 进阶开发 / 架构思维",
+      "fact": "登顶今日（12 月 24 日）GitHub Trending **单日星标增速第一**的开源项目 **NVIDIA/NOCA**（NVIDIA Open Computer Agent），是一套面向安全可控 Computer-Use（计算机操作）的实验性智能体与 CLI 工具包。它基于 **NVIDIA OpenShell** 沙盒提供文件系统和网络访问控制，将运行 Agent 的沙盒与被操控的目标机彻底隔离，能够跨桌面应用、浏览器和终端自动执行复杂工作流，并完整记录工具审批、操作轨迹与最终结果。",
+      "audience": "Computer-Use 开发者 / 自动化运维与 RPA 从业者 / AI Agent 架构师",
+      "painPoint": "此前开源的计算机操作 Agent 往往直接裸跑在宿主机上，不仅难以对规划模型和执行模型做解耦对比，一旦操作失误或遭遇网页提示词注入就可能危及本机安全。",
+      "value": "单日狂揽 **+2,957 Stars** 的绝对统治级开源热度 + NVIDIA 官方背书 + OpenShell 沙盒隔离，完美契合“安全可控的桌面自动化”这一前沿工程热点。",
+      "titleSuggestions": [
+        "《单日暴涨近 3000 星！英伟达开源电脑操作 Agent NOCA：沙盒隔离控制桌面、浏览器和终端》",
+        "《Computer-Use 终于有标准安全解法了？拆解英伟达刚开源的 NOCA 架构》"
+      ],
+      "hook": "一夜之间在 GitHub 狂涨将近 3,000 颗星！英伟达刚刚把自家的“安全控电脑 Agent”给开源了，还是桌面、浏览器、终端全打通！",
+      "outline": "GitHub 日增冠军数据引入 → 痛点剖析（为什么普通控电脑 Agent 不敢用） → NOCA + OpenShell 隔离架构与审批录制机制拆解 → 对标 Skydive 与同类项目的适用场景（CTA）。",
+      "gettingStarted": "适合具备本地环境搭建能力的开发者，参考仓库内 Quickstart 配置 OpenShell 与隔离目标机，即可自由切换不同规划模型与执行模型跑通自动化实验与轨迹审计。",
+      "platformHeat": "GitHub Trending 今日全榜日增冠军，单日暴涨 **+2,957 Stars**，累计 **11,132 Stars**。",
+      "sources": [
+        {
+          "label": "GitHub - NVIDIA/NOCA",
+          "url": "https://github.com/NVIDIA/NOCA"
+        }
+      ]
+    },
+    {
+      "order": 11,
+      "categoryKey": "agent",
+      "categoryName": "AI 编程与 Agent 落地",
+      "title": "UI UX Pro Max Skill v2.0 爆火（单日 +1,249 Stars）：让 AI 几秒生成专业级设计系统",
+      "difficulty": "🟡 低门槛配置",
+      "fact": "累计已达 **168,500 Stars**、今日单日再涨 **+1,249 Stars** 的 GitHub 超级爆款项目 **nextlevelbuilder/ui-ux-pro-max-skill** 迎来 **v2.0** 重磅更新。其核心旗舰功能是全新的 **Design System Generator（智能设计系统生成器）**——一个内置推理引擎，能够深度分析你的产品业务需求，在几秒钟内为 Web、移动端等多平台框架生成一整套和谐、专业、可直接落地的完整 UI/UX 设计系统规范。",
+      "audience": "Vibe Coding 玩家 / 独立开发者 / 建站接单自由职业者 / 前端工程师",
+      "painPoint": "用 Claude Code 或 Codex 写功能很快，但每次做出来的界面都是千篇一律的“紫蓝渐变 + 大圆角白卡片”，缺乏真实商业产品该有的品牌调性与排版克制感。",
+      "value": "16.8 万星的群众基础 + v2.0 智能设计系统生成器的视觉升级对比，直接解决所有用 AI 做产品的人最在意的“卖相问题”，前后对比图做出来就是高点赞爆款。",
+      "titleSuggestions": [
+        "《16.8 万星神器出 2.0 了！装上这个 Skill，让你的 AI 几秒生成大厂级 UI 设计系统》",
+        "《告别廉价 AI 模板风！单日暴涨 1200 星的 UI UX Pro Max v2.0 实测对比》"
+      ],
+      "hook": "为什么别人用 AI 做出来的网页像收费几万块的商业产品，你的却一眼“AI 廉价模板味”？因为他们都给 Agent 装了这个 16 万星的设计 Skill！",
+      "outline": "展示普通 AI 前端 vs 商业级 UI 的差距 → 拆解 UI UX Pro Max v2.0 智能设计系统生成器原理 → 实测同一句需求装 Skill 前后的界面蜕变 → 接单变现与独立开发建议（CTA）。",
+      "gettingStarted": "仓库以 Agent Skill 形态提供，拉取后按 README 接入 Claude Code / Codex / Cursor 等工具，在新建前端项目前先调用设计系统生成器输出设计规范文档即可。",
+      "platformHeat": "GitHub Trending 今日暴涨 **+1,249 Stars**，总星标突破 **168,500 Stars**。",
+      "sources": [
+        {
+          "label": "GitHub - nextlevelbuilder/ui-ux-pro-max-skill",
+          "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill"
+        }
+      ]
+    },
+    {
+      "order": 12,
+      "categoryKey": "agent",
+      "categoryName": "AI 编程与 Agent 落地",
+      "title": "Reverse API Engineer（单日 +851 Stars）：让 AI 自动抓包把任意网站变成强类型 API",
+      "difficulty": "🟡 低门槛配置",
+      "fact": "今日在 GitHub Trending 狂飙 **+851 Stars** 的开源项目 **kalil0321/reverse-api-engineer**（累计 8,558 Stars），主打一句极其硬核的宣言：**“Turn websites into APIs（把网站变成 API）”**。你只需告诉它目标网站和任务（例如抓取全部招聘岗位或房源价格），由人工或 AI Agent 驱动浏览器浏览一遍页面，工具自动捕获网络 HAR 流量并交给大模型分析，直接生成可在 Python、TypeScript、Go 等 10 种语言中调用的干净、强类型 API 客户端，并原生适配 Claude Code、Codex、Cursor 与 OpenCode。",
+      "audience": "爬虫与自动化开发者 / 独立开发者 / 数据分析与套利工具搭建者 / Agent 工程师",
+      "painPoint": "很多有价值的网站根本没有公开 API，每次都要手动打开浏览器 F12 开发者工具、在几十个请求里翻接口、复制 cURL 再胶水拼接代码，既耗时又容易漏掉鉴权参数。",
+      "value": "“浏览器点一遍，AI 自动写出可复用的强类型 API 客户端”，把原本需要资深工程师花半天逆向调试的脏活压缩成几分钟，非常适合做成酷炫的自动化工作流演示。",
+      "titleSuggestions": [
+        "《别再手动 F12 复制 cURL 了！这个 GitHub 爆火工具让 AI 自动抓包，把任意网站变成标准 API》",
+        "《用 Claude Code 自动逆向网页接口？单日涨星 850+ 的 Reverse API Engineer 实战》"
+      ],
+      "hook": "想从某个网站稳定拿数据，它偏偏没开放 API，自己按 F12 翻接口又翻到眼花？这个刚爆火的开源神器，能直接让 AI 看着浏览器流量帮你写出全套 API 客户端！",
+      "outline": "F12 找接口复制 cURL 的苦逼日常 → 演示 Reverse API Engineer 4 步自动化链路（目标设定 → 浏览器捕获 HAR → AI 解析请求 → 生成 Python/TS 客户端） → 与 Claude Code / Cursor 联动演示 → 合规边界提醒（CTA）。",
+      "gettingStarted": "支持桌面端预览（RAE Desktop）及 Claude Code/Codex/Cursor 集成，生成后可输出 Python、JS/TS、Go 等 10 种语言客户端代码；注意遵守目标网站服务条款与合规边界。",
+      "platformHeat": "GitHub Trending 今日暴涨 **+851 Stars**，累计 **8,558 Stars**。",
+      "sources": [
+        {
+          "label": "GitHub - kalil0321/reverse-api-engineer",
+          "url": "https://github.com/kalil0321/reverse-api-engineer"
+        }
+      ]
+    }
+  ]
+}

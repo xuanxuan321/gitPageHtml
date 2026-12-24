@@ -1,0 +1,46 @@
+{
+  "date": "2026-12-24",
+  "checkedAt": "2026-12-24 08:02 CST",
+  "filterNote": "仅关注新功能，已过滤 Bug 修复与常规优化增强",
+  "tools": [
+    {
+      "key": "antigravity-2",
+      "name": "Antigravity 2.0",
+      "from": "2.43.0",
+      "to": "2.43.0",
+      "note": "暂无新版本发布（当前最新版本仍为 v2.43.0）。",
+      "features": []
+    },
+    {
+      "key": "antigravity-cli",
+      "name": "Antigravity CLI",
+      "from": "1.6.2",
+      "to": "1.6.3",
+      "features": [
+        "[v1.6.3] 为 `--remote-agent` 会话新增 `/diff` 支持，可在不唤醒已停止环境的情况下查看远程 Git 仓库的 `All Changes` 与 `Per Turn` 差异对比（`Commit Tree` 已隐藏）；同时 `--remote-agent` 会话中的自定义状态栏脚本（status line）现已可接收远程工作区的 `vcs` 字段（针对 Git 仓库），而不再检查本地目录。"
+      ]
+    },
+    {
+      "key": "openai-ecosystem",
+      "name": "OpenAI 生态",
+      "from": "2026-12-17",
+      "to": "2026-12-23",
+      "features": [
+        "[2026-12-23] Codex CLI 0.180.0：在 `codex exec` 和 `codex review` 中新增通过 `--effort` 设置推理强度的支持，本地运行同时支持 `--verbosity` 和 `--reasoning-summary` 参数。",
+        "[2026-12-23] Codex CLI 0.180.0：支持直接通过本地 `codex exec` 命令控制服务层级（service tier）、审批审核器（approval reviewer）、网页搜索及记忆读取功能。",
+        "[2026-12-23] Codex CLI 0.180.0：符合条件的 `workspace-write` 会话现默认启用自动审批审核（automatic approval review），同时仍尊重显式指定的审核器选择及托管策略。",
+        "[2026-12-23] Codex CLI 0.180.0：Codex 支持持续跟踪长耗时 MCP 任务直至完成，并在 TUI 和 `codex exec` 中实时显示进度。",
+        "[2026-12-23] Codex CLI 0.180.0：支持在对话轮次运行期间启动新会话、按名称或 ID 恢复线程（thread），或打开设置菜单。",
+        "[2026-12-23] Codex CLI 0.180.0：支持在分屏视图（split view）中从任一聊天面板打开文件链接，其中本地文档与媒体文件将在对应桌面应用中打开，源代码定位则保留在侧边栏中。"
+      ]
+    },
+    {
+      "key": "claude-code",
+      "name": "Claude Code",
+      "from": "v2.1.356",
+      "to": "v2.1.357",
+      "note": "本周期版本更新（v2.1.357）仅包含问题修复与可靠性优化，无新功能。",
+      "features": []
+    }
+  ]
+}
