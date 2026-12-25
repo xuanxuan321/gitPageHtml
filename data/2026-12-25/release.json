@@ -1,0 +1,42 @@
+{
+  "date": "2026-12-25",
+  "checkedAt": "2026-12-25 08:03 CST",
+  "filterNote": "仅关注新功能，已过滤 Bug 修复与常规优化增强",
+  "tools": [
+    {
+      "key": "antigravity-2",
+      "name": "Antigravity 2.0",
+      "from": "2.43.0",
+      "to": "2.43.1",
+      "note": "本周期版本更新（v2.43.1）仅包含常规优化与问题修复，无新功能。",
+      "features": []
+    },
+    {
+      "key": "antigravity-cli",
+      "name": "Antigravity CLI",
+      "from": "1.6.3",
+      "to": "1.6.4",
+      "features": [
+        "[v1.6.4] 在 `/config` 中新增可选的 `Terminal Title` 设置（`settings.json` 中的 `terminalTitle`，默认关闭 `off`），无需编写脚本即可在终端标签页标题中显示 `Agent status`、`Session name` 和 `Project`（默认项目显示工作区文件夹名称）。使用 `Space` 切换选项时可实时预览标题，按 `Enter` 保存或按 `Esc` 取消；自定义标题脚本仍保持优先（包括通过 `/title off` 暂停时）。",
+        "[v1.6.4] 在 `/config` 中新增 `Show Headless Sessions` 设置（`settings.json` 中的 `showHeadlessSessions`，默认开启 `on`），用于控制在交互式恢复前是否于 `/resume` 和 Agent View 中显示无头 CLI 运行记录（`-p` 和 `--input-format stream-json`），同时保留精确 `/resume <id>` 和 `--continue` 不过滤。未恢复的无头运行记录（1.6.4 及以上版本发起）即使在开启该设置时也会始终从 `@conversation:` 自动补全、`agy acp` 的 `session/list` 以及会话搜索中排除。",
+        "[v1.6.4] 为 `full screen (altscreen)` 渲染模式下的 `ask_question` 提示框新增鼠标点击支持：未带修饰键的左键点击可激活选项、滚动溢出指示器和可操作的底部提示（带悬停高亮）；点击单选项会立即前进或提交（与数字键一致），点击多选项可切换选中状态，拖拽仍用于选择文本；行内模式（inline mode）及子代理详情视图仍保持仅支持键盘操作。"
+      ]
+    },
+    {
+      "key": "openai-ecosystem",
+      "name": "OpenAI 生态",
+      "from": "2026-12-23",
+      "to": "2026-12-23",
+      "note": "暂无新版本发布（当前最新更新日期仍为 2026-12-23）。",
+      "features": []
+    },
+    {
+      "key": "claude-code",
+      "name": "Claude Code",
+      "from": "v2.1.357",
+      "to": "v2.1.358",
+      "note": "本周期版本更新（v2.1.358）仅包含常规优化与功能提升，无新功能。",
+      "features": []
+    }
+  ]
+}

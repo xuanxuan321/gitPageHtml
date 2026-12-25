@@ -1,0 +1,130 @@
+{
+  "date": "2026-12-25",
+  "generatedAt": "2026-12-25 08:01 CST",
+  "streams": [
+    {
+      "key": "following",
+      "title": "Following 关注流精选",
+      "totalScanned": 47,
+      "timeSpan": "2026-12-24 00:10 UTC ~ 23:57 UTC（北京时间 12-24 08:10 ~ 12-25 07:57）",
+      "overviewIntro": "过去 24 小时关注流聚焦常驻 Agent Harness 实测数据、OpenAI 声音生成边界、开源 3D/设计工具与年末平台配额福利：",
+      "themes": [
+        {
+          "title": "Always-On Agent 与 Harness 工程",
+          "detail": "MiniMax 团队公开常驻 AI 工作管家 Bunny 的实战数据，拆解 Inbox/Outbox 休眠机制、60% 上下文异步软压缩+原文检索、单跳直派防“传话游戏”以及两步程序化交付验收，与 Anthropic《Building always-on agents》形成对照；同时社区热议“Release 后派 Agent 驻场抓 Bug”与从“手艺编码”转向“测试与验证体系”。"
+        },
+        {
+          "title": "OpenAI 声音生成与多模态编程",
+          "detail": "ChatGPT 桌面/网页版及 Codex 正式上线高保真立体声声音生成（音效、环境声、纯音乐、说话声四类可叠层），配合 GPT-6.3 Astra 可看画面同步动作音效；深度拆解同时明确边界：Go 套餐不含 Astra、仅可新建不能改现有录音、内嵌 SynthID 水印且未公开耗额上限。"
+        },
+        {
+          "title": "开源 3D / 设计与 Agent 工具链",
+          "detail": "开源设计软件 OP Studio（原 OpenPencil）突破 8K Stars，基于 Rust 底座整合 UI/动效/视频与原生 3D 画布，并内置 MCP 与并行 Agent；@yetone 开源全端 Agent 产品 Alma（MIT 协议）；@MinLiBuilds 推出 Claude Code / Codex 可用的参数化 3D 打印技能 `Open3DBuilds`。"
+        },
+        {
+          "title": "模型架构与平台配额动向",
+          "detail": "Antigravity 圣诞节重置 Gemini 配额且不再延后每周固定刷新周期；智谱开源 754B 参数循环架构模型 GLM-5.4，引发关于 Loop Transformer“不增参数换深度、利好本地显存”的讨论；此外还有 Orcabot 多订阅自动切号及 2027 年 Coding Agent 云端化预测。"
+        }
+      ],
+      "picks": [
+        {
+          "handle": "@dotey",
+          "title": "MiniMax Bunny 常驻管家与 Anthropic Always-On Agent 架构拆解",
+          "url": "https://x.com/dotey/status/2136185308425142331",
+          "summary": "对照 MiniMax Bunny 实测数字与 Anthropic 长文，拆解常驻智能体四大机制：事件驱动休眠零 Token、60% 阈值异步压缩+原文检索（精度从 51.5% 升至 78.8%）、单跳直派防多层转包（多跳成功率降 30%）、以及本地脚本+只读验收员“两步交付验收”（防口头汇报仅覆盖 9.4% 实际操作的假交卷）。",
+          "reason": "极高密度的 Harness Engineering 一手工程数据，直接呼应你在研究的约束系统、防假交卷自动化验证与减少人注意力切换问题，也是极佳的中外 Agent 架构对比选题。"
+        },
+        {
+          "handle": "@dotey",
+          "title": "ChatGPT / Codex 立体声声音生成上线与付费边界去魅",
+          "url": "https://x.com/dotey/status/2135904463194112486",
+          "summary": "OpenAI 为 ChatGPT 桌面/网页版与 Codex 接入专用声音模型，可在做游戏或网页时直接生成并叠层立体声音效/配乐；文章同时客观列出局限：不能修改已有录音、仅支持纯音乐不带唱歌、$8/月 Go 套餐无法使用能音画同步的 GPT-6.3 Astra、输出含 SynthID 水印且未披露耗时耗额上限。",
+          "reason": "兼顾前端/互动项目快速补齐音频体验的实用价值，以及你一贯坚持的“先划清工具边界与真实成本、不被演示滤镜误导”的客观科普视角。"
+        },
+        {
+          "handle": "@MinLiBuilds",
+          "title": "OP Studio（8K Stars）：Rust 底座 AI Native 全链路设计工具",
+          "url": "https://x.com/MinLiBuilds/status/2136019218961424531",
+          "summary": "国产开源设计工具 OP Studio（原 OpenPencil）已达 8K GitHub Stars，基于 Rust 实现原生 3D 场景与逐部件编辑、支持导出 GLB，并在同一画布内融合 UI、动效与视频，内置 MCP 和并行 Agent 直接进画布协同工作，下一步还将拓展 CAD。",
+          "reason": "已跨过你设定的 `>1000 Stars` 开源质量门槛，把前端 UI 设计、3D 画布与 MCP 并行 Agent 融为一体，既有架构参考价值也适合做视觉向自媒体演示。"
+        },
+        {
+          "handle": "@dotey",
+          "title": "Claude Code 创始人 Boris：15 秒仓库架构讲解视频工作流",
+          "url": "https://x.com/dotey/status/2135993548679827766",
+          "summary": "提炼 @bcherny 在接手陌生代码库或 Code Review 时的常用技巧：用精简提示词让 Claude 生成交互式 Artifacts 与约 15 秒带语音旁白的架构讲解视频（`Make an explanatory video with audio narration explaining how the architecture of this repo works. Aim for 15 seconds or so.`），像白板结对一样快速对齐系统设计。",
+          "reason": "同时打通你的“Claude Code 工程沉淀（Compound Engineering）”与“技术短视频内容生成”两条线，拿来即可用在日常项目复盘或教程制作中。"
+        },
+        {
+          "handle": "@MinLiBuilds",
+          "title": "Open3DBuilds：面向 Claude Code / Codex 的参数化 3D 建模校验 Skill",
+          "url": "https://x.com/MinLiBuilds/status/2136101271270810038",
+          "summary": "针对“直接让 AI 写 CAD 代码往往看起来对但根本打不出来、装不上”的痛点，开源了可本地运行的 Claude Code 插件与 Codex Skill `limin112/Open3DBuilds`，串联参数化 CAD、实时点选修改、碰撞检测、壁厚与间隙校验及自动排版切片（支持 28 款打印机与 3MF/STL/STEP 导出）。",
+          "reason": "把“可视觉预览 + 物理工程校验闭环”做成标准 Skill 的典型样本，既展示了 Agent Skill 如何补齐大模型盲区，也具备“AI 设计实物并拍广告”的强传播案例属性。"
+        }
+      ]
+    },
+    {
+      "key": "foryou",
+      "title": "For You 算法流精选",
+      "totalScanned": 47,
+      "timeSpan": "2026-12-24 00:17 UTC ~ 23:22 UTC（北京时间 12-24 08:17 ~ 12-25 07:22）",
+      "overviewIntro": "算法流中关于 Claude Code 范式转移、AI 时代测试金字塔重构、Antigravity 官方 Blender MCP 与“反信息差”教程的讨论热度极高：",
+      "themes": [
+        {
+          "title": "Claude Code 工作流剧变与测试体系重构",
+          "detail": "创始人 @bcherny 最新 12 条长串引发 450 万+ 围观：他本人已弃用 CLI、95% 任务在云端 Projects 完成，并呼吁随着模型升级主动削减 `Agent.md`/提示词中的冗余限制、转而强化 `/doctor` 清理与 `verify` 自验闭环；工程圈同步讨论 AI 时代应翻转测试金字塔，放弃易锁死错误需求的传统单测，重押 E2E、契约集成测试与 Feature Flag。"
+        },
+        {
+          "title": "Antigravity 生态能力密集上线",
+          "detail": "Google Antigravity 正式上架官方 Blender 插件（v1.0.0，直连 Blender Lab MCP 并内置棚拍三点布光与渲染后看图自检），多位开发者实测零手搓输出 4K 短片；同时社区曝光其正在筹备原生 YouTube 视频解析（最高 5 FPS 采样），圣诞版本 v2.43.0 还藏有“点击左上角圣诞帽重置 Gemini 额度”彩蛋。"
+        },
+        {
+          "title": "全端开源 Agent 与本地免费多模态接入",
+          "detail": "@yetone 宣布 Alma 全端代码（桌面端、iOS、Android、服务端）以 MIT 协议开源；另有教程分享通过 `google-gemini/gemini-api-cli` 为本地 Agent 接入免费 Gemini 4 Key，统一打通生图、配乐与长文档/录屏后台深度调研。"
+        },
+        {
+          "title": "反信息差方法论与商业化测评清醒度",
+          "detail": "针对谷歌《2026 年 70 条 AI 技巧》，中文社区流行起“别自己硬背，直接让付费 AI 结合历史习惯做使用审计”的实战 Prompt（单条破 245 万浏览）；游戏主播 xQc 在获赠 10 万美元 Codex 额度后依然公开声明“无协议约束、出 Bug 照喷”，也成为拆解 AI 测评信息差的讨论样本。"
+        }
+      ],
+      "picks": [
+        {
+          "handle": "@lxfater",
+          "title": "Claude Code 创始人最新用法剧变：弃用 CLI、云端化与“约束做减法”",
+          "url": "https://x.com/lxfater/status/2135974699574362560",
+          "summary": "中文提炼 @bcherny 最新 12 条线程的核心转向：已基本离开本地 CLI，95% 研发活迁入云端 Projects 并实现 Code Review、修构建、批 PR 全自动化；关键经验是“不要低估新模型能力，在提示词和 `Agent.md` 里少加限制”，同时务必提供可自验输出手段（配合 `/doctor` 清理旧规则与 10 行 verify 模板）。",
+          "reason": "直接与你深入研究的 Claude Code Web 云端/沙箱机制、`CLAUDE.md` 配置以及 Harness 约束边界形成深度对话——究竟哪些约束该随模型变强而拆除、哪些验证信号必须保留，是极佳的技术与自媒体选题。"
+        },
+        {
+          "handle": "@kewangx",
+          "title": "AI 时代翻转测试金字塔：削减传统单测，重押 E2E 与 Feature Flag",
+          "url": "https://x.com/kewangx/status/2136095662101979593",
+          "summary": "深度解读海外工程长文：当下 Bug 根源大多是“人没想清需求”而非 AI 写错函数，过度传统单测只会把错误需求整齐锁死并浪费上下文；建议把算力与精力收束到端到端 E2E 测试、核心领域契约集成测试、Feature Flag+实时告警，以及静态分析加提炼好的 Skills。",
+          "reason": "直击你此前专门调研过的“TDD 在前端开发中的适用性”与自动化验证体系问题，观点锋利且边界明确，很适合用于指导 Next.js+Supabase 全栈测试架构或做一篇深度工程思辨。"
+        },
+        {
+          "handle": "@777iiikk",
+          "title": "Antigravity 官方 Blender MCP 插件（v1.0.0）：自带布光与渲染自检",
+          "url": "https://x.com/777iiikk/status/2136047442265272617",
+          "summary": "Google LLC 在 Antigravity 插件市场正式发布官方 Blender 插件，零配置直连 Blender Lab MCP 服务，在 Skills 中挂载 `/blender` 并预设棚拍三点布光与程序化材质模板，强制 Agent 在渲染后“看图自检”，有效解决以往 AI 盲写 3D 脚本导致的黑屏或穿模问题。",
+          "reason": "“MCP 连接器 + Skill 规范 + 强制视觉验收闭环”的典型落地范例，同时大幅降低了制作 3D 展示和 4K 短片的门槛，技术拆解和面向小白的视觉案例都很出片。"
+        },
+        {
+          "handle": "@yetone",
+          "title": "Alma 全端开源（MIT 协议）：覆盖桌面、iOS、Android 与服务端",
+          "url": "https://x.com/yetone/status/2136138336209432857",
+          "summary": "开发者 @yetone 宣布长期打磨的跨平台 Agent 产品 Alma 全面开源，采用宽松的 MIT 协议，一次性放出桌面端、iOS、Android 及服务端完整源码。",
+          "reason": "契合你对开源 Agent 控制台与跨端/全栈架构（React Native / 桌面 / 服务端）的持续观察，可重点跟踪其开源仓库是否快速突破 `1000 Stars` 质量门槛及编排设计。"
+        },
+        {
+          "handle": "@xiaojia77888",
+          "title": "反信息差实操：用谷歌 70 条官方指南给付费 AI 做“能力体检”",
+          "url": "https://x.com/xiaojia77888/status/2135986272544120910",
+          "summary": "面对 Google 发布的 70 条英文 AI 技巧清单，不建议普通人盲目收藏吃灰，而是提出一套可直接复制的“AI 使用审计”提示词——把清单喂给常用的 ChatGPT、Claude 或 Gemini，结合历史聊天反查哪些日常手动任务早该自动化、哪些已付费功能一直在闲置。",
+          "reason": "非常接地气的 AI 自媒体爆款模板：不贩卖焦虑、不堆砌玄学提示词，帮普通用户真正把每月花钱买的 AI 会员用明白，极易转化为高互动的图文或短视频教程。"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,355 @@
+{
+  "date": "2026-12-25",
+  "fetchedAt": "2026-12-25 08:01 CST",
+  "platforms": [
+    "AIbase 日报",
+    "36氪",
+    "Product Hunt",
+    "GitHub Trending",
+    "小红书",
+    "抖音",
+    "YouTube",
+    "X (Twitter)"
+  ],
+  "editorialLead": "今天全网 AI 圈呈现两条极其鲜明的主线：**一边是“给 Agent 做减法、把控制权还给大模型”的工程范式大反转**（微软发布论文与开源项目 Freehand 实测指出：预设工作流和冗余规则正在把前沿大模型关进牢笼，只给 200 词说明 + 1 个 Bash 反而全面反超 Claude Code 和 Codex；同时 stablyai/orca 单日暴涨 +3,035 星，让开发者随时用手机或 Slack 遥控整个 Coding Agent 舰队）；**另一边是“低成本视频创作、原生多轨配音与一人公司（OPC）官方托底”的商业落地加速**（即梦上线 Seedance 2.6 与低至 0.025 元/秒的 2.6 flash、OpenAI 为 ChatGPT/Codex 上线原生立体声音效生成、腾讯混元开源单任务省钱 83% 的 Hy4.1flash，以及上海推出每月最高 5,000 元 Token 补贴的 OPC 专项政策）。",
+  "topPick": {
+    "title": "《规则越多 AI 越蠢？微软最新论文实测：拆除复杂工作流后，200 词 + 1 个 Bash 全面反超 Claude Code 和 Codex！》",
+    "reason": "兼具极强反常识冲击力与一线实战共鸣！过去半年全网都在教人写几千字提示词、装几十个工具和复杂工作流，而微软刚刚发布的论文《Freehand》与开源项目直指“苦涩的教训已经来到 Agent Harness 阶段”——曾经帮弱模型成长的“拐杖”，今天成了限制顶级模型的“牢笼”。搭配 YouTube 13 小时新热解析与 GitHub 真实开源仓库，无论是做技术观点输出还是普通人“少写废话提示词”的实操纠偏，完播率与转发讨论度都会非常高。",
+    "sourceLabel": "GitHub - microsoft/FreeHand",
+    "sourceUrl": "https://github.com/microsoft/FreeHand"
+  },
+  "items": [
+    {
+      "order": 1,
+      "categoryKey": "feature",
+      "categoryName": "AI 新功能速递",
+      "title": "Seedance 2.6 与 2.6 flash 上线即梦：480P 低至 0.025 元/秒，高动态与指令遵循全面升级",
+      "difficulty": "🟢 零代码小白即用",
+      "fact": "12 月 23 日，即梦 AI 正式上线新一代视频生成模型 **Seedance 2.6** 及轻量版 **Seedance 2.6 flash**，并同步开启限时积分与加赠优惠。新模型在延续前代画质、自然人物表演和视频延长能力的基础上，重点强化了**高动态动作衔接、人物微表情与肢体细节、复杂镜头调度（多人物同框、焦点转移与远近景切换）**以及多重指令遵循能力；同期上线的 `2.6 flash` 主打轻量高效预演与广告素材测款，**480P 低至 0.025 元/秒**，旗舰版 `2.6` 低至 **0.16 元/秒**，把“低成本批量试错”与“高品质成片精修”整合进了同一条工作流。",
+      "audience": "AI 短视频与漫剧创作者 / 电商广告投手 / 自媒体视觉博主",
+      "painPoint": "以往用 AI 生成视频要么“抽卡太贵”，测十条分镜钱包先空一半；要么动作稍微大一点就肢体崩坏、镜头切换不连贯。",
+      "value": "“2 分半钱 1 秒的高动态视频模型 + 国内即梦直连可用”，极度贴合国内普通创作者和带货团队的刚需，适合直接做“1 块钱能跑多少条创意测试 + 复杂运镜实测”的低成本测评内容。",
+      "titleSuggestions": [
+        "《480P 低至 2 分半钱 1 秒！即梦上线 Seedance 2.6 双版本，AI 视频抽卡成本终于打下来了？》",
+        "《实测刚上线的 Seedance 2.6：多人物同框 + 焦点切换稳不稳？附 Flash 省钱测款工作流》"
+      ],
+      "hook": "以前用 AI 测一条视频分镜动不动烧掉好几块，现在即梦刚上的 Seedance 2.6 flash 把 480P 价格干到了 1 秒只要 2 分 5 厘，甚至连复杂运镜和多人物动作都稳了不少！",
+      "outline": "价格与双版本定位速报（2.6 flash 测款 vs 2.6 出成片） → 高动态动作与焦点切换实测对比 → 如何用“先 flash 试错再 2.6 精修”省下 80% 预算 → 行动号召（评论区留言想看哪组运镜对比）。",
+      "gettingStarted": "打开即梦 AI 网页端或 App 即可直接选用 Seedance 2.6 与 2.6 flash 模型，建议先用 2.6 flash 低成本批量验证分镜和动作提示词，确认构图与节奏后再切到 2.6 输出终版成片。",
+      "platformHeat": "入选 AIbase 12 月 24 日日报焦点快讯，在国内 AI 视频创作圈引发高性价比讨论。",
+      "sources": [
+        {
+          "label": "AIbase Seedance 2.6 报道",
+          "url": "https://www.aibase.com/zh/news/33075"
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "categoryKey": "feature",
+      "categoryName": "AI 新功能速递",
+      "title": "腾讯混元发布并开源 Hy4.1flash：单任务成本降约 83%，电脑操控与前端能力跃升",
+      "difficulty": "🟢 零代码小白即用",
+      "fact": "12 月 24 日，腾讯混元正式发布并开源 **Hy4.1flash**（同步静默更新 Hy4，缓解过度思考并提升 Token 效率，且定价保持不变）。新模型将 **WorkBuddy Harness** 引入强化学习，在 PPT 编辑、Word 文档与表格处理以及“许愿式”前端编程（SVG、2D 动画、Code2Img 与视觉设计）上大幅进步；在 **OSWorld2.1** 自动电脑操作基准中成功率达到 **74.9%**（较上代提升 6.8 个百分点），在 WorkBuddy 评测中任务通过率达 **95.24%**，对比同类竞品平均耗时降约 23%、**单任务成本降约 83%**。目前模型权重已在 HuggingFace 与 GitHub 开源，并已在 WorkBuddy 开放限免体验至 2027 年 1 月 31 日。",
+      "audience": "国产 AI 办公用户 / 前端与独立开发者 / 企业降本选型技术负责人",
+      "painPoint": "很多轻量 Flash 模型一到“写复杂前端动效、改 PPT/Excel、自己点电脑操作网页”就容易翻车，而强模型又太慢太贵。",
+      "value": "“单任务成本暴降 83% + 开源可本地部署 + WorkBuddy 限免白嫖一个多月 + 真实 PR 任务 30 过 26”，极具国产技术突破传播力，适合做“国产黑马模型实测：写网页和自动控电脑到底有多快多省”。",
+      "titleSuggestions": [
+        "《单任务成本狂降 83%！腾讯混元刚刚开源 Hy4.1flash，还直接在 WorkBuddy 里免费开放白嫖？》",
+        "《国产轻量模型杀疯了？实测混元 Hy4.1flash 自动操作电脑和“许愿式”写前端》"
+      ],
+      "hook": "刚刚开源的国产模型直接把单个 Agent 任务的成本砍掉了 83%，还能自己操作电脑填表、改 PPT，甚至在 WorkBuddy 里直接限免到明年 1 月底！",
+      "outline": "核心亮点速览（开源 + 省钱 83% + 限免） → 三大场景实测（文档表格处理、SVG/2D 动画前端生成、自动点浏览器填表） → 技术看点（把 WorkBuddy Harness 塞进强化学习） → 免费试用与开源部署指路（CTA）。",
+      "gettingStarted": "普通用户可直接在 WorkBuddy（限免至 2027 年 1 月 31 日）、元宝、ima 等腾讯系入口零门槛调用；开发者也可通过腾讯云 TokenHub、OpenRouter、OpenCode 或 HuggingFace 下载权重配合 vLLM/SGLang 部署。",
+      "platformHeat": "登上 AIbase 12 月 24 日日报头条前三重点报道。",
+      "sources": [
+        {
+          "label": "AIbase 混元 Hy4.1flash 报道",
+          "url": "https://www.aibase.com/zh/news/33091"
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "categoryKey": "feature",
+      "categoryName": "AI 新功能速递",
+      "title": "OpenAI 为 ChatGPT 与 Codex 上线原生声音生成：一句话生成并微调立体声音效",
+      "difficulty": "🟢 零代码小白即用",
+      "fact": "OpenAI 正式为所有付费套餐的 **ChatGPT（网页版与桌面端“工作”模式）** 以及 **Codex** 上线原生声音生成功能。创作者只需通过自然语言描述，就能直接为视频、动画和游戏项目生成并按时间轴叠加高保真立体声音效、环境音、无歌词器乐与合成旁白，并支持用连续对话微调音量、触发时机或叠加层次（例如“先下小雨，第 3 秒加入远处雷声并降低背景音量”）。不过该功能目前暂不支持 API 调用、音频输入编辑或特定人物语音克隆，也无法生成带歌词的完整歌曲。",
+      "audience": "短视频剪辑师 / 独立游戏开发者 / AI 动画与漫剧创作者",
+      "painPoint": "用 AI 生成完视频或写完游戏 Demo 后，往往还要满世界去翻版权音效库、手动对齐时间轴音量，多工具切换非常繁琐。",
+      "value": "“在 ChatGPT 和 Codex 里一句话写代码+配音效”，把视频、动画与游戏制作中长期缺失的“时间轴音频编排”补齐了最后一块拼图，非常适合结合 AI 漫剧或独立游戏做现场配音演示。",
+      "titleSuggestions": [
+        "《ChatGPT 和 Codex 居然能直接配音配乐了！一句话生成多轨立体声音效，剪辑师不用满网找素材了？》",
+        "《用 Codex 写游戏顺便让它自己配好音效！实测 OpenAI 原生声音生成的 3 个隐藏边界》"
+      ],
+      "hook": "以后做动画和独立游戏连音效库都不用翻了——OpenAI 刚给 ChatGPT 和 Codex 加上了原生声音生成，直接动嘴就能按秒叠出雨声、雷声和背景配乐！",
+      "outline": "新功能上线范围（ChatGPT 工作模式 + Codex） → 现场演示连续对话调整音效时间轴与音量 → 客观划重点（暂不支持语音克隆、歌词歌曲和 API） → 对视频/游戏工作流的真实提升（CTA）。",
+      "gettingStarted": "付费用户需在 ChatGPT 网页版或桌面端切换至启用更高推理能力的“工作（Work）”模式触发，即时版暂不支持；在 Codex 中开发小游戏或前端交互动画时可直接用提示词生成配套立体声音效资产。",
+      "platformHeat": "入选 AIbase 12 月 24 日日报核心头条汇总，海外社区同期对多模态音视频能力热度持续飙升（YouTube 相关对比视频 2 天突破 **70.8 万次观看**）。",
+      "sources": [
+        {
+          "label": "AIbase 原生声音生成报道",
+          "url": "https://www.aibase.com/zh/news/33080"
+        },
+        {
+          "label": "YouTube 多模态音视频实测",
+          "url": "https://www.youtube.com/watch?v=yoMTeGlYce4"
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "categoryKey": "tool",
+      "categoryName": "新颖实用 AI 工具",
+      "title": "21st（Product Hunt 今日榜首）：把你的“设计品味”直接教给 Coding Agent",
+      "difficulty": "🟡 低门槛配置",
+      "fact": "登顶今日（12 月 25 日）Product Hunt 榜单 **第 1 名** 的开发者与设计神器 **21st**，核心定位是一句直击灵魂的口号——**“Teach your coding agent your design taste（把你的设计品味教给编程智能体）”**。针对 AI 写前端页面“功能能跑但界面千篇一律、缺乏高级设计细节”的老毛病，21st 将设计工程师的组件美学、动效交互规范与审美偏好系统化喂给 Coding Agent，让 Claude Code、Cursor 等工具从“能写网页”真正升级为“写得好看”。",
+      "audience": "Vibe Coding 玩家 / 独立开发者 / 前端工程师 / 接单建站自由职业者",
+      "painPoint": "让 AI 自由发挥写前端界面，十次有九次都是蓝紫渐变、丑陋圆角和呆板排版，最后还得自己花几倍时间手动改 CSS。",
+      "value": "Product Hunt 今日全榜冠军自带极强背书，“给 AI 注入设计品味”是目前前端与独立开发圈流量最高的细分痛点，做一期“接入前后同一需求页面颜值对比”，视觉冲击力拉满。",
+      "titleSuggestions": [
+        "《今天登顶 Product Hunt 第一！别再让 AI 瞎画丑界面了，用 21st 把你的审美直接教给 Coding Agent》",
+        "《为什么大佬用 AI 搓的网页高级感满满？今天榜首这款“设计品味注入器”太香了！》"
+      ],
+      "hook": "同样是用 AI 写网页，为什么你的页面一眼土味模板，别人的却像顶级设计工作室出品？今天冲上全球榜第一的这个工具，专门用来给 AI 补上“审美”！",
+      "outline": "展示 AI 默认前端审美的常见车祸现场 → 介绍今日 PH 榜首 21st 的核心理念 → 演示如何把个人设计品味喂给 Coding Agent → 同题重构前后效果对比与接单建议（CTA）。",
+      "gettingStarted": "通过 Product Hunt 产品主页即可跳转接入 21st 工作流，在启动新前端项目或改版落地页前，先用其组件与设计 Taste 规范约束你的 Claude Code / Cursor。",
+      "platformHeat": "Product Hunt 今日（12 月 25 日）全榜 **Rank #1**。",
+      "sources": [
+        {
+          "label": "Product Hunt - 21st",
+          "url": "https://www.producthunt.com/products/21st-dev-the-npm-for-design-engineers"
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "categoryKey": "tool",
+      "categoryName": "新颖实用 AI 工具",
+      "title": "Anarlog（GitHub 1.4 万星）：本地优先、无机器人参会的 Granola 开源替代品",
+      "difficulty": "🟡 低门槛配置",
+      "fact": "登上今日 GitHub Trending 榜单的开源项目 **fastrepl/anarlog**（累计 **14,156 Stars**、今日新增 **+373 Stars**），是一款主打隐私与极简体验的本地优先 AI 会议笔记工具（开源对标热门付费产品 Granola）。基于 Rust 与 GPUI 原生构建并采用本地 **SQLite** 存储，最大亮点是**无需派遣任何机器人加入视频会议**：它直接监听设备本机音频并在本地完成转写（支持 BYOK 自带 API Key 整理纪要），彻底消除“拉 AI 进会议室”的社交尴尬与数据外泄担忧。",
+      "audience": "Mac 远程办公族 / 产品经理与咨询顾问 / 注重隐私的职场人与技术团队",
+      "painPoint": "商用 AI 会议纪要软件要么动辄按月收高额订阅费、要么必须拉一个显眼的“AI 录音助手”进腾讯会议/Zoom 搞得客户浑身不自在，甚至存在敏感会议录音上云的风险。",
+      "value": "“Rust 原生流畅 + 完全免费开源 + 不进会场的无痕监听 + 本地 SQLite 存隐私数据”，刚好接住近期大家对商业版“隐形跟会”功能的讨论热度——原来不用开昂贵企业版，开源免费就能用上！",
+      "titleSuggestions": [
+        "《不用花钱开会员、也不用拉机器人进会议室尴尬！1.4 万星开源神器 Anarlog，本地无痕记完所有会议纪要》",
+        "《隐私党狂喜！用 Rust 写的免费开源会议笔记本 Anarlog：断网也能本机转写，数据全留自己电脑》"
+      ],
+      "hook": "昨天还在羡慕动辄几百美元的企业版“隐形会议助手”？今天 GitHub 热榜上就冲出一个 1.4 万星的免费开源替代品——直接监听系统声音、不进会议室、数据全存本地！",
+      "outline": "对比商业版会议工具的尴尬与收费痛点 → 揭秘 Anarlog 三大卖点（无机器人、本机转写+SQLite存储、BYOK 低成本） → 安装配置与日常开会演示 → 隐私与合规提醒（CTA：用前仍需遵循会议沟通礼仪）。",
+      "gettingStarted": "提供桌面端下载包（主要支持 macOS 15+ 等系统捕获设备音频），安装后配置本地转写与自己的大模型 API Key（BYOK）即可零月租使用。",
+      "platformHeat": "GitHub Trending 今日 **Rank #12**，累计 **14,156 Stars**、1,052 Forks，单日新增 **+373 Stars**。",
+      "sources": [
+        {
+          "label": "GitHub - fastrepl/anarlog",
+          "url": "https://github.com/fastrepl/anarlog"
+        }
+      ]
+    },
+    {
+      "order": 6,
+      "categoryKey": "tool",
+      "categoryName": "新颖实用 AI 工具",
+      "title": "商汤开源 SenseNova-Decision-4B：不写字直接操控画面，8GB 显卡即可本地运行",
+      "difficulty": "🟡 低门槛配置",
+      "fact": "商汤科技近日开源轻量级多模态决策模型 **SenseNova-Decision-4B**（基于 Qwen3.5-4B 架构、Apache 2.0 协议开放权重，支持 25.6 万上下文）。它打破了传统多模态大模型“看懂画面后还要逐字吐出 Token 再解析成按键”的低效链条，改用**专用动作预测头直接输出低延迟操作指令**。在演示中，模型不仅能在赛车游戏 SuperTuxKart 中控氮气漂移逆袭夺冠，还能在射击游戏里追踪目标，48 项评测视觉得分 79.02、文本 75.80。更亲民的是，其 8 位 GGUF 量化版仅需略超 6GB 显存，**RTX 3060 8GB 消费级显卡即可流畅跑通**。",
+      "audience": "本地开源模型玩家 / 游戏测试与独立游戏开发者 / 具身与桌面控制研究者",
+      "painPoint": "以往能看懂屏幕并操作游戏的模型动辄几十上百 B 参数、依赖云端高延迟接口，普通玩家自己的电脑根本跑不动，实时游戏根本没法玩。",
+      "value": "“4B 小体积 + 8GB 显卡能跑 + 不吐废话直接按键操作游戏”，画面演示极其吸睛（AI 自己开赛车漂移超车），非常适合做成科技猎奇向 + 本地部署指南视频。",
+      "titleSuggestions": [
+        "《8GB 显卡就能跑！商汤开源“游戏外挂级”小模型：不写废话直接看屏打赛车和射击游戏》",
+        "《4B 参数反超 27B？拆解 SenseNova-Decision-4B 怎么跳过文字解码直接实现低延迟控屏》"
+      ],
+      "hook": "以前让 AI 看懂画面玩游戏，光等它慢悠悠输出一串文字坐标黄花菜都凉了——商汤刚开源的这个 4B 小模型直接跳过写字环节，8G 显卡就能让它自己飙赛车漂移！",
+      "outline": "震撼画面开场（AI 玩赛车漂移超车演示） → 原理解析（专用预测头一次出动作 vs 逐字生成） → 硬件门槛（GGUF 量化版适配 8GB 显卡） → 客观看待局限（目前部分演示经加速、与大型游戏抢显存的挑战）与玩法建议（CTA）。",
+      "gettingStarted": "BF16 权重与推理代码已在 Hugging Face 上线，8 位/4 位 GGUF 量化版推出后，家用 RTX 3060 8GB 及以上显卡即可本地部署尝鲜；适合用于游戏 NPC 原型、UI 自动化测试实验。",
+      "platformHeat": "入选 AIbase 12 月 24 日日报热门开源焦点新闻，引发本地部署玩家与游戏开发者关注。",
+      "sources": [
+        {
+          "label": "AIbase 商汤开源报道",
+          "url": "https://www.aibase.com/zh/news/33082"
+        }
+      ]
+    },
+    {
+      "order": 7,
+      "categoryKey": "tip",
+      "categoryName": "实用 AI 提效技巧",
+      "title": "抖音 1.9 万赞“低成本 AI 极简 4 件套” + Obsidian 局部上下文防过载工作流",
+      "difficulty": "🟢 零代码小白即用",
+      "fact": "近期抖音两位实操博主的不谋而合分享获得了大量打工人收藏：其中“硬朗的姥爷”（**1.9 万点赞**）给预算有限的新手总结了“4 个就够用的低成本组合”——**WorkBuddy**（装完即用搞定本地 5 分钟小事）、**豆包**（免费生图写文案）、**Figma 教育版自带 Nano Banana 2**（免费做高级感封面）、**Muse**（十亿 Token 仅需十几块）；而“水球泡”（**7,354 点赞**）则点出了核心避坑心法：**别把全网资料和个人全部笔记一股脑丢给 AI**，用 **Obsidian** 沉淀自己的经历、偏好与项目背景后，每次只喂给 AI 当前任务所需的那一小部分上下文，既保隐私又大幅提升回答精准度。",
+      "audience": "职场打工人 / 自媒体新手 / 预算敏感型学生与自由职业者",
+      "painPoint": "每天被各种“必装 50 个 AI 工具”的焦虑营销轰炸，买了一堆会员却一个都没用深；或者把几万字笔记全塞进对话框导致 AI 越聊越晕。",
+      "value": "“省钱极简清单 + 先干一件 5 分钟小事 + 只给任务所需的最小上下文”，极度反焦虑且接地气，评论区天然适合交流“你现在每天真正在用的 AI 到底有几个”。",
+      "titleSuggestions": [
+        "《别再乱买 AI 会员了！实测这套低成本“4 件套”工作流，省钱还好用，新手照抄就行》",
+        "《为什么你整理了一堆知识库喂给 AI 还是不好用？高手都在用这个“局部投喂”技巧》"
+      ],
+      "hook": "刷了一年 AI 教程收藏几百个神器，结果天天打开的不到 3 个？今天直接给你一套把成本压到十几块钱的极简 4 件套工作流，5 分钟就能跑通！",
+      "outline": "戳破“收藏 100 个工具不如用熟 4 个”的真相 → 低成本 4 件套分工演示（本地执行/日常文案生图/封面设计/超大额度兜底） → Obsidian 局部上下文投喂法则（只给所需不泄隐私） → 行动号召（评论区晒出你每天必开的 3 个 AI）。",
+      "gettingStarted": "千万别一次性装完所有工具，今天先装 1 个主力入口（如 WorkBuddy 或手头常用大模型），用它解决一件 5 分钟能出结果的小任务（如整理日报或生成一张封面）；Obsidian 笔记拆成独立小卡片，按任务按需引用。",
+      "platformHeat": "抖音《低成本AI工具推荐，这4个够用了》收获 **1.9 万点赞**；《AI工具不用全追，这一阶段我会这样搭配》收获 **7,354 点赞**。",
+      "sources": [
+        {
+          "label": "抖音 1.9 万赞原视频",
+          "url": "https://www.douyin.com/video/7716822526856351026"
+        },
+        {
+          "label": "抖音分工工作流原视频",
+          "url": "https://www.douyin.com/video/7709538457953094938"
+        }
+      ]
+    },
+    {
+      "order": 8,
+      "categoryKey": "tip",
+      "categoryName": "实用 AI 提效技巧",
+      "title": "年终 AI 订阅避坑全攻略：6 大主流 20 美元会员横评，到底该退订哪几家？",
+      "difficulty": "🟢 零代码小白即用",
+      "fact": "临近年终与新年交接，全网内容平台正掀起一波“AI 订阅账单断舍离”热潮。YouTube 频道“欸那個AJ”近 3 天发布长视频（播放 **3.7 万+**）摊开实测 **ChatGPT、Gemini、Claude、Grok、Copilot、Meta Muse** 六大方案的真实月费、额度上限、桌面端能力与云端代理表现，帮大家算清“哪些钱真的花得值”；同期小红书也上线热议笔记《一张图看懂四大顶流 AI》（ChatGPT、Claude、Gemini 等定位拆解），精准回答大众“面对每月几十上百美元扣款该留谁退谁”的决策难题。",
+      "audience": "所有已开通或准备开通 AI 付费会员的普通用户 / 职场人与创作者",
+      "painPoint": "各大厂商几乎每周都在发新模型、改会员权益（如免费默认升级、桌面端同步等），普通人根本搞不清自己交的月费是不是在交智商税。",
+      "value": "年底发“2027 AI 订阅退订与留存指南”自带极强的跨年节点流量红利，直接帮粉丝省钱，点赞收藏和评论区站队讨论度历来稳居第一梯队。",
+      "titleSuggestions": [
+        "《年底算账别再多交冤枉钱！实测 6 大顶流 AI 会员额度与桌面代理，2027 年我只留这 1~2 家》",
+        "《一张图看懂四大顶流 AI 怎么选！免费够不够用、什么人值得开会员？》"
+      ],
+      "hook": "打开信用卡账单一看，每个月光 AI 会员费就扣掉好几百块？2027 年马上到了，这期帮你把主流 6 家 AI 的真实额度、隐藏免费替代全扒清楚，帮你直接退掉不该交的钱！",
+      "outline": "展示年底账单扣款共鸣 → 四大场景对应推荐（日常全能办公 / 写代码与长文逻辑 / 谷歌全家桶生态 / 免费平替兜底） → 最新免费福利盘点（哪些功能现在其实不用花钱了） → 互动投票（你明年准备续费哪一家？）。",
+      "gettingStarted": "制作时可按“学生/小白零预算组”、“职场 Office/WPS 办公组”、“程序员/Vibe Coding 组”三类人群分别给出“1 个免费主力 + 最多 1 个付费主力”的清晰抄作业方案。",
+      "platformHeat": "YouTube 3 天内收获 **3.7 万+ 播放**；小红书近期同主题图解笔记持续稳定获赞收藏。",
+      "sources": [
+        {
+          "label": "YouTube 6 大 AI 订阅实测",
+          "url": "https://www.youtube.com/watch?v=kcaeyx5ibpw"
+        },
+        {
+          "label": "小红书四大 AI 图解",
+          "url": "https://www.xiaohongshu.com/search_result/6b292882000000001201c20f?xsec_token=ABGLH9zSReO_gl5IFOmOI4z7fA4r5UUmp9FYArveeILhg=&xsec_source="
+        }
+      ]
+    },
+    {
+      "order": 9,
+      "categoryKey": "tip",
+      "categoryName": "实用 AI 提效技巧",
+      "title": "85 万人围观的网页美学外挂：15 个开源动效库，让 AI 秒变高级交互设计师",
+      "difficulty": "🟡 低门槛配置",
+      "fact": "X 平台连续两条整理“让 AI Agent 秒变专业动效设计师”的开源仓库合集引发全网刷屏，分别斩获 **85.7 万+ 浏览（8,567 点赞）** 与 **31 万+ 浏览（4,256 点赞）**。很多用 Claude Code、Codex 或 Antigravity 做产品落地页的人发现，直接叫 AI “加点炫酷动画”写出来的效果总是卡顿又廉价；而高手做法是把经过大厂与社区验证的 **15 个精选开源动效库/微交互模板清单** 直接丢进 AI 上下文里，让 Agent 按需组合复用，瞬间做出苹果发布会官网级别的滚动视差与丝滑转场。",
+      "audience": "独立开发者 / 建站博主 / AI 前端玩家 / 产品设计师",
+      "painPoint": "网页静态排版勉强能看，一到动态滚动、卡片微交互、数字跳动和页面过渡动画，AI 就开始乱写冗余 CSS 导致掉帧。",
+      "value": "“把开源动效清单喂给 AI，1 分钟把土味网页变成高级官网”，演示视频天然具备极强视觉反差与“求清单/求仓库名”的评论区互动密码。",
+      "titleSuggestions": [
+        "《85 万人疯狂收藏！把这批开源动效库喂给 AI，普通网页一秒变身大厂级高级官网》",
+        "《别让 AI 自己瞎编动画 CSS 了！Vibe Coding 必备的动效仓库清单，照着抄效果炸裂》"
+      ],
+      "hook": "为什么别人用 AI 做出来的产品官网，鼠标一滑各种丝滑动效像收了十万块设计费，而你做的却干巴巴像十年前的表格？秘密全在这份 85 万人围观的开源动效库清单里！",
+      "outline": "前后对比演示（纯文字提示生成的网页 vs 接入开源动效库后） → 精选 3~5 个最常用的交互动效场景拆解（滚动视差、文字揭示、微交互反馈） → 怎么把仓库说明直接喂给 Claude Code/Codex → 评论区领取清单（CTA）。",
+      "gettingStarted": "无需手动啃源码，挑选其中 2~3 个轻量开源动画库（如基于 CSS/GSAP/Motion 的组件仓库），在让 AI 写页面前明确指定“使用某某库的风格规范实现首屏入场与滚动过渡”即可。",
+      "platformHeat": "X 平台两条高赞动效开源合集分别收获 **85.7 万+ 浏览（8,567 赞）** 与 **31 万+ 浏览（4,256 赞）**。",
+      "sources": [
+        {
+          "label": "X 平台 85 万浏览合集",
+          "url": "https://x.com/i/status/2133856551832093171"
+        },
+        {
+          "label": "X 平台 15 个动效库原帖",
+          "url": "https://x.com/i/status/2135405099866522061"
+        }
+      ]
+    },
+    {
+      "order": 10,
+      "categoryKey": "agent",
+      "categoryName": "AI 编程与 Agent 落地",
+      "title": "微软论文 + 开源项目 Freehand 震动开发圈：拆除多余束缚，反超 Claude Code 与 Codex？",
+      "difficulty": "🔴 进阶开发 / 架构思维",
+      "fact": "微软研究团队发布重磅论文《**Freehand: The Bitter Lesson Comes to Agent Harnesses**》并同步开源 **microsoft/FreeHand**，在技术社区迅速掀起巨浪（YouTube 中文深度拆解发布 13 小时即收获 **7,361 次观看**）。论文指出：主流 Agent 运行框架（Harness）替模型做了太多预设——长篇规则规定解题套路、固定超时和阈值强行压缩记忆——这些设计对弱模型是“拐杖”，但对前沿大模型而言却成了限制发挥的“牢笼”。微软打造的极简底座 **Freehand** 只给前沿模型约 **200 词运行说明 + 1 个 Bash 工具 + 自我管理上下文的权力**，结果在 5 项主流基准、3 大模型家族测试中，得分全面高于 Claude Code、Codex、Gemini CLI、OpenCode、Pi 和 DeepSeek Harness，且平均速度更快、花费成本最低！",
+      "audience": "Claude Code / Codex / Antigravity / Cursor 重度用户 / Agent 架构开发者",
+      "painPoint": "大家每天都在花大量精力给 Agent 堆砌几百行 `CLAUDE.md`、装几十个 MCP 和复杂固定工作流，结果经常发现 AI 反而变得束手束脚、遇到意外就卡死还特别费钱。",
+      "value": "微软官方实证为“Agent 极简主义”投下一枚核弹，与近期全网热议的“删除冗余 `AGENTS.md`”形成完美闭环，兼具学术权威性与一线开发者最爱看的“打破迷信”爽感。",
+      "titleSuggestions": [
+        "《微软最新实验震动开发圈！拆掉复杂工作流只留 200 词和 1 个 Bash，居然全面反超 Claude Code 和 Codex？》",
+        "《曾经帮 AI 成长的“拐杖”，正在变成牢笼？拆解微软开源的 Freehand 与 Agent 极简主义革命》"
+      ],
+      "hook": "大家都以为规则写得越细、工具装得越多，你的 Coding Agent 就越强？微软刚发的一篇论文直接把行业拍醒了——把多余束缚全拆了，AI 跑得比 Claude Code 和 Codex 更快、更省、分数还更高！",
+      "outline": "反常识实验结果引入（微软 5 项基准横向吊打主流 CLI） → 深度解读“苦涩的教训”为什么降临到 Agent Harness（弱模型拐杖 vs 强模型牢笼） → Freehand 极简三件套揭秘（200 词 + Bash + 自主上下文管理） → 普通人今天该怎么精简自己的 Agent 配置（CTA）。",
+      "gettingStarted": "开发者可拉取 `microsoft/FreeHand` 仓库配合前沿大模型实测对比；普通高频用户在日常使用 Claude Code 或 Codex 时，也应立即自查是否塞入了过多限制推理路径的死板步骤规则，尽量用“明确目标 + 验收标准”取代“微观步骤指令”。",
+      "platformHeat": "GitHub 微软官方开源项目；arXiv 论文 `2612.02442` 引发行业热议；YouTube 专题解读 13 小时播放 **7,361+**。",
+      "sources": [
+        {
+          "label": "GitHub - microsoft/FreeHand",
+          "url": "https://github.com/microsoft/FreeHand"
+        },
+        {
+          "label": "arXiv 论文原文",
+          "url": "https://arxiv.org/abs/2612.02442"
+        },
+        {
+          "label": "YouTube 中文深度解析",
+          "url": "https://www.youtube.com/watch?v=txzHY9YzSz0"
+        }
+      ]
+    },
+    {
+      "order": 11,
+      "categoryKey": "agent",
+      "categoryName": "AI 编程与 Agent 落地",
+      "title": "Orca 单日暴涨 +3,035 星登顶 GitHub 增速榜首：用自己的订阅在手机/Slack 遥控一队 Agent",
+      "difficulty": "🟡 低门槛配置",
+      "fact": "今日 GitHub Trending **单日星标增速全榜第一**的超级项目 **stablyai/orca**（累计已达 **210,714 Stars**，单日飙升 **+3,035 Stars**），定位为开源、可自带一切的“Agent 舰队控制中心”。它让开发者直接复用自己现有的 **Claude Code、Codex、Grok 或 Agy** 会员订阅，连接本地电脑或远程算力节点，在桌面端、手机端甚至 **Slack、Linear、GitHub** 里直接点名一群 Bot 并行修 Bug、写需求；当任务需要人工拍板时，点一下标签页即可随时接管。同日另一款跨设备控制平面 **pingdotgg/t3code**（累计 11 万星、单日 **+1,051 Stars**）也同步冲上热榜，印证了“桌面开工 + 手机随时批复进度”已成为 Coding Agent 标配工作流。",
+      "audience": "全栈与独立开发者 / 一人公司技术创始人 / 重度 Coding Agent 玩家",
+      "painPoint": "开三四个终端跑 Claude Code 或 Codex 改项目，一离开电脑去吃饭或通勤就彻底失联，进度卡在“等待人工确认”原地空转，且多机多项目切换极其割裂。",
+      "value": "单日 +3,035 星的恐怖开源热度 + “自带现有会员不花冤枉钱” + “Slack/手机随时调度一队 Coding Agent 干活”，完美展示未来工程师像包工头一样随时随地验收 AI 产出的爽感场景。",
+      "titleSuggestions": [
+        "《单日暴涨 3000 星登顶 GitHub！装上开源神器 Orca，我用手机和 Slack 直接遥控一队 Claude Code 写代码》",
+        "《别再坐在电脑前干等 AI 跑代码了！21 万星 Orca + 11 万星 T3 Code 实测：手机随时批复 Agent 进度》"
+      ],
+      "hook": "一夜之间在 GitHub 狂涨 3,000 多颗星！如果你买了 Claude Code 或 Codex 会员却每天只能守在电脑前一个窗口一个窗口等，这个开源项目直接让你掏出手机同时指挥一队 AI 干活！",
+      "outline": "GitHub 日增冠军数据引入 → 痛点演示（离开工位 Agent 就卡住空转） → Orca 核心能力拆解（自带现有订阅、Slack/GitHub 派单、手机一键确认） → 对比 T3 Code 的适用场景与安全提示（CTA）。",
+      "gettingStarted": "项目基于 TypeScript 构建，支持桌面端、移动端与远程运行时，安装后绑定本地已登录的 Claude Code / Codex CLI 环境即可开跑，建议在独立 Git 分支或沙盒环境下授予远程执行权限。",
+      "platformHeat": "GitHub Trending 今日增速第一，单日新增 **+3,035 Stars**（总计 **210,714 Stars**）；同赛道 `pingdotgg/t3code` 单日 **+1,051 Stars**（总计 **110,972 Stars**）。",
+      "sources": [
+        {
+          "label": "GitHub - stablyai/orca",
+          "url": "https://github.com/stablyai/orca"
+        },
+        {
+          "label": "GitHub - pingdotgg/t3code",
+          "url": "https://github.com/pingdotgg/t3code"
+        }
+      ]
+    },
+    {
+      "order": 12,
+      "categoryKey": "agent",
+      "categoryName": "AI 编程与 Agent 落地",
+      "title": "上海推出 OPC（一人公司）专项扶持：每月最高 5,000 元 Token 补贴 + 1 天极速开办",
+      "difficulty": "🟢 零代码小白即用",
+      "fact": "12 月 23 日上海市政府办公厅正式发布《人工智能驱动创新创业生态建设实施意见》，市经信委同步推出配套政策「**沪十条**」，首次在政策层面重磅瞄准依托大模型和 Agent 工具编排完成研发与运营的 **人工智能驱动型初创微型企业（OPC / 一人公司）**。具体措施包括：通过 OPC 社区发放专项“**词元（Token）补贴**”，**每家企业每月最高补贴 5,000 元**；对培育成效显著的社区每年给予 **500 万元** 奖励；支持工位登记注册并把企业开办压缩至 **1 天**，同时整合主流大模型与合规指引。配合当下 X 平台热传的“一个人用 15 个游戏开发 Agent 仓库就是一支游戏工作室”（18 万浏览）等实操案例，AI 原生超级个体正式迎来官方真金白银托底。",
+      "audience": "一人公司创业者 / 独立开发者 / AI 自媒体与自由职业者 / 想低成本创业的技术人",
+      "painPoint": "用 Agent 跑自动化产品或内容矩阵最大的显性成本就是高昂的模型 Token 账单和注册主体门槛，很多个人玩家卡在算力烧钱和单打独斗上。",
+      "value": "“政府直接给一人公司发 Token 补贴、每月最高 5000 元、1 天办完营业执照”，既有强民生与创业政策爆点，又能顺理成章切入“2027 年普通人如何靠 AI 工具链搭起一人公司”的干货科普，极易在朋友圈、小红书和抖音破圈传播。",
+      "titleSuggestions": [
+        "《政府真发 Token 补贴了！上海官宣扶持“一人公司（OPC）”：每月最高补 5000 元算力，1 天搞定开公司》",
+        "《一人公司黄金时代真的来了？从上海 5000 元 Token 补贴看懂普通人的 AI 创业新机会》"
+      ],
+      "hook": "AI 创业最烧钱的 Token 账单，现在居然有地方政府直接替你报销了！上海刚刚官宣针对 AI 一人公司的专项政策：每月最高补 5,000 块 Token，1 天就能用工位注册一家公司！",
+      "outline": "上海「沪十条」核心政策解读（每月最高 5000 元 Token 补贴 + 社区 500 万奖励 + 1 天工位注册） → 为什么官方开始押注 OPC 一人公司（Agent 让 1 个人顶一个团队） → 普通人如何搭好最小 MVP 闭环（参考游戏/工具独立开发实战栈） → 行动号召（关注各区 OPC 社区落地细则）。",
+      "gettingStarted": "位于上海或计划注册 AI 原生微型团队的创业者，可密切关注当地经信委及认定 OPC 社区后续发布的词元补贴申领细则；同时先用成熟 Coding Agent 与自动化工具跑通自己的第一个可盈利 MVP。",
+      "platformHeat": "AIbase 12 月 24 日日报热榜重点关注（排名前二政策热点）；X 平台同期“一人开游戏工作室”15 个 Agent 仓库实操帖收获 **18 万+ 浏览、1,813 点赞**。",
+      "sources": [
+        {
+          "label": "AIbase 上海 OPC 政策报道",
+          "url": "https://www.aibase.com/zh/news/33095"
+        },
+        {
+          "label": "X 一人游戏工作室仓库合集",
+          "url": "https://x.com/i/status/2135318061641281725"
+        }
+      ]
+    }
+  ]
+}
