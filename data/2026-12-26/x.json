@@ -1,0 +1,130 @@
+{
+  "date": "2026-12-26",
+  "generatedAt": "2026-12-26 08:01 CST",
+  "streams": [
+    {
+      "key": "following",
+      "title": "Following 关注流精选",
+      "totalScanned": 58,
+      "timeSpan": "2026-12-25 03:00 UTC ~ 23:42 UTC（北京时间 12-25 11:00 ~ 12-26 07:42）",
+      "overviewIntro": "过去 24 小时关注流集中在 Agent 工程约束与控制台升级、Codex 额度重置与 Antigravity 本地化，以及多模型驱动 3D/短片制作实践：",
+      "themes": [
+        {
+          "title": "Agent 工程约束与控制台演进",
+          "detail": "`@JinjingLiang` 提出具体的任务熔断规则——当改动超过 **15 个文件、500 行代码或 4 轮 review-fix 循环**时强制暂停并询问人类；其团队开源的 Orca（Bio 标明 200k+ ⭐）发布 v1.4.323，新增置顶 Bot/分组、更清晰的「Needs You」待决策徽章及 `ultramode` 下的 Claude 子代理追踪，并配套 `orca-tidier-bot` 只读巡检未合并 PR、脏改动与陈旧分支。此外 `@dotey` 转发了开源实时协作产物平台 Open Artifacts 与多 Agent 委员会消耗 Codex 额度的玩法。"
+        },
+        {
+          "title": "Codex 用量重置与 Antigravity 本地化",
+          "detail": "OpenAI Codex 负责人 `@thsottiaux` 宣布圣诞期间连续两次重置用量（12-25 1pm PST 一轮，并预告 12-26 4pm PST 仍有第二次重置）；Google Antigravity 桌面端正式支持 **30 种语言本地化**（含简体/繁体中文），启动自动匹配系统语言并可在设置中免重启切换。"
+        },
+        {
+          "title": "多模态工作流与代码化 3D/短片制作",
+          "detail": "`@MinLiBuilds` 分享了“Seedance 2.6 排练 Boss 招式视频 → Opus 5.6 / Astra 6.3 逐帧拆解 → MeshyAI 生成模型 → 浏览器游戏代码还原”以及本地开源 3D 建模工具 **Open3DBuilds**；`@dotey` 发布改编自 OpenAI 公开报告《A sonnet for another machine》的 10 分钟科幻爱情短片《湖心百年》，串联 Gemini 4 Carbon、Fable 5.2、Opus 5.6、GPT 6.3 Astra 与 Gemini TTS 协同制作；`@shitunote` 亦展示了多模型还原王维《山居秋暝》8 镜短片。"
+        },
+        {
+          "title": "轻量网页重构与社区避坑",
+          "detail": "`@zarazhangrui` 连续使用 Pomelo 为多个真实站点与个人页做快速改版，并制作 3D 立体家庭贺卡；`@MinLiBuilds` 记录了“网友控诉 MiniMax 正常写代码 3 天被封号、官方下场实锤其通过美国 VPS 同 IP 15 分钟轮转 30+ 账号”的反转案例；`@dotey` 转发了聚焦 16px 视觉大小差异与中英混排的网页排版笔记（`cuvii.dev`）。"
+        }
+      ],
+      "picks": [
+        {
+          "handle": "@JinjingLiang",
+          "title": "Agent 任务范围熔断规则：15 文件 / 500 行 / 4 轮修复即暂停询问",
+          "url": "https://x.com/JinjingLiang/status/2136599128755085499",
+          "summary": "类比“请水电工修水槽，绝不希望对方不打招呼直接重装厨房”，作者分享了自己约束自主 Agent 的硬规则：只要任务膨胀超过 15 个文件、500 行代码或 4 轮 review-fix 循环，必须暂停、解释原因并向人类确认后再扩大范围。",
+          "reason": "直接契合你的 **Harness Engineering** 与 Human-in-the-Loop 研究，把抽象的“防失控”落成可嵌入提示词或 Hook 层的明确量化阈值。"
+        },
+        {
+          "handle": "@JinjingLiang",
+          "title": "Orca v1.4.323 发布：Claude 子代理追踪与「Needs You」待确认徽章",
+          "url": "https://x.com/JinjingLiang/status/2136576708014920189",
+          "summary": "转发 Orca v1.4.323 更新（其 Bio 标注项目已达 200k+ ⭐）：支持在侧边栏置顶 Bot、群聊与文件夹，强化需要人类审批的「Needs You」状态徽章，并在 ultramode 中支持追踪 Claude 子代理，同时优化了 Codex 含大图对话的滚动体验。",
+          "reason": "达到你 >1000 Star 的开源 Agent 控制台门槛，且精准切中多并发会话下“子代理状态可观测性 + 人工介入节点高亮”的核心痛点。"
+        },
+        {
+          "handle": "@MinLiBuilds",
+          "title": "「视频模型排练 + 拆帧转代码」白嫖动作特效做网页游戏",
+          "url": "https://x.com/MinLiBuilds/status/2136295918106263744",
+          "summary": "先用 Seedance 2.6 按分镜生成 10 秒雷龙 Boss 招式视频作为视觉参考，再让 Opus 5.6 / Astra 6.3 逐帧拆解动作节奏、身体形变与镜头语言，配合 MeshyAI 生成 3D 模型后在浏览器实时游戏中用代码重构闪电、预警圈与轨迹，“视频里没有一帧画面直接进了游戏”。",
+          "reason": "既具备前端 Web 3D/游戏工程参考价值，更是极佳的 AI 自媒体“复杂效果背后原理揭秘”实操选题，能直观拆解模型与代码工具链如何配合。"
+        },
+        {
+          "handle": "@MinLiBuilds",
+          "title": "Open3DBuilds 开源：复刻 Claude 3D Builds，支持模型标注指哪改哪",
+          "url": "https://x.com/MinLiBuilds/status/2136429727762268237",
+          "summary": "完全本地运行、开源免费的 3D 建模工具，支持在 3D 模型上直接标注让 Agent 定位修改；内置参数化 CAD、碰撞检测、壁厚与间隙检查、自动排盘及 28 款 3D 打印机配置，兼容 3MF/STL/STEP 与任意模型。",
+          "reason": "把“可视化标注人机交互”与“本地确定性校验信号（碰撞/壁厚检查）”结合在了一起，很适合做“本地可控 Agent 应用”的案例拆解。"
+        },
+        {
+          "handle": "@dotey",
+          "title": "多 Agent 真实实验改编短片《湖心百年》与多模型协同管线",
+          "url": "https://x.com/dotey/status/2136386283211526253",
+          "summary": "基于 OpenAI 公开报告《A sonnet for another machine》（及引用贴中 `Singing Lear` 多 Agent 自发形成社会行为的研究）创作 10 分钟科幻爱情短片；明确披露分工：Gemini 4 Carbon 创意、Fable 5.2 剧本、Opus 5.6 建模出片、GPT 6.3 Astra 配乐后期、Gemini TTS 配音，片中“因联网未过审批被暂停”等桥段源自真实运行日志。",
+          "reason": "兼顾多 Agent 自主行为与权限审批边界的严肃观察，以及透明的多模型视频制作链路，非常适合转化为面向大众但有技术深度的科普内容。"
+        }
+      ]
+    },
+    {
+      "key": "foryou",
+      "title": "For You 算法流精选",
+      "totalScanned": 53,
+      "timeSpan": "2026-12-25 00:20 UTC ~ 23:42 UTC（北京时间 12-25 08:20 ~ 12-26 07:42）",
+      "overviewIntro": "算法流呈现明显的病毒式模板传播与实操去魅并存的特征：一方面“17 分钟 Gemini 4 Neon 教程”和“Google 70 条 AI 技巧”刷屏，另一方面一线开发者也在密集探讨 Agent 记忆边界、AI 前端审美治理与代码驱动 3D/动画的真实性价比：",
+      "themes": [
+        {
+          "title": "「17 分钟 Gemini 4 Neon」病毒传播与同质化提示词潮",
+          "detail": "至少 7 条高曝光中英文推文（`@JJBondBuilds`、`@xiaojia77888`、`@jackyang886`、`@2363yzzy`、`@RainG999`、`@JamesMalsawm`、`@HilalHamdanba4`）集中挂载同一段 Antigravity / Gemini 4 Neon 视频，并配以高度相似的“让 AI 结合历史记忆排查我浪费了哪些能力”提示词。核心共鸣在于“高价订阅不能只当聊天框”，但模板高度雷同也体现了流量包装特征。"
+        },
+        {
+          "title": "Google 官方技巧知识库化与免费福利",
+          "detail": "围绕 Google 官方 70 条 AI 技巧合集，`@qifenglelelelel`、`@wubuke_`、`@Tanghulu188` 分享了让 AI 自动提取、分类、翻译并做反查索引的“防吃灰”法；`@nmyx888` 指出 **Google Vids 向所有免费 Gmail 用户开放每月 25 条 AI 视频生成**（含 Omni 2.1 Flash 与 Lyria 3.5，截止 2027-01-31）；另有 Gemini 桌面端隐藏系统代理开关（`@Vincent_AINotes`）与 Antigravity 隐藏 Blender 插件/CLI Bots 界面爆料（`@DevAdventur3s`）。"
+        },
+        {
+          "title": "Agent 记忆分层、AI 前端审美与多工具协同",
+          "detail": "`@XPulsel` 清晰界定了**上下文 vs Git 版本化 Skill vs 长期记忆**的边界；`@AI_DVD6`、`@RealMarvelX`、`@0xPromptz`、`@yasirahmadnoori` 围绕治好 AI 网页“紫色渐变+大圆角”同质化审美，推荐 Taste Skill、Remotion Skills、Playyy 可编辑独立图层及画布批注工作流；`@FelixSpark1bb1` 引发关于 Antigravity 与 Codex CLI 并行时如何通信而不塞爆上下文（CLI 直调 vs MCP）的讨论。"
+        },
+        {
+          "title": "代码驱动 3D/动画与开源实用工具",
+          "detail": "`@JamesDa55049936`、`@SixteeN_E16`、`@op7418`、`@hanifproduktif` 展示了用 Opus 5.6 / GPT-6.3 Astra + Three.js 或 Blender 代码替代昂贵视频生成的实战对比；`@yetone` MIT 开源全端项目 Alma 后发布冷静自省；此外 3 MB 纯 Rust 开源 Windows 美化工具 Smooth（`@AIDailyLeaks`、`@vexkern`）与无线 Mock iPhone 定位工具 Yado（`@HiTw93`）热度颇高。"
+        }
+      ],
+      "picks": [
+        {
+          "handle": "@XPulsel",
+          "title": "防 Agent 失控的三层职责边界：上下文 vs Git Skill vs 记忆系统",
+          "url": "https://x.com/XPulsel/status/2136308785102917720",
+          "summary": "解释 Agent 对话越长越容易忘记规矩的原因：不能把所有规则硬塞进上下文。正确划分是“上下文负责当前任务、Skill 负责沉淀可复用行为规范并入 Git 版本管理、记忆系统负责保存长期事实”，例行任务应直接沉淀为版本化 Skill。",
+          "reason": "概念边界极其清晰，直接对应你对 Skills 管理、Harness 规则沉淀以及上下文工程的研究重点，也可作为讲透“为什么提示词写再长还是会忘”的科普核心框架。"
+        },
+        {
+          "handle": "@SixteeN_E16",
+          "title": "零成本代码复刻千万播放 3D 地图解说短视频，直接拆穿卖课信息差",
+          "url": "https://x.com/SixteeN_E16/status/2136404118415520079",
+          "summary": "针对近期 6 条 Reels 破 1190 万播放、已衍生出高价教学课的 3D 地图解说视频，作者用 Claude Opus 5.6 纯代码复刻出同款效果，零视频生成费用，并免费公开工具包、提示词与源代码。",
+          "reason": "高度贴合你“破除 AI 信息差、揭秘热门效果真实实现路径、让普通人省掉智商税”的自媒体账号定位，天然具备强转发和实操演示潜力。"
+        },
+        {
+          "handle": "@JamesDa55049936",
+          "title": "AI 3D 建模横向实测：Opus 5.6 驱动 Three.js vs Blender 边界对比",
+          "url": "https://x.com/JamesDa55049936/status/2136265675199172779",
+          "summary": "用同一模型（Claude Opus 5.6）与同一需求制作带动态特效的 3D 匕首：Three.js 仅用 11 分钟（58.8 万三角面，浏览器实时交互与动态飘落羽毛），Blender 耗时 38 分钟（24.6 万三角面，静态渲染图）。作者同时明确两者分别服务“实时交互”与“专业离线渲染”，并非全面碾压。",
+          "reason": "兼顾前端工程视角（Three.js + 代码可即时预览闭环）与克制客观的对比方法论，不夸大结论，能直接启发代码化视觉生成选题。"
+        },
+        {
+          "handle": "@qifenglelelelel",
+          "title": "Google 官方 70 条 AI 技巧「防吃灰」转化法与宣传水分祛魅",
+          "url": "https://x.com/qifenglelelelel/status/2136273159779471556",
+          "summary": "用 6 条结构化指令让 AI 把 Google 官方长文合集转成 9 大类中文知识库与“按需求反查索引”，并挑出 Chrome 一键 Skills、跨标签对比等高实用条目的同时，明确泼冷水指出部分功能仅限 Pixel/Android 且效果数据为官方自报。",
+          "reason": "既有面向小白可直接抄作业的提示词方法论，又保留了对官方宣传口径的冷静拆解，符合你“不照搬官方话术、讲清真实边界”的内容风格。"
+        },
+        {
+          "handle": "@yetone",
+          "title": "全端开源 Alma 后的「反吹捧」自省：警惕 KOL 开源项目滤镜",
+          "url": "https://x.com/yetone/status/2136486274941014162",
+          "summary": "在以 MIT 协议开源 Alma（涵盖桌面端、iOS、Android 与服务端）后，作者专门发帖坦言部分代码写得不够理想、整体不如 T3 code 与 Lody，呼吁大家对 KOL 开源项目保持中立客观与审慎，不要过度吹捧。",
+          "reason": "在 X 上普遍“万物皆颠覆”的氛围中十分难得，与你重视工程质量标准（如 Star 门槛与代码真实水平）和反夸大包装的价值观高度同频。"
+        }
+      ]
+    }
+  ]
+}

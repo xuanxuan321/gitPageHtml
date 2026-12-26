@@ -1,0 +1,343 @@
+{
+  "date": "2026-12-26",
+  "fetchedAt": "2026-12-26 08:01 CST",
+  "platforms": [
+    "AIbase 日报",
+    "36氪",
+    "Product Hunt",
+    "GitHub Trending",
+    "小红书",
+    "抖音",
+    "YouTube",
+    "X (Twitter)"
+  ],
+  "editorialLead": "今天全网 AI 圈呈现两大高爆发趋势——**一边是 Coding Agent 彻底摆脱电脑桌面束缚**（Cognition 正式推出 **Devin iOS 手机端**实现云端编码+语音派活，开源项目 **`dsh-Go`** 同日凭“把 Claude Code / Codex / Antigravity 装进口袋”单日狂揽 **+2,375 Stars**）；**另一边是 AI 从“一次性抽卡/对话”迈向“可编辑结构化交付与长期记忆托管”**（Ideogram 上线 **4.6 Layerize** 一键把海报拆成 20~120 个可改字图层，蚂蚁灵光推“AI 许愿”跨周期主动托管，X 与抖音则全面刷屏“让 AI 自己写 `SKILL.md`”与“多 Agent 共用大脑”）。",
+  "topPick": {
+    "title": "《别再守着电脑等 AI 写代码了！Devin 正式上线手机端，免费开源平替 dsh-Go 同日暴涨 2375 星》",
+    "reason": "12 月 26 日新鲜热乎的头部新闻：闭源标杆 Devin 刚把编程控制台搬上 iPhone/iPad（年化收入已破 14 亿美元），同日 GitHub Trending 增星榜第 1 的开源项目 dsh-Go 正好实现“手机运行+远程遥控 Claude Code / Codex / Antigravity”。天然具备“大厂闭源付费 vs 开源免费平替”的强对比张力，兼具破圈猎奇感与程序员/Vibe Coding 玩家实操价值，今天发片极易出爆款。",
+    "sourceLabel": "AIbase - Devin 发布 iOS 手机端报道",
+    "sourceUrl": "https://www.aibase.com/zh/news/33120"
+  },
+  "items": [
+    {
+      "order": 1,
+      "categoryKey": "feature",
+      "categoryName": "AI 新功能速递",
+      "title": "Devin 正式发布 iOS 原生手机端：关掉 App 云端照样写代码，通勤就能语音派活",
+      "difficulty": "🟡 低门槛配置",
+      "fact": "据 AIbase 12 月 26 日援引 TechCrunch 报道，AI 编程实验室 Cognition 正式将 **Devin** 带到 iPhone 和 iPad（安卓版同步在 Google Play 开启公测）。开发者在手机端发起任务后，实际编码全在云端持续执行，**关掉应用也不会中断**，需要人类拍板时自动发推送通知；应用还内置实时语音对话方便通勤沟通，所有待确认改动与 Pull Request 集中在 `Needs` 栏目一键审阅合并。移动端下载免费，应用内 Pro 与 Max 订阅分别为每月 25.99 美元与 259.99 美元，Cognition 本月透露其年化收入运行率（ARR）已从 9 月近 9 亿美元攀升至超 **14 亿美元**。",
+      "audience": "程序员 / 独立开发者 / Vibe Coding 爱好者 / 科技热点追新用户",
+      "painPoint": "让 AI 跑长任务或改 Bug 时总得守在电脑前盯着终端进度条，出门或通勤期间无法随时派发需求与审查代码合并。",
+      "value": "“手机语音派活 + 云端后台死磕 + 关掉 App 照样交付”，极具画面感与行业范式转移意义，搭配同日 GitHub 爆火的开源平替 `dsh-Go`，能讲出非常扎实的对比故事。",
+      "titleSuggestions": [
+        "《写代码真不用守着电脑了！Devin 正式发布 iPhone 手机端：关掉 App 云端照样写，通勤动嘴就能审 PR》",
+        "《年收破 14 亿美元的 AI 程序员上手机了！实测 Devin iOS 端与免费开源平替，到底谁更香？》"
+      ],
+      "hook": "以后上班挤地铁时动动嘴提个需求，到工位直接点一下手机弹窗合并代码——年入 14 亿美金的 Devin 刚刚正式登陆 iPhone！",
+      "outline": "行业风向切入（AI 编程正从电脑桌面转向移动云端调度） → Devin iOS 三大核心体验拆解（云端不断线、实时语音派活、Needs 集中审 PR） → 价格对比与苹果审核规避逻辑 → 同日开源平替 `dsh-Go` 推荐（CTA）。",
+      "gettingStarted": "苹果 App Store 可免费下载 Devin iOS 客户端，需订阅 Pro（$25.99/月）或 Max（$259.99/月）解锁云端任务配额；预算有限或习惯用 Claude Code / Codex 的玩家可同步关注开源客户端 `dsh-Go`。",
+      "platformHeat": "AIbase 12 月 26 日日报头条重点推荐（关联报道 Cognition 年化营收运行率超 **14 亿美元**）。",
+      "sources": [
+        {
+          "label": "AIbase 深度报道",
+          "url": "https://www.aibase.com/zh/news/33120"
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "categoryKey": "feature",
+      "categoryName": "AI 新功能速递",
+      "title": "Ideogram 上线 4.6 Layerize 智能图层拆解：成品海报一键拆成 20~120 层，文字可双击修改",
+      "difficulty": "🟢 零代码小白即用",
+      "fact": "Ideogram 近日上线 **4.6 Layerize** 智能图层拆解功能，支持将一张已经合并导出的 JPG 或 PNG 海报，逆向拆分为约 **20 个独立透明图层**（复杂插画最高可拆 **120 层**）。拆解后不仅可以直接双击修改海报里的文字内容，拖动或移走前景商品后，AI 还会自动补全被遮挡的背景纹理与光影缺口。官方实测处理 2K 高清广告图平均仅需约 **37 秒**（速度约为 Nano Banana 3 的 3 倍），在多层海报重建盲测中拿到 **4.33 分**最高分，批量出层成功率达 **100%**；按拆出 8 个前景层计算，单张成本约 **0.28 美元**（批量千张比竞品省约 38%）。",
+      "audience": "电商美工 / 跨境运营 / 新媒体设计师 / AI 商业接单博主",
+      "painPoint": "AI 生成的成品海报虽然好看，但导出就是一张死图，只要甲方要求“改个标题字”或“把瓶子往左挪一点”，就得重新抽卡或进 PS 痛苦抠图修背景。",
+      "value": "把“不可控的 AI 抽卡图”直接变成“可二次精修的 PSD 级分层资产”，演示效果极其直观震撼（拖走商品自动补背景、双击直接改字），天然是设计师与电商运营最爱转发收藏的爆款素材。",
+      "titleSuggestions": [
+        "《做海报的再也不用重抽卡了！Ideogram 新功能一键把死图拆成 20 个透明图层，还能直接双击改字》",
+        "《比竞品快 3 倍！实测 Ideogram 4.6 Layerize：拖走商品自动补全光影，PS 抠图时代结束了？》"
+      ],
+      "hook": "一张合并好的 JPG 成品海报，37 秒直接给你逆向拆成 20 多个透明图层——文字能双击改，商品拖走背景自动补！",
+      "outline": "痛点共鸣（AI 生图好看但没法微调改字） → 实测演示 Ideogram 4.6 Layerize（20~120 层拆解 + 移物补全 + 跨境多语种一键换字） → 37 秒耗时与 $0.28/张成本分析 → 免费网页交互画布入口（CTA）。",
+      "gettingStarted": "用户可直接在 Ideogram 网页端免费体验交互画布，上传已有海报 JPG/PNG 即可测试拆层效果；跨境批量改图时可在指令中要求保留商品瓶身标签。",
+      "platformHeat": "AIbase 12 月 26 日日报热门发布；官方盲测评分 **4.33 分**第一、批量出层成功率 **100%**。",
+      "sources": [
+        {
+          "label": "AIbase 功能实测报道",
+          "url": "https://www.aibase.com/zh/news/33119"
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "categoryKey": "feature",
+      "categoryName": "AI 新功能速递",
+      "title": "即梦上线 Seedance 2.6 & 2.6 Flash：480P 低至 0.025 元/秒，剧情实测在抖音爆火",
+      "difficulty": "🟢 零代码小白即用",
+      "fact": "12 月 24 日，字节跳动旗下即梦 AI 正式上线 **Seedance 2.6** 与轻量高速版 **Seedance 2.6 Flash**。其中旗舰版 2.6 重点升级了高动态表现与复杂指令遵循能力，让人物演技、镜头调度与画面叙事更加连贯；轻量版 2.6 Flash 则面向创意试拍与批量制作，**480P 生成成本低至 0.025 元/秒**。同步在抖音引发实测热潮，博主针对“AI 拍剧情写错提示词”推出的 Seedance 2.6 教科书级实测单条即获 **4.3 万+ 点赞**。",
+      "audience": "AI 短剧与漫剧创作者 / 自媒体视频博主 / 广告策划与分镜师",
+      "painPoint": "AI 视频制作试错抽卡成本高、多镜头剧情提示词写了模型不听话，导致人物演技僵硬、动作衔接断裂。",
+      "value": "“2 分半钟才不到 4 块钱的试错价 + 旗舰级剧情演技”，精准踩中年末 AI 漫剧与短视频创作大潮，非常适合做“旗舰版 vs Flash 版实测”或“Seedance 2.6 剧情提示词公式拆解”。",
+      "titleSuggestions": [
+        "《480P 低至 2 分 5 一秒！即梦上线 Seedance 2.6 与 Flash：普通人拍 AI 剧情片的门槛又被踏平了》",
+        "《90% 的人用 AI 拍剧情都写错了词！拆解即梦 Seedance 2.6 爆火背后的运镜与演技提示词模板》"
+      ],
+      "hook": "每秒成本只要 2 分 5 厘钱，还能把人物微表情和复杂运镜演得像电影切片一样丝滑——即梦刚上线的 Seedance 2.6 到底有多能打？",
+      "outline": "新品发布速报（2.6 旗舰 + 2.6 Flash 轻量组合） → 同提示词对比测试（高动态动作 + 多角色剧情交互） → 揭秘 4.3 万赞爆款总结的“AI 拍剧情提示词避坑公式” → 成本核算与上手建议（CTA）。",
+      "gettingStarted": "打开即梦 AI 网页或 App 即可切换 Seedance 2.6 / 2.6 Flash 模型；建议先用低成本 2.6 Flash 跑通分镜草稿与动作测试，定稿后再切 2.6 旗舰版出高清成片。",
+      "platformHeat": "AIbase 12 月 24 日日报头条；抖音实测视频《90% 的人用 AI 拍剧情都写错了词！Seedance 2.6 教科书级实测》收获 **4.3 万点赞**。",
+      "sources": [
+        {
+          "label": "AIbase 日报详情",
+          "url": "https://www.aibase.com/zh/daily/33097"
+        },
+        {
+          "label": "抖音 4.3 万赞实测视频",
+          "url": "https://www.douyin.com/video/7722344442597833579"
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "categoryKey": "tool",
+      "categoryName": "新颖实用 AI 工具",
+      "title": "Comilla：不用麦克风，只靠“动嘴唇”在 Mac 上无声打字（Product Hunt #3）",
+      "difficulty": "🟢 零代码小白即用",
+      "fact": "今日登上 Product Hunt 新榜第 3 名的 Mac 创意效率工具 **Comilla**，主打 **“Type on your Mac by moving your lips, no microphone”**（无需麦克风、不用发出声音，只通过摄像头捕捉嘴唇微动作即可在 Mac 上打字）。它专为想享受语音输入的高效率、但身处图书馆、工位、咖啡厅或深夜卧室等不便出声的真实场景设计。",
+      "audience": "Mac 办公族 / 在校学生 / 自媒体写作者 / 效率工具猎奇爱好者",
+      "painPoint": "语音输入明明比敲键盘快 3 倍，但一进办公室、自习室或晚上家人睡着后就彻底社死用不了，只能老老实实手动打字。",
+      "value": "“无声读唇术打字”概念极其新奇反直觉，短视频前 3 秒只要把镜头对准自己“闭麦只动嘴皮子、屏幕文字唰唰出”，无需任何铺垫就能瞬间留住观众。",
+      "titleSuggestions": [
+        "《不用麦克风、不用出声，光动嘴唇就能在 Mac 上打字？这个海外爆火新工具治好了我的打字社恐》",
+        "《图书馆与工位神器！实测今天冲上热榜的“读唇打字”工具 Comilla，真能替代语音输入吗？》"
+      ],
+      "hook": "工位太安静不好意思用语音输入？今天海外新品榜上有个离谱工具，不需要麦克风，只靠摄像头看你“无声动嘴唇”就能直接打字！",
+      "outline": "社死痛点引入（办公室不敢开麦语音输入） → Comilla 读唇无声打字实测演示 → 准确率、环境光线要求与适用场景边界测评 → 获取方式（CTA）。",
+      "gettingStarted": "通过 Product Hunt 页面访问 Comilla 官网下载 macOS 客户端，授权调用 Mac 摄像头后即可在任意输入框中测试唇语无声输入。",
+      "platformHeat": "Product Hunt 12 月 26 日新品榜单 **Rank #3**。",
+      "sources": [
+        {
+          "label": "Product Hunt - Comilla",
+          "url": "https://www.producthunt.com/products/comilla"
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "categoryKey": "tool",
+      "categoryName": "新颖实用 AI 工具",
+      "title": "Vercel Drives：专为 AI Agent 打造的免沙盒持久化文件存储（Product Hunt 今日榜首）",
+      "difficulty": "🟡 低门槛配置",
+      "fact": "今日（12 月 26 日）空降 Product Hunt 榜单第 1 名的 **Vercel Drives**，定位为 **“Persistent file storage for AI agents without a sandbox”**（无需启动重型沙盒容器，即可为 AI Agent 提供持久化文件存储）。它解决了无状态 Agent 在多轮任务与跨会话运行中，读写产物、保存中间文档与状态文件的底座难题，让开发者像挂载云盘一样轻量地给 Agent 挂上持久文件记忆。",
+      "audience": "AI Agent 开发者 / 全栈工程师 / Vercel 生态用户 / 独立产品构建者",
+      "painPoint": "传统想让 AI Agent 读写文件并跨会话保留状态，往往必须为每个用户起一套高成本、启动慢的容器沙盒，架构笨重且维护复杂。",
+      "value": "Product Hunt 今日冠军 + Vercel 出品，精准踩中当前全网热议的“Agent 持久化记忆与 Harness 基础设施”大趋势，非常适合做技术向解读与工程选型对比。",
+      "titleSuggestions": [
+        "《登顶今天 Product Hunt 第一！Vercel Drives 发布了什么？不用重型沙盒也能给 Agent 挂持久硬盘》",
+        "《AI Agent 终于告别“无状态失忆”！一文看懂 Vercel Drives 如何重塑 Agent 文件存储》"
+      ],
+      "hook": "以前想让 AI Agent 长期读写文件，动不动就要起一整套笨重的沙盒容器——今天拿下海外新品榜第一的 Vercel Drives 直接把沙盒砍掉了！",
+      "outline": "Product Hunt 今日榜首快报 → 为什么 Agent 文件持久化这么难（沙盒成本与状态丢失痛点） → Vercel Drives 免沙盒存储核心优势解析 → 独立开发者接入场景（CTA）。",
+      "gettingStarted": "通过 Product Hunt 跳转 Vercel 官方入口即可了解接入方式，适合已经基于 Vercel AI SDK 或 Serverless 架构部署 Agent 应用的开发者快速集成。",
+      "platformHeat": "Product Hunt 12 月 26 日今日新品榜单 **Rank #1**。",
+      "sources": [
+        {
+          "label": "Product Hunt - Vercel Drives",
+          "url": "https://www.producthunt.com/products/vercel"
+        }
+      ]
+    },
+    {
+      "order": 6,
+      "categoryKey": "tool",
+      "categoryName": "新颖实用 AI 工具",
+      "title": "蚂蚁灵光上线“AI 许愿”：把跨年心愿变成 AI 长期托管计划，主打主动跟进不躺平",
+      "difficulty": "🟢 零代码小白即用",
+      "fact": "12 月 25 日，蚂蚁集团旗下个人智能体 **灵光 App** 正式上线“AI 许愿”活动（持续至 2027 年 1 月 3 日，同步备有 200 万份心愿好礼）。不同于常规对话 AI“问一句答一句”，用户写下新年目标（如转行求职、存钱、学新技能）后，灵光会结合个人经历与现实约束，把口号拆解成**可托管、可推进的每周低成本验证任务**，依托**长期记忆与跨周期任务托管能力**主动跟进进展、根据生活变化动态调整方案。",
+      "audience": "普通大众 / 职场新人 / 年末立 Flag 群体 / 国内 AI 应用尝鲜者",
+      "painPoint": "每年跨年都在朋友圈立了一堆新年 Flag，结果没过两周就彻底遗忘躺平；普通 AI 给的计划又太假大空，发完就沉底。",
+      "value": "精准踩中 12 月底“2027 元旦跨年许愿”的全民情绪节点，国内免魔法直接可用，非常容易做成大众生活向+AI 托管体验的暖心爆款图文或短视频。",
+      "titleSuggestions": [
+        "《别再只发朋友圈立 Flag 了！蚂蚁灵光上线“AI 许愿”：把新年愿望交给个人智能体盯着你落地》",
+        "《从“给答案”到“帮管事”：实测蚂蚁灵光新年托管计划，这次真能告别三分钟热度吗？》"
+      ],
+      "hook": "距离 2027 年只剩几天，往年你立下的新年愿望是不是过完一月就忘了？今年有人直接让 AI 智能体把你的新年心愿“托管”起来！",
+      "outline": "跨年立 Flag 翻车共鸣 → 演示灵光“AI 许愿”实操流程（写心愿 → 结合个人背景拆解周计划 → 长期记忆动态调整） → 探讨个人 Agent 从被动问答向主动管家的转变 → 互动引导（评论区晒你的 2027 心愿）。",
+      "gettingStarted": "将蚂蚁“灵光 App”更新至最新版本，点击首页或对话入口的「许个愿」即可免费体验，2027 年 1 月 3 日前提交还能参与抽奖。",
+      "platformHeat": "AIbase 12 月 26 日日报热门精选第 2 位，叠加跨年时间窗口具备极强社交传播势能。",
+      "sources": [
+        {
+          "label": "AIbase 专题报道",
+          "url": "https://www.aibase.com/zh/news/33110"
+        }
+      ]
+    },
+    {
+      "order": 7,
+      "categoryKey": "tip",
+      "categoryName": "实用 AI 提效技巧",
+      "title": "调教 AI 野路子：让 AI 自己总结磨合历史，一键生成专属 `SKILL.md` 存进 GitHub",
+      "difficulty": "🟢 零代码小白即用",
+      "fact": "12 月 25 日在 X 平台引发大量收藏的实用技巧：很多人花几十轮对话好不容易把 AI 调教顺手，结果聊久了或者新开窗口，AI 又开始犯之前纠正过的错误。最省事的做法是**让 AI 自己给自己写 Skill**——直接在一个聊透了的窗口末尾发一段复盘指令，让 Agent 回顾磨合过程、你反复纠正的雷区与最终认可的标准，**自动区分长期规则和临时要求**，提炼成包含触发条件、执行步骤、禁止事项和验收标准的完整 **`SKILL.md`** 文件并存入 GitHub 版本管理。",
+      "audience": "高频使用 AI 的内容创作者 / 职场打工人 / Claude Code 与 Codex 玩家",
+      "painPoint": "每次新开对话都要重新教一遍“不要用某些词汇”“按我的排版格式来”，过去半年攒下的调教心血全烂在聊天记录里。",
+      "value": "零代码、复制粘贴提示词即用，把“一次性聊天经验”直接沉淀为“可复用的个人数字资产”，完美契合最近全网最火的 `Skills` 玩法。",
+      "titleSuggestions": [
+        "《别再自己手写提示词了！这句指令让 AI 自动复盘你的聊天记录，一键生成专属 Skill》",
+        "《调教 AI 的终极野路子：把你改了半年的工作习惯变成 `SKILL.md`，从此新开窗口零废话！》"
+      ],
+      "hook": "你花了半年和 AI 反复磨合出来的排版习惯和工作规矩，别再让它烂在历史聊天记录里了——今天教你用一句话让 AI 自己把它们写成永久 Skill！",
+      "outline": "共鸣痛点（AI 总是记不住以前纠正过的规则） → 揭秘核心思路（从历史对话逆向提炼 `SKILL.md`） → 逐句拆解可抄作业的复盘提示词（重点：区分长期规则与临时要求） → 存入 GitHub 或本地技能库的后续用法（CTA）。",
+      "gettingStarted": "无需任何代码基础，打开一个你已经调教满意的长对话，让 AI 输出包含“触发条件、执行步骤、禁止事项、验收标准”的 `SKILL.md`，保存后在后续对话或 Coding Agent 中直接挂载调用。",
+      "platformHeat": "X 平台 12 月 25 日发布单日收获 **2.8 万+ 浏览、370 点赞**，高转发收藏比。",
+      "sources": [
+        {
+          "label": "X 实操原帖（含完整提示词）",
+          "url": "https://x.com/i/status/2136351233732657316"
+        }
+      ]
+    },
+    {
+      "order": 8,
+      "categoryKey": "tip",
+      "categoryName": "实用 AI 提效技巧",
+      "title": "10 分钟搭一套跨平台“共用大脑（Agent Brain）”：打通 Claude、Codex 与自媒体 Skills",
+      "difficulty": "🟡 低门槛配置",
+      "fact": "近期抖音与小红书创作者圈同步爆发同一主题：抖音实操视频（**8,473 点赞**）示范如何在 10 分钟内为多个 Agent 搭建一套 **`Agent Brain`（共用大脑）**，实现不同 AI 之间“共脑”，再也不怕封号、换账号或新 Agent 不懂规矩；同时 12 月 24-25 日小红书也密集涌现《用 Codex 做自媒体最值得装的 4 个 skill》《手把手教你搭建自媒体封面设计 skill》等教程，把写作、排版、封面设计全部标准化挂载到统一记忆底座上。",
+      "audience": "自媒体博主 / 多账号 AI 用户 / 超级个体 / Codex 与 Claude 玩家",
+      "painPoint": "账号一多、工具一换，新开的 AI 就像没带脑子的实习生，所有个人风格、项目上下文和常用工具链都得从头配置一遍。",
+      "value": "同时解决“多账号防失忆”与“自媒体内容生产流水线化”两大痛点，小红书图文拆解与抖音口播演示都极易跑出高收藏。",
+      "titleSuggestions": [
+        "《10 分钟给你的 AI 搭一个“共用大脑”！换号、切模型再也不失忆，Claude 和 Codex 都能直接继承》",
+        "《做自媒体最值得装的 4 个 Skill！把人设、记忆和封面设计打通，AI 直接变身全能运营》"
+      ],
+      "hook": "最怕的不是 AI 不够聪明，而是好不容易养熟的号没了、或者换个工具一切清零！教你 10 分钟搭个共用大脑，让所有 Agent 共享同一套记忆！",
+      "outline": "换号/切工具失忆痛点引入 → 拆解 `Agent Brain` 三件套（人设偏好底座 + 项目状态台账 + 自媒体专用 Skills） → 展示封面设计/文案流串联效果 → 领取配置骨架（CTA）。",
+      "gettingStarted": "在本地新建固定目录存放个人风格说明、项目台账与标准化 `Skills`（如封面生成、脚本清洗），在使用 Claude Code、Codex 或桌面 Agent 时统一指向该目录作为上下文入口。",
+      "platformHeat": "抖音原视频 **8,473 点赞**；小红书 12 月 24-25 日连续出现多篇同方向最新教程笔记。",
+      "sources": [
+        {
+          "label": "抖音 Agent Brain 实操视频",
+          "url": "https://www.douyin.com/video/7721651562589932850"
+        },
+        {
+          "label": "小红书自媒体 4 个 Skill 笔记",
+          "url": "https://www.xiaohongshu.com/search_result/6b2e64a7000000000f029759?xsec_token=ABS2r7A9xbJXuryu7Vrjbz2tUPWV2qabP24yOcFQ2_CeA=&xsec_source="
+        },
+        {
+          "label": "小红书封面设计 Skill 教程",
+          "url": "https://www.xiaohongshu.com/search_result/6b2d16d50000000025039b4d?xsec_token=ABvr_dm_N8Zwoyj2_z1LI7eFNioq23Bu9A0MpHkjW6XZ8=&xsec_source="
+        }
+      ]
+    },
+    {
+      "order": 9,
+      "categoryKey": "tip",
+      "categoryName": "实用 AI 提效技巧",
+      "title": "别再盲目换模型了！用“Harness / Loop / Graph 三层框架”诊断你的 AI 卡在哪里",
+      "difficulty": "🟡 低门槛配置",
+      "fact": "12 月 25 日 X 平台一篇 9.3 万+ 浏览的分享（引用 850 万浏览深度长文）点破了无数人用 AI 的误区：Agent 越搭越乱，大家第一反应往往是“模型不够聪明、赶紧换最新旗舰”，但模型本身只是其中一层，真正决定交付上限的是外面的 **Harness（外围约束与工具壳）、Loop（验证重试循环）和 Graph（多步骤任务编排图）**。实操上甚至只需把该三层框架链接丢给 Claude 或 GPT，让它对照你平时用 AI 的习惯，**毫不客气地指出时间浪费在哪一层、最该先补哪一步**。",
+      "audience": "AI 工作流玩家 / 产品经理 / 独立开发者 / 追求高稳定性的 AI 用户",
+      "painPoint": "追着买了一堆顶配模型会员，提示词也改了几十遍，可复杂任务还是经常跑偏、漏步骤、需要人全程盯着擦屁股。",
+      "value": "认知拉满且有“一行直接丢给 AI 自检”的极简实操动作，既能拍成硬核科普视频提升账号专业度，又能让小白立刻拿提示词去诊断自己的用法。",
+      "titleSuggestions": [
+        "《850 万人围观的 Agent 真相：AI 干活总翻车根本不是模型太笨，是你缺了外面这三层！》",
+        "《别再花冤枉钱追新模型了！把这段诊断提示词发给 Claude，直接揪出你工作流最弱的一环》"
+      ],
+      "hook": "很多人搭 Agent 越搭越乱，总以为是模型不够聪明、天天等新版本——其实决定 AI 能不能稳稳把活干完的，根本不是模型本身！",
+      "outline": "常见误区引入（只换模型不改架构） → 通俗图解三层架构（Model 是发动机，Harness/Loop/Graph 才是方向盘、质检员和生产线） → 演示“让 AI 给自己做三层体检”的一句话用法 → 总结自查清单（CTA）。",
+      "gettingStarted": "复制三层架构对照诊断提示词发送给常用大模型，如实描述你目前常用的 AI 工具与失败场景，即可拿到针对性的“最该先补 Harness 还是 Loop”行动建议。",
+      "platformHeat": "X 平台 12 月 25 日二次解读贴单日 **9.3 万+ 浏览**，原英文深度拆解贴累计 **850 万+ 浏览**。",
+      "sources": [
+        {
+          "label": "X 平台中文实战拆解",
+          "url": "https://x.com/i/status/2136283286267625794"
+        },
+        {
+          "label": "X 英文 850 万浏览原帖",
+          "url": "https://x.com/akarixbt/status/2129927765109416007"
+        }
+      ]
+    },
+    {
+      "order": 10,
+      "categoryKey": "agent",
+      "categoryName": "AI 编程与 Agent 落地",
+      "title": "`dsh-Go` 单日暴涨 2,375 星：把 DeepSeek Harness、Claude Code、Codex、Antigravity 装进口袋",
+      "difficulty": "🟡 低门槛配置",
+      "fact": "今日（12 月 26 日）GitHub Trending 榜单第 2 名、单日新增高达 **+2,375 Stars**（全榜日增最高，累计 **77,590 Stars**）的开源社区客户端 **`ccch1mneyyy/dsh-Go`**（搭配今日第 9 名的像素鲸鱼高颜值插件 **`dsh-TUI`**），使用 Dart 打造并支持 **Android、iOS、HarmonyOS、Windows、macOS、Linux** 六大平台。它既能让 Agent 在手机本机直接运行，也能用手机远程遥控电脑上的 DeepSeek Harness、Claude Code、Codex 和 Antigravity。",
+      "audience": "Coding Agent 开发者 / 鸿蒙与移动端用户 / 开源极客 / 远程办公程序员",
+      "painPoint": "想用手机随时查看或遥控家里电脑跑着的 Claude Code / Codex / Antigravity，但传统 SSH 终端在手机小屏上敲命令体验极差，闭源方案如 Devin 移动端又价格高昂。",
+      "value": "单日 +2,375 星的恐怖热度 + 完美支持国内鸿蒙/安卓/iOS + 与今天 Devin 发布 iOS 端形成“开源免费方案 vs 商业闭源订阅”的绝佳呼应。",
+      "titleSuggestions": [
+        "《单日暴涨 2375 星！GitHub 这个开源神器直接把 Claude Code、Codex 和 Antigravity 装进了手机里》",
+        "《Devin 手机端太贵？试试开源爆款 dsh-Go：支持鸿蒙/iOS/安卓，躺床上遥控电脑写代码！》"
+      ],
+      "hook": "今天 Devin 刚发手机版收费 26 美元一个月，GitHub 上一个叫 dsh-Go 的开源项目单日狂涨 2375 星——直接把全套 AI 编程 Agent 装进了你手机口袋！",
+      "outline": "GitHub 今日惊人涨星数据 + 对比 Devin 移动端的背景引入 → `dsh-Go` 核心能力展示（手机本机运行 + 远程控电脑 + 六端全兼容含鸿蒙） → 搭配高颜值 `dsh-TUI` 的桌面端体验 → 开源部署指路（CTA）。",
+      "gettingStarted": "前往 GitHub Releases 页面按设备系统（Android 8+ / iOS 15+ / HarmonyOS 7+ / 桌面端）下载安装并参考官方 User Guide 绑定本地或远端 Agent 环境即可。",
+      "platformHeat": "GitHub Trending 12 月 26 日总榜 **Rank #2**，累计 **77,590 Stars**、3,221 Forks，单日新增 **+2,375 Stars**（全榜日增第一）。",
+      "sources": [
+        {
+          "label": "GitHub - ccch1mneyyy/dsh-Go",
+          "url": "https://github.com/ccch1mneyyy/dsh-Go"
+        },
+        {
+          "label": "GitHub - ccch1mneyyy/dsh-TUI",
+          "url": "https://github.com/ccch1mneyyy/dsh-TUI"
+        }
+      ]
+    },
+    {
+      "order": 11,
+      "categoryKey": "agent",
+      "categoryName": "AI 编程与 Agent 落地",
+      "title": "`reverse-api-engineer` 单日狂揽 1,504 星：逛一遍网站，自动逆向成强类型 API 喂给 Agent",
+      "difficulty": "🔴 进阶开发 / 架构思维",
+      "fact": "今日登榜 GitHub Trending 第 7 名的开源项目 **`kalil0321/reverse-api-engineer`**（累计 **11,490 Stars**，单日暴涨 **+1,504 Stars**），定位是 **“Turn websites into APIs”**。用户只需像平时一样浏览网页（或直接让 Agent 自动浏览），它就能捕获网站底层真实调用的接口，自动逆向生成干净、带完整类型定义的 API 客户端代码，并原生支持接入 **Claude Code、Codex、Cursor 和 OpenCode**。",
+      "audience": "全栈工程师 / 自动化脚本开发者 / 数据采集与 Agent 工具链构建者",
+      "painPoint": "很多网站没有开放官方 API，让 Agent 用无头浏览器点点点又慢、又容易因为网页微调而报错，自己手扒接口抓包调试又极其耗时。",
+      "value": "直接把“繁琐的网页逆向抓包工程”自动化并交付给 Coding Agent，单日 +1,504 星验证了极强的工程刚需，演示“逛一遍网页 → 瞬间生成可调用 SDK”极具极客爽感。",
+      "titleSuggestions": [
+        "《单日狂涨 1500 星！这个开源神器让 Claude Code 逛一遍网页，就自动给你逆向出全套 API》",
+        "《告别脆弱的网页爬虫！Reverse API Engineer 把任意网站秒变强类型接口，Agent 干活快 10 倍》"
+      ],
+      "hook": "想要某个网站的数据却没有官方 API，自己抓包逆向又太折磨？今天 GitHub 狂涨 1500 星的开源工具，让 AI 逛一遍网页直接给你吐出整套强类型 API 客户端！",
+      "outline": "浏览器模拟点击慢且易崩的痛点 → `reverse-api-engineer` 工作原理演示（浏览捕获 → 自动生成 Typed Client） → 接入 Claude Code / Codex / Cursor 的实际提效场景 → 合规边界与开源仓库地址（CTA）。",
+      "gettingStarted": "基于 Python 3.11+ 构建（MIT 协议开源，已发布 PyPI 包），安装后可通过命令行或配合 Claude Code / Cursor 的 Agent 模式针对目标站点生成接口客户端（请遵守目标网站服务条款）。",
+      "platformHeat": "GitHub Trending 12 月 26 日总榜 **Rank #7**，累计 **11,490 Stars**、1,066 Forks，单日新增 **+1,504 Stars**。",
+      "sources": [
+        {
+          "label": "GitHub - kalil0321/reverse-api-engineer",
+          "url": "https://github.com/kalil0321/reverse-api-engineer"
+        }
+      ]
+    },
+    {
+      "order": 12,
+      "categoryKey": "agent",
+      "categoryName": "AI 编程与 Agent 落地",
+      "title": "`Thysrael/Horizon` 登顶 GitHub 今日总榜第 1：用 AI 搭建专属自己的中英双语每日新闻雷达",
+      "difficulty": "🟡 低门槛配置",
+      "fact": "开源项目 **`Thysrael/Horizon`** 今日强势登顶 GitHub Trending 总榜 **Rank #1**（累计 **18,013 Stars**、2,558 Forks，单日新增 **+950 Stars**）。项目口号为 **“Enjoy the News itself. Leave others to Horizon”**，使用 Python 构建（MIT 协议开源），能够帮助个人或团队搭建一套全自动 AI 新闻雷达，每日自动抓取、过滤噪音并生成**中英双语每日简报**。",
+      "audience": "信息焦虑的职场人 / 自媒体选题编辑 / AI 独立开发者 / 开源自部署玩家",
+      "painPoint": "每天早上要刷几十个资讯网站、X、GitHub 和社区找灵感，80% 的时间都浪费在翻噪音和看标题党上。",
+      "value": "“亲手给自己搭一个 AI 每日早报机器人”是自媒体和独立开发圈长盛不衰的实用实战案例，今天登顶 GitHub 总榜第 1 自带天然流量光环，极易引导观众跟着部署。",
+      "titleSuggestions": [
+        "《登顶今日 GitHub 第一！开源项目 Horizon 手把手帮你搭一个 AI 专属新闻雷达，每天自动出中英早报》",
+        "《告别信息焦虑！1.8 万星榜首开源神器 Horizon 实测：只看真正高价值的每日情报》"
+      ],
+      "hook": "每天刷 1 小时手机也看不完行业新闻？今天登顶 GitHub 全球热榜第一的项目，直接用 AI 替你做了一台 24 小时盯盘的中英双语新闻雷达！",
+      "outline": "GitHub 今日总榜第一背景引入 → Horizon 核心工作流拆解（多源抓取 → AI 去噪聚合 → 中英双语简报输出） → 如何改造成自媒体选题库/团队早报系统 → 开源部署要点（CTA）。",
+      "gettingStarted": "MIT 开源，Python 技术栈，前往 GitHub 仓库拉取代码或下载 Release 版本，配置自己的信息源与大模型 API Key 即可跑通每日自动简报。",
+      "platformHeat": "GitHub Trending 12 月 26 日总榜 **Rank #1**，累计 **18,013 Stars**、2,558 Forks，单日新增 **+950 Stars**。",
+      "sources": [
+        {
+          "label": "GitHub - Thysrael/Horizon",
+          "url": "https://github.com/Thysrael/Horizon"
+        }
+      ]
+    }
+  ]
+}

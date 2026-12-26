@@ -1,0 +1,39 @@
+{
+  "date": "2026-12-26",
+  "checkedAt": "2026-12-26 08:03 CST",
+  "filterNote": "仅关注新功能，已过滤 Bug 修复与常规优化增强",
+  "tools": [
+    {
+      "key": "antigravity-2",
+      "name": "Antigravity 2.0",
+      "from": "2.43.1",
+      "to": "2.43.1",
+      "note": "暂无新版本发布（当前最新版本仍为 v2.43.1）。",
+      "features": []
+    },
+    {
+      "key": "antigravity-cli",
+      "name": "Antigravity CLI",
+      "from": "1.6.4",
+      "to": "1.6.4",
+      "note": "暂无新版本发布（当前最新版本仍为 v1.6.4）。",
+      "features": []
+    },
+    {
+      "key": "openai-ecosystem",
+      "name": "OpenAI 生态",
+      "from": "2026-12-23",
+      "to": "2026-12-23",
+      "note": "暂无新版本发布（当前最新更新日期仍为 2026-12-23）。",
+      "features": []
+    },
+    {
+      "key": "claude-code",
+      "name": "Claude Code",
+      "from": "v2.1.358",
+      "to": "v2.1.358",
+      "note": "暂无新版本发布（当前最新版本仍为 v2.1.358）。",
+      "features": []
+    }
+  ]
+}
