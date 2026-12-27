@@ -1,0 +1,339 @@
+{
+  "date": "2026-12-27",
+  "fetchedAt": "2026-12-27 08:01 CST",
+  "platforms": [
+    "AIbase 日报",
+    "36氪",
+    "Product Hunt",
+    "GitHub Trending",
+    "小红书",
+    "抖音",
+    "YouTube",
+    "X (Twitter)"
+  ],
+  "editorialLead": "今天全网 AI 圈呈现两大爆发主线——**一是“把人从监工解放出来”的自主 Agent 工作流大刷屏**（X 平台因 SpaceX 工程师“土豆姐”访谈引爆“睡一觉自动合并 20 个 PR”热潮，Devin 正式上线 iOS 手机端实现云端派活，MiniMax 揭秘 Always-On 管家 Bunny 的四大事件驱动底座，全网疯传用一段元提示词让 AI 自己改造工作流）；**二是“可拆解、可编程、去塑料感”的创作与工程工具落地**（Ideogram 4.6 支持把扁平海报一键拆成 20~120 个可编辑图层，Google Flow Agent 登顶 Product Hunt，智谱开源 7540 亿参数 Loop Transformer 旗舰 GLM-5.4，抖音与小红书同步热议用代码 Skill 组合彻底消除 AI 视频塑料感）。",
+  "topPick": {
+    "title": "《别再当 AI 的人肉监工了！一觉睡醒自动合并 20 个 PR，把这段提示词直接发给你的 AI 改造工作流》",
+    "reason": "12 月 26 日在 X 平台多条中文长帖同步引爆数十万浏览量（单条超 17 万、10 万浏览），精准击中“开了会员却天天守着 AI 截图复制报错、越用越忙”的普遍痛点，且附带可直接复制使用的“元提示词”，零代码小白也能立刻上手，完播率与收藏转发转化率极高。",
+    "sourceLabel": "X 平台高互动实战拆解",
+    "sourceUrl": "https://x.com/i/status/2136732817417507095"
+  },
+  "items": [
+    {
+      "order": 1,
+      "categoryKey": "feature",
+      "categoryName": "AI 新功能速递",
+      "title": "Devin 发布 iOS 手机端：把编码重活留在云端，通勤散步也能语音派活与审代码",
+      "difficulty": "🟡 低门槛配置",
+      "fact": "AI 实验室 Cognition 正式将编程助手 **Devin** 带到 iPhone 与 iPad（安卓版也已在 Google Play 开启公测），开发者在手机上即可通过打字或实时语音发起编码任务、接收推送提醒并在 `Needs` 栏目统一审阅合并 PR。核心执行全程在云端持续推进，关掉手机应用也不会中断，既规避了移动端本地运行的审核限制，也标志着人机协作正式走向“随时随地云端调度”。",
+      "audience": "程序员 / 独立开发者 / 技术创业者 / 科技前沿资讯受众",
+      "painPoint": "以往跑 AI 编程任务必须一直守在电脑前看终端输出，一旦离开工位任务就卡在确认环节。",
+      "value": "“通勤散步用嘴写代码、手机上审批 20 个 PR”极具画面感与传播力，叠加 Cognition 年化收入运行率突破 14 亿美元的商业背书，天然具备爆款话题基因。",
+      "titleSuggestions": [
+        "《写代码不用守着电脑了！Devin 正式上线 iPhone：散步动动嘴，云端 AI 替你跑完代码》",
+        "《年收飙破 14 亿美元的 Devin 杀进手机端！以后程序员上班只需要带一台 iPhone？》"
+      ],
+      "hook": "以后下班不用背着电脑回家改 Bug 了！刚刚上线 iPhone 的 Devin，让你在地铁上用语音就能指挥云端 AI 写代码、审 PR！",
+      "outline": "痛点场景引入（下班路上突发线上需求） → Devin iOS 三大核心能力拆解（云端后台长跑不中断、实时语音对话、Needs 集中审阅合并） → 与传统本地 IDE 的人机分工对比 → 订阅档位说明与评论区互动（CTA）。",
+      "gettingStarted": "App 免费下载，应用内 Pro 与 Max 档位分别为每月 $25.99 与 $259.99（略高于官网定价）；建议将清晰的需求拆解与测试验证交给云端，手机端只负责把关关键节点。",
+      "platformHeat": "AIbase 日报头条榜重点收录，TechCrunch 等多家海外科技媒体同步关注。",
+      "sources": [
+        {
+          "label": "AIbase 报道原文",
+          "url": "https://www.aibase.com/zh/news/33120"
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "categoryKey": "feature",
+      "categoryName": "AI 新功能速递",
+      "title": "Ideogram 4.6 上线 Layerize 智能图层拆解：扁平海报一键拆出 20~120 个可编辑图层",
+      "difficulty": "🟢 零代码小白即用",
+      "fact": "**Ideogram** 正式推出 **4.6 Layerize** 智能图层拆解功能，可将合并好的 JPG 或 PNG 海报逆向拆分为约 **20 个独立透明图层**（复杂插画最高可拆 **120 层**）。该功能不仅支持直接双击修改可编辑文字，还能在移走主体商品后**自动补全被遮挡的背景光影缺口**；处理 2K 高清图平均仅需约 37 秒（速度约为 Nano Banana 3 的 3 倍），按拆出 8 个前景图层计算单张成本约 $0.28，批量千张较竞品节省约 38%。",
+      "audience": "电商美工 / 平面设计师 / 跨境运营 / 小红书图文博主",
+      "painPoint": "传统 AI 生图最大死穴是“只能出整张死图”，改一个字或挪一下产品位置就得整张抽卡重来，或者熬夜抠图修补背景。",
+      "value": "“AI 终于能交出可二次精修的 PSD 级分层素材”是设计圈呼吁已久的刚需突破，前后拖拽图层与背景自动补全的演示视觉冲击力极强。",
+      "titleSuggestions": [
+        "《AI 生图终于不是“死图”了！Ideogram 4.6 一键把海报拆成 120 层，文字随便改、背景自动补》",
+        "《设计师连夜真香！37 秒逆向拆解高清海报图层，跨境换图省钱 38% 到底怎么做到的？》"
+      ],
+      "hook": "还在为 AI 生成的海报改不了一个字而崩溃重抽吗？看好了，现在把一张 PNG 扔进去，37 秒直接给你拆出几十个独立透明图层！",
+      "outline": "展示“AI 出图改不动”的常见惨状 → 实测演示 Ideogram 4.6 Layerize（拆层→双击改字→拖走商品自动补背景） → 与 Nano Banana 3 速度及成本数据对比 → 跨境电商/自媒体套图复用建议（CTA）。",
+      "gettingStarted": "网页端可免费体验交互画布，拆图时可附加指令要求保留商品瓶身标签等细节不被误拆，适合作为出图后的精细化精修环节。",
+      "platformHeat": "AIbase 日报热门榜重点推荐，盲测多层海报重建获 **4.33 分**。",
+      "sources": [
+        {
+          "label": "AIbase 报道原文",
+          "url": "https://www.aibase.com/zh/news/33119"
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "categoryKey": "feature",
+      "categoryName": "AI 新功能速递",
+      "title": "智谱开源 7540 亿参数旗舰 GLM-5.4：首用 Loop Transformer 架构，量化版体积缩减 45.5%",
+      "difficulty": "🔴 进阶开发 / 架构思维",
+      "fact": "智谱正式在 Hugging Face 开放 **GLM-5.4** 模型完整权重（提供 MXFP8 与 BF16 版本，支持本地部署、微调及商用）。该模型拥有 **7540 亿参数**，也是智谱首款采用 **Loop Transformer** 循环架构的旗舰（通过循环复用中间 28 层网络将等效深度从 78 层拉升至 106 层），官方称其能力可对标 2 万亿~3 万亿参数模型；现已接入 SGLang、vLLM，第三方团队 RadixArk 已光速推出 MXFP4-FP8 量化版，在体积缩减 **45.5%** 的同时保留 **98.78%** 的 HumanEval 编程得分。",
+      "audience": "AI 开发者 / 本地部署玩家 / 企业技术选型者 / 国产大模型关注者",
+      "painPoint": "前沿闭源模型调用门槛收紧、API 成本高，而传统超大参数开源模型显存占用过高难以落地。",
+      "value": "“国产 7540 亿参数循环架构开源”恰好与马斯克同期宣布 Grok 4.8 转向 1.8 万亿循环模型形成技术共振，适合深度科普“为什么 Loop Transformer 正在成为下一代算力密码”。",
+      "titleSuggestions": [
+        "《7540 亿参数直接开源可商用！智谱 GLM-5.4 凭什么硬刚 3 万亿大模型？》",
+        "《马斯克 Grok 和智谱都在押注同一招？拆解 Loop Transformer 循环架构到底牛在哪！》"
+      ],
+      "hook": "开源界年底再扔王炸！智谱刚刚把 7540 亿参数的 GLM-5.4 权重全部放出来了，还直接用上了和 Grok 4.8 同款的循环架构！",
+      "outline": "开源重磅新闻引入 → 科普 Loop Transformer（用循环复用来拉深算力） → 实测表现亮点与代价提醒（复杂编程/3D 生成强，但部分场景存在过度思考与 Token 偏高） → 量化部署生态介绍（CTA）。",
+      "gettingStarted": "开发者可直接从 Hugging Face 拉取 MXFP8/BF16 权重或社区 MXFP4-FP8 量化版，通过 vLLM 或 SGLang 推理框架部署；普通用户可通过智谱官方接口体验。",
+      "platformHeat": "AIbase 日报头条榜收录，开源社区 RadixArk 等迅速跟进量化魔改。",
+      "sources": [
+        {
+          "label": "AIbase 报道原文",
+          "url": "https://www.aibase.com/zh/news/33118"
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "categoryKey": "tool",
+      "categoryName": "新颖实用 AI 工具",
+      "title": "Google Flow Agent 登顶 Product Hunt 今日榜首：一句话生成带配音配乐的 60 秒视频",
+      "difficulty": "🟢 零代码小白即用",
+      "fact": "今日（12 月 27 日）空降 Product Hunt 新品榜 **Rank #1** 的 **Google Flow Agent**，核心卖点是 **\"Make a 60-second video with voice and music in one chat\"**。创作者不必再于文案、分镜生图、图生视频、TTS 配音、BGM 配乐五六个软件间来回导素材，只需在单一对话窗口中提出创意，Agent 即可统筹串联起最长 60 秒的完整视听成片。",
+      "audience": "短视频博主 / 广告策划 / 漫剧与故事号创作者 / 一人自媒体",
+      "painPoint": "过去做一条带旁白和 BGM 的 1 分钟 AI 短片要切 5 个工具、对无数次时间轴，工程极其繁琐。",
+      "value": "Product Hunt 日榜冠军自带全球流量背书，且“One Chat 出 60 秒完整有声视频”极具一键成片的直观爽感，非常适合做开箱实测视频。",
+      "titleSuggestions": [
+        "《今天全球榜第一！Google Flow Agent 实测：只在一个对话框里，60 秒直接憋出带配音和配乐的大片？》",
+        "《别再切 5 个软件做 AI 短片了！这个谷歌新智能体把分镜、画面、配音、配乐全包圆了》"
+      ],
+      "hook": "做一条 60 秒带配音配乐的 AI 短片到底需要几个软件？今天冲上全球新品榜第一的 Google Flow Agent 说：一个对话框就够了！",
+      "outline": "Product Hunt 榜首背景 → 一句话生成 60 秒视频完整实测录屏 → 音画同步、台词情感与转场节奏点评 → 与传统分步工作流的优劣势对比（CTA）。",
+      "gettingStarted": "通过 Product Hunt 页面直达体验入口；建议在提示词中一次性明确视频风格（如电影感/动画）、旁白情绪与 BGM 节奏，减少中途返工消耗积分。",
+      "platformHeat": "Product Hunt 今日新品榜单 **Rank #1**。",
+      "sources": [
+        {
+          "label": "Product Hunt - Google Flow Agent",
+          "url": "https://www.producthunt.com/products/google-flow"
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "categoryKey": "tool",
+      "categoryName": "新颖实用 AI 工具",
+      "title": "Thysrael/Horizon：GitHub 今日总榜第一，用 Python 搭专属中英双语 AI 新闻雷达",
+      "difficulty": "🟡 低门槛配置",
+      "fact": "登顶今日 GitHub Trending 总榜 **Rank #1** 的开源项目 **Thysrael/Horizon**（累计 **19,567 Stars**，单日新增 **+1,276 Stars**），定位为“Your own AI-powered news radar”。项目基于 Python 构建，能够按你关注的领域自动聚合全网最新动态并生成**中英文双语每日简报**，帮助个人研究者与内容创作者搭建完全私有可控的信息雷达。",
+      "audience": "AI 博主 / 投研分析师 / 技术极客 / 信息焦虑重度患者",
+      "painPoint": "每天刷几十个信息源耗时巨大，海外一手资讯全英文阅读门槛高，市面上的聚合工具要么收费要么算法推荐满是噪音。",
+      "value": "“自己部署一个 24 小时替你盯全网、还自动出中英双语日报的免费开源神器”，极度契合 AI 博主受众与效率党胃口，收藏转发率极高。",
+      "titleSuggestions": [
+        "《单日暴涨 1200 星登顶 GitHub 第一！用开源神器 Horizon 5 分钟搭一套私人中英 AI 情报雷达》",
+        "《别再漫无目的刷资讯了！这个近 2 万星的开源项目，每天早上自动给你写好双语行业简报》"
+      ],
+      "hook": "为什么顶级博主永远能第一时间拿到一手干货？因为人家早用上今天 GitHub 榜首这个近 2 万星的开源新闻雷达了！",
+      "outline": "展示每天早上一键收到的中英双语简报成片 → 揭秘 Horizon 开源架构与信息源定制逻辑 → 本地/云端一键部署保姆级步骤 → 拓展玩法（接入飞书/邮件定时推送）（CTA）。",
+      "gettingStarted": "Python 环境拉取仓库并填入大模型 API Key 与订阅源配置即可跑通，配合本地定时任务即可实现每日自动出报。",
+      "platformHeat": "GitHub Trending 今日总榜 **Rank #1**，累计 **19,567 Stars**、2,702 Forks，单日暴涨 **+1,276 Stars**。",
+      "sources": [
+        {
+          "label": "GitHub - Thysrael/Horizon",
+          "url": "https://github.com/Thysrael/Horizon"
+        }
+      ]
+    },
+    {
+      "order": 6,
+      "categoryKey": "tool",
+      "categoryName": "新颖实用 AI 工具",
+      "title": "agent-wechat：Rust 协议级开源微信客户端，直接把微信接进 AI Agent 与命令行",
+      "difficulty": "🔴 进阶开发 / 架构思维",
+      "fact": "12 月 26 日在 X 平台引发热议的 Rust 开源项目 **agent-wechat**（仓库已获 **700+ Stars**），基于微信官方 Linux 版在协议层直接与微信通信，彻底绕开了以往 UI 点击、抓取无障碍接口、套 VNC 或 Hook Windows DLL 一升级就失效的脆性方案。项目覆盖私聊、群聊、原图原视频、语音、朋友圈与收藏读取，并通过同一后端同时提供桌面端、`wx` 命令行（直接输出 JSON 与事件流）、HTTP/WebSocket 接口及 **OpenClaw 插件**。",
+      "audience": "Agent 开发者 / OpenClaw 玩家 / 自动化极客 / 微信重度办公族",
+      "painPoint": "国内绝大部分工作沟通和资料沉淀都在微信里，但以前想让 AI 读取群聊纪要或自动处理文件，只能靠极其脆弱且高风控的模拟点击脚本。",
+      "value": "“Rust 原生协议层 + 原生输出 JSON + OpenClaw 插件现成可接”，是中文开发圈极具稀缺性的基础设施级开源项目，话题讨论度与技术含金量极高。",
+      "titleSuggestions": [
+        "《微信终于有给 AI Agent 用的开源客户端了！Rust 协议直连，命令行直接吐 JSON？》",
+        "《告别脆皮模拟点击！开源项目 agent-wechat 曝光：把微信群聊、语音和收藏直接喂给你的 Agent》"
+      ],
+      "hook": "一直想让 AI 帮你总结微信几百条未读群聊、自动归档文件，却怕模拟点击脚本封号失效？看看这个昨天在 X 上爆火的 Rust 开源客户端！",
+      "outline": "直击微信生态难以接入 Agent 的痛点 → 揭秘 agent-wechat 为什么走 Linux 官方协议层更稳 → 演示 `wx` 命令行出 JSON、API Token 分域授权及对接 OpenClaw → 合规与风控边界提醒（CTA）。",
+      "gettingStarted": "支持与官方 Linux 版账号数据就地读写（也可单独起一份），可按范围签发 API Token 降低权限风险，建议先在个人测试场景只读试用（如群聊总结、收藏检索）。",
+      "platformHeat": "X 平台单条推荐帖收获 **42,024+ 浏览、292 点赞**，GitHub 仓库快速突破 **700 Stars**。",
+      "sources": [
+        {
+          "label": "X 原帖详细介绍",
+          "url": "https://x.com/i/status/2136635607677890868"
+        }
+      ]
+    },
+    {
+      "order": 7,
+      "categoryKey": "tip",
+      "categoryName": "实用 AI 提效技巧",
+      "title": "别再自己死啃长教程！用 1 段“元提示词”让 AI 学完大神工作流并反向诊断改造自己",
+      "difficulty": "🟢 零代码小白即用",
+      "fact": "12 月 26 日，X 平台中文 AI 圈因 SpaceX 工程师“土豆姐（@poteto）”56 分钟访谈（一觉醒来 Agent 自动合并 20 个 PR）彻底刷屏。多位高赞博主给出了最聪明也最省力的跟学技巧：**别花一小时死磕视频笔记，直接把视频/长文链接连同一段“工作流诊断元提示词”丢给你常用的 ChatGPT、Claude、Gemini 或 Grok**——让 AI 结合你的历史对话、长期记忆与当前可用工具，反向找出“哪些活本来不用你一直盯着验收”，并挑一个你最近做过的真实任务重新设计出一套包含自动执行、结果验证、错误修复的完整 Skills 工作流。",
+      "audience": "所有 AI 付费会员（ChatGPT/Claude/Gemini/Grok） / 效率焦虑打工人 / 超级个体",
+      "painPoint": "收藏了几十个“Agent 神级教程”却永远看不完、抄不会，每天用 AI 还是得不停截图报错、当人肉调度员，反而越来越忙。",
+      "value": "“用 AI 来升级你和 AI 的协作方式”本身极具四两拨千斤的爽感，且直接给出可复制的“诊断 Prompt”，零代码门槛，极易引爆收藏转发。",
+      "titleSuggestions": [
+        "《别再当 AI 的人肉监工了！一觉睡醒自动合并 20 个 PR，把这段提示词直接发给你的 AI 改造工作流》",
+        "《为什么开了会员却越用越忙？教你一招“让 AI 自己看教程并自我升级”，5 分钟告别反复人工验收》"
+      ],
+      "hook": "同样是睡前给 AI 派活，人家醒来 20 个任务已经自动验收入库，你醒来屏幕上是 20 条“已修复，请手动验证”？别自己啃教程了，把这段话直接甩给你的 AI！",
+      "outline": "强烈反差痛点引入（醒来 20 个 PR 合并 vs 20 条请手动验证） → 拆解“元提示词”4 个核心指令（结合历史对话找人工瓶颈、按收益排序、设计验证与纠错闭环、沉淀成 Skills/自动检查） → 现场演示发送给 Claude/GPT 后的惊艳输出 → 引导评论区自取完整 Prompt（CTA）。",
+      "gettingStarted": "发送提示词时，务必在最后加上一句限制：“不要泛泛总结教程，直接挑我最近做过的一个真实任务，在不换模型不加钱的前提下重设一套可执行流程。”",
+      "platformHeat": "X 平台 12 月 26 日多条同主题帖同步爆火——`@xiaojia77888` 收获 **17.2 万+ 浏览、1,136 点赞**，`@JJBondBuilds` 收获 **10.8 万+ 浏览、1,016 点赞**。",
+      "sources": [
+        {
+          "label": "X 高赞长帖 Prompt 版",
+          "url": "https://x.com/i/status/2136732817417507095"
+        },
+        {
+          "label": "X 实战诊断版",
+          "url": "https://x.com/i/status/2136688463634137198"
+        }
+      ]
+    },
+    {
+      "order": 8,
+      "categoryKey": "tip",
+      "categoryName": "实用 AI 提效技巧",
+      "title": "别再一个模型用到黑！抖音 1.9 万赞爆款都在推的“多 AI 科学分工表”",
+      "difficulty": "🟢 零代码小白即用",
+      "fact": "近期抖音 AI 干货赛道高赞视频揭示了一个反直觉的省钱提效秘诀：**千万别一股脑把所有活都塞给同一个模型或聊天框**。结合大厂 AI 产品运营与日更博主（16.2 万赞清单）及“科学分工”实操方案（1.9 万赞）：长文讨论与深度写作首选 **Claude**，Vibe Coding 与自动化工作流交给 **Claude Code**，高审美生图用 **Gemini Flash / 3.1 Pro**、中文海报设计用 **即梦** 补位，信息抓取提醒交给 **OpenClaw**，轻量数据分析用 **Codex 桌面端**，各司其职既省额度又大幅拔高成品上限。",
+      "audience": "职场办公族 / 自媒体创作者 / 多平台 AI 轻中度用户",
+      "painPoint": "盲目迷信“全能单模型”，用写代码见长的模型硬做中文海报、用聊天模型硬跑长流程抓取，结果效果差还把昂贵的额度全烧干。",
+      "value": "“一张直接抄作业的多工具分工矩阵”天然契合短视频与图文快餐阅读习惯，极具实用对比感，完播和收藏数据表现极为稳定。",
+      "titleSuggestions": [
+        "《别再一股脑全用同一个 AI 了！每天用 AI 超 6 小时的老手，是怎么科学分工省钱又提效的？》",
+        "《2027 年别再交智商税了！8 个 AI 神器各管一摊：写作、生图、写代码、抓情报最强搭配公开》"
+      ],
+      "hook": "同样花一样的钱买 AI 会员，为什么有的人做出来的图高级、代码一遍过，你的却又贵又难用？因为你从没给 AI 做过“岗位分工”！",
+      "outline": "展示“单一 AI 干所有活”的翻车现场 → 公布 6 大高频场景最强工具分工表（写作/编程/审美生图/中文海报/信息抓取/会议纪要） → 国内平替与低成本组合建议 → 引导收藏清单（CTA）。",
+      "gettingStarted": "无需一次性买齐所有付费会员，先根据自己最高频的 2~3 个核心工作流锁定主力模型，其余场景用免费额度或国产强项工具（如即梦、飞书妙记）补位即可。",
+      "platformHeat": "抖音《别再一股脑都用 claude，科学分工》收获 **19,000 点赞**；同向《大厂人 + 自媒体博主宝藏工具清单》累计 **162,000 点赞**。",
+      "sources": [
+        {
+          "label": "抖音科学分工原视频",
+          "url": "https://www.douyin.com/video/7722671355142095971"
+        },
+        {
+          "label": "抖音 8 大工具实战清单",
+          "url": "https://www.douyin.com/video/7629011621527981338"
+        }
+      ]
+    },
+    {
+      "order": 9,
+      "categoryKey": "tip",
+      "categoryName": "实用 AI 提效技巧",
+      "title": "告别 AI 塑料感！做代码动画与 MG 动效“1 个底座 + 1 个进阶 Skill”防冲突配装法",
+      "difficulty": "🟡 低门槛配置",
+      "fact": "12 月 26 日小红书与抖音同步走红一条内容创作高频技巧——**如何用代码与 Skill 组合彻底去掉 AI 视频与动效的“廉价塑料感”**。实操方案梳理出最稳的 7 个 GitHub 高星动画 Skill 与配装口诀：**用 Remotion 或 HyperFrames 打底盘**，搭配 **LottieFiles / lemo-opuscar** 消除刻板 AI 味，再用 **Remocn** 拼组件、**GSAP** 做滚动交互、**Three.js** 直出 60 帧 3D 光影大片；同时强调**“1 个底座 + 1 个进阶 Skill”的防冲突原则**，避免同时挂载过多 Skill 导致 Agent 指令打架。",
+      "audience": "知识科普/AI 博主 / B 站与小红书视频创作者 / Vibe Coding 玩家",
+      "painPoint": "生图/生成式视频模型做出的动画文字容易乱码、镜头塑料感重；而装了一堆动画 Skill 后 AI 反而不知道听谁的导致报错。",
+      "value": "把专业 MG 动效与 3D 包装拆解成“可抄作业的防冲突 Skill 配方”，兼顾技术酷炫感与“去塑料感”的审美痛点。",
+      "titleSuggestions": [
+        "《彻底告别 AI 塑料感！用“1 底座 + 1 进阶 Skill”让桌面编程工具直出 60 帧丝滑 MG 动效》",
+        "《做科普视频不用死磕 AE 了！2026 最强 7 个开源动画 Skill 清单，照着配装绝不冲突》"
+      ],
+      "hook": "同样是用 AI 生成科普动画，为什么别人做出来像苹果发布会，你做出来的却满屏“塑料味”？秘诀就在这套“1+1”防冲突 Skill 配装表！",
+      "outline": "塑料感 AI 视频 vs 代码动效大片视觉对比 → 拆解 7 个核心开源动画 Skill 分工 → 揭秘为什么不要全装（“1 个底座 + 1 个进阶”防冲突原则） → 3 步实操演示与清单领取（CTA）。",
+      "gettingStarted": "在 Claude Code、Codex 或 Antigravity 中切忌一次性把 7 个动画 Skill 全塞进全局规则，按当前视频类型仅启用 1 个核心渲染底座（如 Remotion）+ 1 个风格增强 Skill 效果最稳。",
+      "platformHeat": "抖音《2026年终盘点做动画的7个高星提效Skill》获 **1,315 点赞**；小红书 12 月 26 日新笔记同步跟进热议。",
+      "sources": [
+        {
+          "label": "抖音动画 Skill 配装原视频",
+          "url": "https://www.douyin.com/video/7722700434778901795"
+        },
+        {
+          "label": "小红书去塑料感技巧笔记",
+          "url": "https://www.xiaohongshu.com/search_result/6b2fa67a000000000401a930?xsec_token=ABoLPfuaSclBZ42MsjIpvCJYEjZ_ky-4ThVtJRWSw-kas=&xsec_source="
+        }
+      ]
+    },
+    {
+      "order": 10,
+      "categoryKey": "agent",
+      "categoryName": "AI 编程与 Agent 落地",
+      "title": "“Only One Door + 独立 Verifier + 夜班机制”：6 角色团队如何让 Agent 无人值守自动合并 PR",
+      "difficulty": "🔴 进阶开发 / 架构思维",
+      "fact": "12 月 26 日 X 平台深度拆解了爆火的 **Grok Bot / Claude Code 多 Agent 工程化团队架构**（同步结合 Addy Osmani《怎么让 AI 干大项目》长文指南）。核心哲学是“人不再跟五六个窗口分别聊天传话”，而是只保留 **1 个总管入口（Chief of Staff，核心规矩 `Be the only door`）**，背后由图结构驱动 6 大角色自动流转：**Researcher**（带来源整理 brief）、**Builder**（死规矩 `Never touch main`，只能开分支提 PR）、**Designer**（先探索 3 个方向再落地）、**独立 Verifier**（专门打回低质量产出的质检员），以及负责长任务并配有 **50% / 80% 用量告警**防烧穿额度的 **Night Shift（夜班）**。",
+      "audience": "AI 编程进阶用户 / 独立开发者 / 一人公司技术负责人 / Agent 工作流架构师",
+      "painPoint": "开七八个聊天窗口自己当人肉调度员、AI 直接改坏主分支代码、或者跑夜班任务一觉醒来发现几百美金额度全烧光。",
+      "value": "把抽象的“多智能体协作”落成了 6 条可直接写进项目规范的工程铁律（Only One Door、Never touch main、独立 Verifier、50%/80% 熔断告警），干货密度极高。",
+      "titleSuggestions": [
+        "《别再同时开 8 个 AI 窗口传话了！拆解“Only One Door + 独立质检 + 夜班熔断”顶级 Agent 团队架构》",
+        "《Claude Code 官方工程师都在推的大项目心法：为什么你的 AI 像实习生，别人的像资深团队？》"
+      ],
+      "hook": "同时开七八个 AI 窗口自己来回复制粘贴传话？清醒点！真正能睡一觉自动合并 20 个 PR 的人，只管一个入口！",
+      "outline": "批驳“多窗口人肉调度”伪高效 → 画出 6 角色流转架构图（总管→研究/研发/设计→独立质检→夜班） → 重点强调 3 条保命铁律（Never touch main、独立 Verifier、50%/80% 费用熔断） → 如何用现有 Coding Agent 落地第一版（CTA）。",
+      "gettingStarted": "落地时核心不在于堆砌多少个 Bot 人设，而在于“隔离上下文 + 强制分支 PR 制度 + 独立的验收角色（不让写代码的模型自己给自己打满分）”。",
+      "platformHeat": "X 平台 `@Yeeooc3` 转发 Addy Osmani 长文收获 **10.9 万+ 浏览**，`@szw666888` 6 角色拆解收获 **1.5 万+ 浏览**。",
+      "sources": [
+        {
+          "label": "X 6 角色架构拆解",
+          "url": "https://x.com/i/status/2136808912435479029"
+        },
+        {
+          "label": "X Claude Code 大项目指南",
+          "url": "https://x.com/i/status/2136774019399508251"
+        }
+      ]
+    },
+    {
+      "order": 11,
+      "categoryKey": "agent",
+      "categoryName": "AI 编程与 Agent 落地",
+      "title": "kalil0321/reverse-api-engineer：单日暴涨 1,380 星，把任意网站逆向成强类型 API 客户端",
+      "difficulty": "🟡 低门槛配置",
+      "fact": "今日 GitHub Trending 日增星数最高的新锐项目之一 **kalil0321/reverse-api-engineer**（累计 **12,855 Stars**，单日新增 **+1,380 Stars**），定位极其精准：**将任意网站逆向工程为一个带强类型定义的 API 客户端**，并且原生支持接入 **Claude Code、Codex、Cursor 与 OpenCode**。开发自动化工作流或数据采集工具时，无需再手动抓包调试、手写繁琐接口封装，直接交给 Agent 即可产出工程可用的客户端代码。",
+      "audience": "全栈开发者 / 自动化脚本玩家 / 独立 SaaS 创业者",
+      "painPoint": "很多产品或内部系统没有官方公开 API，每次对接都得开 F12 翻 Network 请求、手拼 Header 与 Cookie、再补 TypeScript/Python 类型定义，枯燥且易错。",
+      "value": "“F12 抓包写接口的时代要结束了？”一句话直击程序员高频痛点，单日 1,380 星的热度证明了极强的社区刚需。",
+      "titleSuggestions": [
+        "《单日暴涨 1380 星！这个开源神器让 Claude Code 和 Cursor 自动把任意网站逆向成 API 客户端》",
+        "《告别 F12 手动抓包写接口！实测 reverse-api-engineer，几分钟生成带类型定义的完整 SDK》"
+      ],
+      "hook": "还在对着浏览器 F12 一个个复制网页请求、手写 API 对接代码？今天 GitHub 涨星最猛的开源项目直接替你把这活全自动化了！",
+      "outline": "F12 手搓接口的痛苦回忆 → 介绍 reverse-api-engineer 核心机制 → 接入 Claude Code / Cursor 实操演示（输入目标站点→生成强类型客户端） → 合规使用范围与避坑提醒（CTA）。",
+      "gettingStarted": "Python 构建，按照仓库说明配置到 Claude Code、Codex 或 Cursor 中即可使用；务必仅用于合法合规的个人效率集成或授权站点调试。",
+      "platformHeat": "GitHub Trending 今日总榜 **Rank #5**，累计 **12,855 Stars**、1,184 Forks，单日暴涨 **+1,380 Stars**（全榜日增最高）。",
+      "sources": [
+        {
+          "label": "GitHub - kalil0321/reverse-api-engineer",
+          "url": "https://github.com/kalil0321/reverse-api-engineer"
+        }
+      ]
+    },
+    {
+      "order": 12,
+      "categoryKey": "agent",
+      "categoryName": "AI 编程与 Agent 落地",
+      "title": "MiniMax 揭秘 Always-On AI 工作管家 Bunny 工程机制：用事件底座解决“人的注意力瓶颈”",
+      "difficulty": "🔴 进阶开发 / 架构思维",
+      "fact": "12 月 24 日，MiniMax 团队公开了其在 `@MiniMax_Code` 内部构建 **Always-On（全天候在线）AI 工作管家 Bunny** 的核心工程架构，在 X 平台引发 **34.5 万+** 围观。作者指出“**模型算力可以无限扩展，但人的注意力不能**”，并给出四大落地机制：**1）Inbox / Outbox 事件驱动常驻底座**；**2）异步软线压缩 + 持久状态层解耦**；**3）协调模型与两步交付验收**；**4）克制的主动性**（只在真正值得打扰人时发声，避免变成消息轰炸机）。",
+      "audience": "Agent 产品经理 / 企业级 AI 研发负责人 / 资深全栈工程师",
+      "painPoint": "很多所谓的“24 小时常驻 AI 管家”一旦接进工作流，要么上下文爆炸断片、要么一点小事就疯狂弹窗打扰人，最终让人关掉通知。",
+      "value": "国产大模型一线工程团队罕见公开的真实生产级 Always-On Agent 架构细节，特别是“克制的主动性”与“两步交付验收”直戳 Agent 产品化最难的痛点。",
+      "titleSuggestions": [
+        "《34 万人围观！MiniMax 罕见公开全天候 AI 管家 Bunny 底层架构：为什么“克制的主动性”才是核心？》",
+        "《算力无限但人的注意力有限！拆解真正能落地的 Always-On Agent 四大工程设计》"
+      ],
+      "hook": "为什么市面上 90% 的“24 小时 AI 管家”用两天就被你静音了？MiniMax 刚刚用 34 万人围观的实战总结，道破了背后的四大工程真相！",
+      "outline": "提出核心矛盾（模型无限扩展 vs 人类注意力有限） → 逐条拆解 Bunny 四大机制（事件驱动 Inbox/Outbox、状态解耦、两步验收、克制打扰） → 对比普通定时脚本的本质差距 → 给独立开发者做 Agent 产品的启示（CTA）。",
+      "gettingStarted": "自建常驻 Agent 时，可借鉴其 `Inbox / Outbox` 异步队列与状态层解耦思路，并务必给通知系统加上优先级阈值与“两步交付验收”卡点。",
+      "platformHeat": "X 平台 `@Shijie_MiniMax` 原帖收获 **345,238+ 浏览、1,776 点赞**，国内技术社区广泛转发探讨。",
+      "sources": [
+        {
+          "label": "X MiniMax 团队原帖",
+          "url": "https://x.com/i/status/2135958034560291222"
+        }
+      ]
+    }
+  ]
+}

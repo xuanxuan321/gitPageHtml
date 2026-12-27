@@ -1,0 +1,130 @@
+{
+  "date": "2026-12-27",
+  "generatedAt": "2026-12-27 08:04 CST",
+  "streams": [
+    {
+      "key": "following",
+      "title": "Following 关注流精选",
+      "totalScanned": 48,
+      "timeSpan": "2026-12-26 00:16 UTC ~ 23:20 UTC（北京时间 12-26 08:16 ~ 12-27 07:20）",
+      "overviewIntro": "今日关注流在节日余温下聚焦于 AI Coding 的可控性工程（Harness 约束与可视化验收）、Google Antigravity 全栈免托管部署，以及多模态与硬件结合的实战探索：",
+      "themes": [
+        {
+          "title": "Claude Code / Codex 工程规范与质量验收",
+          "detail": "Claude Code 团队成员 `@trq212` 分享防止 AI 写出敷衍代码的“设计决策清单”提示词，并指出模型已进化出边执行主任务边做元决策记录的并行能力；`@bcherny` 转发 Addy Osmani 总结的 Claude Code 团队 12 条大项目实战心法；`@dotey` 分享用 Codex + GPT-6.3 Astra 内置浏览器排版发长文的 `publish-x-article` Skill 完整源码，以及用专业排版文+“前后对比图”验收中英文混排的经验；此外 `@thsottiaux` 确认连续多日重置 Codex 额度并上线 `megacook`/`swarm it` 彩蛋。"
+        },
+        {
+          "title": "Antigravity 全栈部署与 AI 建站工具",
+          "detail": "`@antigravity` 与 `@_mohansolo` 宣布全员支持从 Remote Agent 直接部署全栈 Web 应用到 `.cloud.run` 实时域名，原生集成 Google Cloud 托管、Firestore 数据库与账号登录认证，Starter Tier 免费支持最多 10 个在线应用；`@zarazhangrui` 也为其设计驱动建站工具 Pomelo 推出 $30 免费额度与免费域名托管。"
+        },
+        {
+          "title": "多 Agent 看板、CLI 约束与开源硬件",
+          "detail": "`@JinjingLiang` 发现真正耗光 GitHub API 配额的是后台轮询的 AI Agent，于是手写 `gh` 包装器拦截老命令 `gh run watch` 并强制改用新方法 `gh event listen`，同时预告新版 Orca 将强化请求批处理与 ETag 缓存；`@MinLiBuilds` 开源基于 CAD 约束求解提升 3D 打印成功率的 `Open3DBuilds`，并推荐独立 Chrome 窗口运行 Muse 做电商比价；`@wquguru` 在 M5 Mac 与百元级开源 ESP32 脑电板上实测智源研究院 Apache 2.0 开源的 `BrainToken` 通用脑电词表。"
+        },
+        {
+          "title": "3D 渲染、游戏与前端交互生成",
+          "detail": "`@OpenAIDevs` 转发用 GPT-6.3 Astra 编写 C++/Metal 渲染器模拟雨夜 20 秒短片的案例；`@GeminiApp` 转发 Gemini Helium 在 Canvas 中生成的 3D 假日树设计器；`@dotey` 试玩 Astra 6.3 做的动态毛发宠物美容院并转发“提交 B 站小游戏内测、蒸馏群友反馈交给 AI 迭代”的实战技巧；`@MinLiBuilds` 则展示用 Tripo H3.5 与 MeshyAI 资产快速组装圣诞 Q 版机甲对战游戏。"
+        }
+      ],
+      "picks": [
+        {
+          "handle": "@trq212",
+          "title": "防 AI 敷衍的“设计决策清单”提示词与模型非线性能力跃迁",
+          "url": "https://x.com/trq212/status/2136965333894443166",
+          "summary": "Thariq 分享了一段专治 AI 写出凑数代码（Slop）的提示词：要求模型在实现过程中同步记录提示词未明确规定的品味与设计决策，并在结束时连同备选方案一并输出；他对比 6~8 个月前模型还无法兼顾“写代码+记决策”的局限，指出当前模型已具备多任务并行的非线性跃迁。",
+          "reason": "高度契合你的 Harness Engineering 与审查沉淀体系——把模型隐藏的默认假设显性化为可审计的决策列表，既适合用于 Next.js/前端开发的人机协同 Review，也是极好的“防 AI 糊弄”自媒体干货选题。"
+        },
+        {
+          "handle": "@antigravity",
+          "title": "Antigravity Apps 支持 Remote Agent 一键部署全栈应用至 .cloud.run",
+          "url": "https://x.com/antigravity/status/2136872647807922298",
+          "summary": "Google Antigravity 正式打通从云端 Remote Agent 直出线上全栈应用的闭环，自动分配 `.cloud.run` 域名，原生打包 Google Cloud 托管、Firestore 数据库与用户认证，并给出《假日虚拟壁炉》完整上手指南与引导提示词。",
+          "reason": "直接对应你关注的“AI 一句话建站”与低门槛全栈交付方向，既可以做一期零服务器成本上线独立站的实操教程，也能结合你熟悉的 Next.js + Supabase 栈向观众拆解不同技术方案的真实边界。"
+        },
+        {
+          "handle": "@JinjingLiang",
+          "title": "用 `gh` 包装器强制拦截老命令，逼 AI Agent 改用 `gh event listen` 省配额",
+          "url": "https://x.com/JinjingLiang/status/2136717665553297844",
+          "summary": "Orca 作者指出 AI Agent 频繁轮询 CI 状态是耗尽 GitHub API 配额的主因；在拿到 GitHub CLI 新命令 `gh event listen` 后，他直接编写 `gh` Wrapper：一旦 Agent 调用 `gh run watch` 就抛错并提示改用新命令，同时将在下一版 Orca 中增加批量请求与 ETag 缓存。",
+          "reason": "非常地道的 Harness 工程手段——用确定性的 CLI 报错反馈取代软性提示词约束，同时还能顺便跟踪你在关注的开源多 Agent 看板工具 Orca 的底层工程演进。"
+        },
+        {
+          "handle": "@dotey",
+          "title": "Codex + GPT-6.3 Astra 内置浏览器实战：`publish-x-article` Skill 完整源码",
+          "url": "https://x.com/dotey/status/2136658233972457855",
+          "summary": "宝玉实测 Codex 搭配 GPT-6.3 Astra 的内置浏览器（Browser Use）排版发布 X Article 已经非常稳定，并公开了完整的 `publish-x-article` Skill：涵盖 Open Artifacts 解析、SVG 转 2x PNG、富文本分段粘贴、上传断线续写，以及“默认仅存草稿、严禁擅自公开发布”的安全边界。",
+          "reason": "同时踩中 Codex 实战、Skill 工程规范与自媒体排版自动化三大兴趣点，其中针对不可逆操作（公开发布）的确认护栏和长流程断点恢复设计非常值得参考。"
+        },
+        {
+          "handle": "@dotey",
+          "title": "用专业排版指南 + 前后对比图验收驱动 Agent 精修中英文混排",
+          "url": "https://x.com/dotey/status/2136650169361772612",
+          "summary": "宝玉复盘了如何将 Cuvii 的专业字体排版文章（16px 视觉大小差异、中英文混排与行高字距）喂给 Agent 优化 Open Artifacts 样式，关键做法是要求输出“前后对比图”报告作为人类验收依据，并在同会话内举一反三推广到其他页面；他同时指出低频需求无需写成 Skill，直接传参考 URL 即可。",
+          "reason": "把前端审美专业度、可视化验收信号以及“何时该沉淀为 Skill、何时只需临时给参考”的方法边界讲得非常透彻，适合直接复用在项目 UI 打磨与自媒体内容表达中。"
+        }
+      ]
+    },
+    {
+      "key": "foryou",
+      "title": "For You 算法流精选",
+      "totalScanned": 52,
+      "timeSpan": "2026-12-26 00:25 UTC ~ 23:30 UTC（北京时间 12-26 08:25 ~ 12-27 07:30）",
+      "overviewIntro": "算法流呈现出浓厚的中文开发者一线踩坑与反内耗氛围，核心围绕“给 Agent 规则做减法、工具隐蔽风控/安全漏洞排查、官方开放新 CLI 生态，以及纯代码跨媒介生成”展开：",
+      "themes": [
+        {
+          "title": "Harness 减法、自检闭环与多 Agent 编排踩坑",
+          "detail": "`@HiTw93` 提出每隔几个月应删除 20%~30% 过时 Agent 规则与 Skill 的 6 步指南；`@RachelRifx` 围绕 Addy Osmani 公开的 12 条心法给出 1 分钟让 Claude Code 体检当前项目与 `CLAUDE.md` 的提示词；`@Tao100086` 翻译 Anthropic 研究员 Alex Albert 的长程高标准自检提示词；`@lannieFaFa` 与 `@JamesDa55049936` 探讨让 Agent 自动验收与回滚的闭环；`@I_am_oil_oil` 曝光 Orca 协调者 Bot 把局部吐槽写入记忆并在派单时覆盖 `SKILL.md` 的坑；`@PMbackttfuture` 自制了 Orca 灵动岛进度插件。"
+        },
+        {
+          "title": "浏览器机制、原生 CLI 生态与安全风控预警",
+          "detail": "`@fly3nn` 拆解 ego 浏览器 `ego://flags/#ego-site-plugins` 站点插件机制与本地 Agent 侧边栏直连；`@QQTeng` 实测小红书免邀请码开放官方 `minitool` / `redapp` CLI 挂载可付费 H5 小工具；`@Ronny_MiniMax` 预告 MiniMax Code 即将上线对标 SkyDive 的 Real-Time Browser Use；安全方面，`@tutuMochi` 转发 Claude 桌面端 `Umber Finch` 上报 176 项字段（含 7890 端口标记）的逆向结果及开源反检测框架 `LiteLoaderCC`，`@MagNornsX` 警告 Tailscale 默认全通 ACL 可能导致云端 Agent 失陷后打穿家用 NAS。"
+        },
+        {
+          "title": "云端免费部署与跨境基建动向",
+          "detail": "`@hodu382759`、`@imrsinghh`、`@ckbrox13` 集中解读 Google AI Pro/Ultra 用户在 Antigravity Apps 无需绑卡即可免费部署 10 个 `.cloud.run` 全栈应用；`@Web3YinYang` 提示 OpenAI `Codex for Open Source` 扩招至 10000 名额并批量审批半年 ChatGPT Pro；`@Jamesmv49` 提醒 Wise 已悄悄将中国大陆移出个人美元账户限制名单（支持 ACH 与 Stripe 收款）。"
+        },
+        {
+          "title": "纯代码 3D/动画炫技与视频自媒体实战",
+          "detail": "`@cfenghub` 开源纯 Three.js + GLSL + Python 四视图代码捏二次元角色的完整 Skill；`@SnooptyX`、`@mark_k`、`@devin_1025` 与 `@Densitylucky` 展示 Opus 5.6 与 Astra 6.3 在纯代码动画和 WebGPU 3D 游戏上的效果；`@qihang_zeng6688` 拆解主播 xQc 现编分镜中“留白一秒”的节奏感为何比堆辞藻更关键；`@Shin2Das` 分享日本 YouTuber 用 7 个 Agent 全自动日更月入 18 万美元的流水线。"
+        }
+      ],
+      "picks": [
+        {
+          "handle": "@HiTw93",
+          "title": "Harness 减法原则：定期裁剪 20%~30% 过时 Agent 规则与 Skill 的 6 步指南",
+          "url": "https://x.com/HiTw93/status/2136827637171732903",
+          "summary": "作者指出随着基础模型进化，旧版分步 workaround 与冗余护栏不仅无益，反而会束缚新模型发挥。推文提供了一套可直接执行的 6 步裁剪提示词：区分“模型自带默认常识”与“模型猜不到的个人偏好/踩坑约束”、按 Global/Skill/Hook/Script 正确分层、用独立新会话加暗号核验约束未丢失，并设置上下文体积上限脚本防止膨胀。",
+          "reason": "与你在做的 Harness Engineering 和 `CLAUDE.md` 治理高度契合，其中“用 Hook 替代提示词”和“用独立 Agent + 暗号做负向对照验证”是非常稀缺的一线工程实践。"
+        },
+        {
+          "handle": "@fly3nn",
+          "title": "ego-browser 开启站点插件：确定性脚本提数据 + 本地 Agent CLI 侧边栏",
+          "url": "https://x.com/fly3nn/status/2136686559151923585",
+          "summary": "实测 ego 浏览器（0.6.6.28+）启用 `chrome://flags/#ego-site-plugins` 后，访问 YouTube、Reddit、LinkedIn、Google Maps 时 CLI 会主动暴露 `page.runPlugin()`，3 秒即可拿回结构化 JSON，无需 Agent 自己翻页抠 DOM；结合引用贴的本地 Agent 侧边栏，本机 Claude Code/Codex 可直接复用登录态与本地 Skills/MCP。",
+          "reason": "精准践行“确定性网页操作交给代码，推理判断留给 Agent”的架构边界原则，既能直接提升你日常调研与抓取工作流的 Token 效率，也很适合作为一期对比普通 AI 浏览器插件的科普题材。"
+        },
+        {
+          "handle": "@I_am_oil_oil",
+          "title": "多 Agent 编排踩坑：Orca 协调者 Bot“添油加醋”覆盖 `SKILL.md` 的解法",
+          "url": "https://x.com/I_am_oil_oil/status/2136730646139842960",
+          "summary": "用户复盘在 Orca 中用 Gemini 4 Neon 作为协调者 Bot 派发任务给 Worker 时的真实故障：协调者常把随口一句参考或局部吐槽写进 Memory 并在派单 Spec 里放大，而 Spec 优先级高于工作区 `SKILL.md`，导致 Worker 绕开既定规范。作者通过限制 Bot 仅原样转达指令+Skill 路径、清空重叠记忆并挂定时巡检 Bot 解决了该问题。",
+          "reason": "真实揭露了当前多 Agent 看板在“上下文污染”与“指令层级冲突”上的工程短板，直接为你评估 AI 编程智能体控制台工具的可靠性提供重要参考。"
+        },
+        {
+          "handle": "@RachelRifx",
+          "title": "Addy Osmani 12 条心法落地：1 分钟让 Claude Code 给项目做工程体检",
+          "url": "https://x.com/RachelRifx/status/2136821613567868950",
+          "summary": "针对 Anthropic 工程师 Addy Osmani 公开的 Claude Code 团队大项目实践长文，博主给出了可直接复制的体检提示词：让 Claude Code 结合当前代码库、测试脚本与 `CLAUDE.md`，先挑出 3 个最立竿见影的改造点（如自验证 Skill、Stop Hook 自动跑测试、autoMode 安全边界）与冗余规则，列清单经确认后再动手。",
+          "reason": "直击你高频使用的 Claude Code 核心机制（Hooks、权限模式、`CLAUDE.md` 与自动化验证信号），既能立刻在你的 Next.js + Supabase 项目中试跑验证，也能轻松转化为面向开发者的实操教程。"
+        },
+        {
+          "handle": "@QQTeng",
+          "title": "小红书官方 Agent CLI（`minitool` / `redapp`）开放：个人号零门槛挂付费 H5 小工具",
+          "url": "https://x.com/QQTeng/status/2136726584463900892",
+          "summary": "小红书已面向个人号免邀请码开放官方小工具 Agent CLI（`@skillbuilder/minitool-cli`），配合官方 Skill 可让 AI 自动完成离线 H5 工具开发、打包上传、生成预览二维码真机试玩及送审，直接挂载在笔记底部，容器内置免费大模型与云存储，并支持设置付费与赞赏变现。",
+          "reason": "同时打通了“AI 一句话做应用”与“自媒体实战教程/变现闭环”，普通小白也能照着提示词跑通并直接在小红书笔记里交付可交互作品，非常适合你做一期实测与信息差拆解内容。"
+        }
+      ]
+    }
+  ]
+}
