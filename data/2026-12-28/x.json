@@ -1,0 +1,122 @@
+{
+  "date": "2026-12-28",
+  "generatedAt": "2026-12-28 08:02 CST",
+  "streams": [
+    {
+      "key": "following",
+      "title": "Following 关注流精选",
+      "totalScanned": 30,
+      "timeSpan": "2026-12-27 00:26 UTC ~ 21:36 UTC（北京时间 12-27 08:26 ~ 12-28 05:36）",
+      "overviewIntro": "过去 24 小时关注流聚焦于 AI 编程工程防线（Shift Left / CI 护栏）、Google Antigravity 云端部署与 CLI Swarm 价值边界，以及端侧长上下文推理优化和 AI 视频实战技巧：",
+      "themes": [
+        {
+          "title": "Harness Engineering 与检查左移（Shift Left）",
+          "detail": "@dotey 系统拆解了将 Agent 验证环节前置的“Shift Left”工程思路，给出“修复问题 → 补自动检查 → 临时还原验证报错”的三步烟雾报警器提示词；@bcherny 分享了针对大型存量代码库，把历史 Bug 与回归问题自动沉淀为类型/Lint CI 护栏的提示词；@poteto 则针对“PR 数量梗”指出，长期胜负取决于在不妥协质量前提下的持续交付加速度。"
+        },
+        {
+          "title": "Google Antigravity 云端部署与 Agent 控制台演进",
+          "detail": "@dotey 介绍 Antigravity 远程 Agent 支持在对话中直接发布网页应用到 Cloud Run（Pro/Ultra 最多 10 个免费在线名额，与 AI Studio 共享，删除时需一并清理 `.cloud.run` 域名绑定）；@_mohansolo 向 F500 企业发出灵魂拷问，对比企业级 AI Agent 采购产品与“在 VM 里直接用 AGY CLI 跑 Agent Swarm”的真实差距；@JinjingLiang 预告 Orca 工作台即将支持 `+` 号直接新建轻量 Thread，按需再转为 Workspace 或 Bot Chat。"
+        },
+        {
+          "title": "端侧 KV Cache 架构与多模态创作流",
+          "detail": "@MinLiBuilds 本地复现并验证了 LastKV 论文架构，同时警示“彻底解决”等过度宣传措辞，并介绍 MIT 开源的 HorizonKV（冷 KV 量化 INT8 存 SSD 按需召回，Mac 跑 Qwen4-35B-A3B 百万上下文全注意力 GPU KV Cache 缩小约 494 倍、解码提速 2.28 倍达 83 tok/s）；内容创作侧，@MinLiBuilds 拆解了“九宫格解锁 Kling 多参考图 45 秒不漂移”、GPT Image 2.6 首尾帧合成 GIF 与视频模型设计游戏 Boss 招式，@zarazhangrui 则发布了 8 分钟从零搭建个人作品集网站的保姆级教程。"
+        }
+      ],
+      "picks": [
+        {
+          "handle": "@dotey",
+          "title": "Agent 纠错“左移（Shift Left）”与烟雾报警器验证法",
+          "url": "https://x.com/dotey/status/2137109582929449404",
+          "summary": "系统翻译并拆解了 Addy Osmani 提出的 Agent“Shift Left”实践：每次纠正 Agent 错误时，要求它做到三步——改好当前错误、补上一道前置自动化检查（技术方案审查/Lint/自动化测试/Computer Use）、并临时去掉刚才的修复确认检查真的会报错，避免“从不报错的假检查”。",
+          "reason": "与你的 Harness Engineering、自动化验证信号及 Compound Engineering（计划→执行→审查→沉淀）完全同频，那段三步验证提示词可直接纳管进工作流，也极适合写成科普干货。"
+        },
+        {
+          "handle": "@bcherny",
+          "title": "大型存量代码库的 CI 防线自动沉淀提示词",
+          "url": "https://x.com/bcherny/status/2136982002243101156",
+          "summary": "Claude Code 核心作者 Boris Cherny 分享了一条适用于大型存量（brownfield）代码库的实用提示词：让 Agent 回溯所有历史 Bug 和回归问题，并补全原本可以拦住它们的 CI 检查，优先采用类型约束和 Lint 规则等轻量确定性方案。",
+          "reason": "将历史踩坑转化为 TypeScript 类型与 Lint 确定性护栏，兼顾低 Token 成本与高可靠性，非常契合你的 Next.js/TS 工程实践与 Claude Code 工作流沉淀。"
+        },
+        {
+          "handle": "@dotey",
+          "title": "Google Antigravity 一句话免费云端部署网页应用",
+          "url": "https://x.com/dotey/status/2137059469611630721",
+          "summary": "Google Antigravity 开放远程 Agent 直接发布网页应用的能力，开发完成后在对话中说一声“发布”即可获得可分享网址；Pro/Ultra 订阅提供最多 10 个同时在线免费托管名额，且与 AI Studio 共享配额（需注意删应用时同步让其解绑 `.cloud.run` 网址）。",
+          "reason": "紧扣你最受关注的“AI 一句话做网站并真正上线”赛道，不仅可做低门槛小白实操视频，还能顺带讲清楚名额共享与域名残留清理等真实边界。"
+        },
+        {
+          "handle": "@_mohansolo",
+          "title": "拷问企业级 AI Agent 产品 vs VM 里的 CLI Swarm",
+          "url": "https://x.com/_mohansolo/status/2137301538158874675",
+          "summary": "Antigravity 团队成员直接向《财富》500 强从业者发问：企业花钱采购的各类 AI Agent 编程产品，相比直接在虚拟机里用 AGY CLI 调度一群 Agent（Swarm）干活，到底强在哪里？",
+          "reason": "直击“套壳控制台包装 vs 底层 CLI 编排能力”的本质边界，非常契合你对 Agent 编排架构与高标准工具选型的批判性视角。"
+        },
+        {
+          "handle": "@MinLiBuilds",
+          "title": "九宫格解锁 Kling 多参考图模式，45 秒直出不漂移",
+          "url": "https://x.com/MinLiBuilds/status/2137121659840819313",
+          "summary": "点评并转述创作者 @XinWEN2001 的爆款 AI 动画工作流：通过一张九宫格参考图巧妙解锁 Kling 的多参考图控制能力，实现长达 45 秒的视频直出且角色/画风稳定不漂移，并附从创意到生图再到视频提示词的全流程。",
+          "reason": "高度适配你的 AI 自媒体“过程揭秘+小白可复现”方向，能直观拆解看似惊艳的 45 秒 AI 动画背后其实靠九宫格参考图技巧控场。"
+        }
+      ]
+    },
+    {
+      "key": "foryou",
+      "title": "For You 算法流精选",
+      "totalScanned": 46,
+      "timeSpan": "2026-12-27 00:19 UTC ~ 21:43 UTC（北京时间 12-27 08:19 ~ 12-28 05:43）",
+      "overviewIntro": "算法流呈现出“底层环境深度拆解与避坑”和“Agent 确定性工作流工具链”双主线，大量一线实测直指包装话术背后的真实技术细节：",
+      "themes": [
+        {
+          "title": "Claude 与本地开发环境的安全起底与避坑",
+          "detail": "@WildVariable01 曝光 Claude Desktop 内置 Umber Finch 设备检查模块（Windows 离线测试执行 153 次查询、采集 136 个字段，涵盖 Clash/Sing-box 代理特征、VM/云环境与 CLI Git/网关信息）；@studio_yebisu 解析 28 万阅读爆款“Mac 并行跑 Claude Code/Codex 9 项优化”，并重点纠偏原帖缩减日志保留期会导致 `/rewind` 备份失效的隐蔽坑；@kaigooddev 实测警告 Tailscale 默认 ACL 允许云端 AI 服务器反向访问家中 Mac/NAS 全端口及 Subnet Router 暴露内网设备的风险。"
+        },
+        {
+          "title": "Agent 基础设施、确定性浏览器与云端全栈闭环",
+          "detail": "@xfunbox 实测 GitHub 4.3 万星开源 AI 浏览器 Lightpanda（933 页仅 4.81s / 123MB 内存，直出 Markdown 省 Token，支持 MCP/Playwright 与零 Token 复跑脚本 PandaScript）；@xiangxiang103 拆解 Antigravity Apps 云端一键部署日志，发现 Agent 上线前自派只读子代理审 `firestore.rules` 到满分、打包时主动剥离开发依赖压缩体量；@Yeeooc3 梳理 @poteto 的多 Agent“AI 软件工厂”自动化交付闭环；@Miduowa 整理了 Playwright MCP、Parallel MCP 等 10 个 Muse 扩展工具。"
+        },
+        {
+          "title": "视觉自检工作流、AI 视频项目库与硬件外设",
+          "detail": "@Jackmudr 对比 Opus 5.6 在同一场景下因“渲染→截图自审→改代码重渲”闭环带来的画质天壤之别；@SleepyFishi 汇总 GPT-6.3 Astra + Codex 制作商业宣传片的 18 个 GitHub 开源项目（Remotion、Three.js、Blender MCP 等）；@iskunzhenbai 开源无依赖视频逆向拆解 Skill；@FinanceYF5 分享 Aravind Srinivas 团队用 Astra 6.3 + Opus 5.6 手写 C++/CUDA 光追器实现微距物理模拟；@linyi64965449 用 12 美元 ESP32-C3 制作了可同步 Agent 进度与确认提醒的电子钥匙扣。"
+        }
+      ],
+      "picks": [
+        {
+          "handle": "@WildVariable01",
+          "title": "Claude Desktop“Umber Finch”136 项指纹与 CLI 遥测大起底",
+          "url": "https://x.com/WildVariable01/status/2137028909870858703",
+          "summary": "披露 Claude Desktop Windows 离线测试中内置模块 Umber Finch 执行了 153 次系统查询、生成 136 个字段的详细清单（涵盖硬件标识、Clash/Sing-box 代理特征、VM/云主机特征、键鼠行为及 Claude Code CLI 采集的 Git 仓库哈希、自定义域名与网关类型等），并附开源项目链接。",
+          "reason": "直接关乎你深入研究的 Claude Code 内部机制、权限边界与国内网络/代理部署风险，同时也是极高话题度的自媒体技术揭秘素材。"
+        },
+        {
+          "handle": "@xiangxiang103",
+          "title": "Antigravity 云端部署实测与两处超预期工程日志",
+          "url": "https://x.com/xiangxiang103/status/2137033327345537247",
+          "summary": "实测 Antigravity Remote 模式一句话上线带实时数据库的网页应用，翻阅部署日志发现两个关键工程细节：上线前自派只读子代理审查 `firestore.rules` 到 5/5 满分并加事务与 IP 限流；打包检测到 `node_modules` 超 250MiB 红线后自动剥离开发依赖压到 78MB。同时明确了免绑卡 10 个名额需“未开过付费结算且在支持地区”的门槛。",
+          "reason": "其中“子代理审查数据库权限规则”与你的 Supabase RLS 审查思路高度相通，且有现成案例与门槛说明，非常方便直接拆解成“一句话建站+安全自检”教程。"
+        },
+        {
+          "handle": "@xfunbox",
+          "title": "Lightpanda（4.3 万星）AI 专用浏览器与 PandaScript 零 Token 复用",
+          "url": "https://x.com/xfunbox/status/2137125837744881817",
+          "summary": "实测开源无头浏览器 Lightpanda（GitHub 4.3 万星）：跑 933 个页面耗时 4.81 秒、内存 123MB（对比 Chrome 46.7 秒、2GB），支持网页直转 Markdown、MCP 与 Playwright；最亮眼的是 PandaScript——将成功抓取操作固化为脚本，下次零 Token 执行，仅在变化时唤醒 AI。",
+          "reason": "既满足你 >1000 Star 的质量门槛，又精准踩中“用确定性脚本替代重复烧 Token 推理”的 Harness Engineering 核心原则，还能直接用于你自己的自媒体每日巡检。"
+        },
+        {
+          "handle": "@studio_yebisu",
+          "title": "Mac 并行跑 Claude Code/Codex 9 项优化与 `/rewind` 删库避坑",
+          "url": "https://x.com/studio_yebisu/status/2137205964571095294",
+          "summary": "拆解 28 万阅读英文爆款“Mac AI 开发环境 9 项设置”（Spotlight 排除 `~/.claude` / `~/.codex`、仓库移出 iCloud 防 Git 损坏、守住 SSD 60~80GB Swap 红线等），并专门纠偏原帖危险命令：把 `cleanupPeriodDays` 从 30 天改到 7 天会连带删掉 `/rewind` 回滚备份，盲删 `/tmp` 会误伤长任务，推荐先用只读体检提示词排查。",
+          "reason": "你长期在 macOS 上用 Git Worktree 并行跑多个 Claude Code 会话，这篇不仅直接护航本机性能，其“对爆款教程进行事实核查与避坑纠偏”的思路也完全符合你的内容风格。"
+        },
+        {
+          "handle": "@Jackmudr",
+          "title": "同一模型天壤之别揭秘：AI 视觉自检闭环 vs 空洞提示词",
+          "url": "https://x.com/Jackmudr/status/2137002525484028022",
+          "summary": "对比同样使用 Opus 5.6 + Blender 做出的塑料感与 3A 级城市画面，揭穿“一句参考某大作画质”的无效幻想——核心差异在于指定真实材质/物理参数，并建立“渲染测试帧 → 截图自审 → 定位不真实细节 → 修改代码重渲”的 AI 视觉验收闭环（同样适用于 GPT-6.3 Astra）。",
+          "reason": "完美结合了你的“自动化视觉验证闭环”工程理念与自媒体“拆解惊艳效果背后的真实技术链、破除提示词包装迷信”的选题定位。"
+        }
+      ]
+    }
+  ]
+}

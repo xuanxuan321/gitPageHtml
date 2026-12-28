@@ -1,0 +1,347 @@
+{
+  "date": "2026-12-28",
+  "fetchedAt": "2026-12-28 08:01 CST",
+  "platforms": [
+    "AIbase 日报",
+    "36氪",
+    "Product Hunt",
+    "GitHub Trending",
+    "小红书",
+    "抖音",
+    "YouTube",
+    "X (Twitter)"
+  ],
+  "editorialLead": "最近 2~3 天全网 AI 圈呈现两大爆发主线：**一端是“平台原生入口与生态工具打通”**——小红书与抖音双双推出官方 Agent CLI（小红书个人号直接免邀请码开放小工具付费/赞赏并内置免 Token 大模型），Clash 正式接入 MCP 与 Skills，Devin 登上 iOS 支持手机端异步写代码审 PR，Ideogram 4.6 则把成品海报一键逆向拆成 20~120 层；**另一端是“Agent 自主验收与工程化闭环”**——X 圈围绕“土豆姐”56 分钟访谈掀起了“让 Agent 自己验收 PR、用提示词反刍工作流”的蒸馏潮，Claude Code 核心工程师 Addy Osmani 与三层架构拆解同步刷屏，GitHub 上 `Agent-Reach` 单日暴涨 1,913 星帮 Agent 低成本看懂全网平台。",
+  "topPick": {
+    "title": "《小红书和抖音同时对 AI 编程敞开大门！个人号免邀请码做小工具直接收钱，还白嫖官方大模型？》",
+    "reason": "12 月 25~26 日刚被实测挖出的最新一线红利，X 单帖浏览突破 18.2 万！完美击中“AI 编程（Claude Code / Codex / Antigravity）+ 国内最大流量平台原生变现（付费 + 赞赏 + 挂笔记底）+ 零模型 API 成本”三大高转化要素，是目前全网极少数能直接讲清“普通个人账号怎么靠 AI 小工具变现”的实操级蓝海选题，今天出片抢占信息差最易爆。",
+    "sourceLabel": "X 实测长帖（小红书 redminitool + 抖音小站 CLI）",
+    "sourceUrl": "https://x.com/i/status/2136650708330205466"
+  },
+  "items": [
+    {
+      "order": 1,
+      "categoryKey": "feature",
+      "categoryName": "AI 新功能速递",
+      "title": "Ideogram 4.6 推出 Layerize 智能图层拆解：合并海报一键逆向拆成 20~120 层可编辑图层",
+      "difficulty": "🟢 零代码小白即用",
+      "fact": "Ideogram 上线 **4.6 Layerize** 智能图层拆解功能，可将合并成单张的 JPG 或 PNG 海报直接逆向拆分为约 **20 个独立透明图层**，复杂插画最高可拆 **120 层**。该功能支持直接双击修改可编辑文字，并在移走商品主体后自动补全背景缺口；官方对比显示，处理 2K 高清广告图平均耗时约 **37 秒**，速度约为 Nano Banana 3 的 3 倍。",
+      "audience": "电商美工 / 自媒体封面创作者 / 平面设计师 / AIGC 视觉玩家",
+      "painPoint": "以往 AI 生成的海报是一整张死图，哪怕只改一个错别字或微调商品位置，都得整张重新抽卡或进 PS 痛苦抠图修补。",
+      "value": "真正打通 AI 生图进入商业改稿工作流的“最后一公里”，视觉前后拆层对比极震撼，天然适合拍成 30 秒高完播对比演示。",
+      "titleSuggestions": [
+        "《AI 生图终于能直接改字改图层了！Ideogram 4.6 一键把成品海报拆成 20 层，速度还是竞品 3 倍？》",
+        "《设计师要省一半加班时间了：一张死图 JPG 丢进去，37 秒直接吐出 120 层可编辑透明图层！》"
+      ],
+      "hook": "用 AI 做了一张超好看的海报，结果老板让你把角落那个字改小一号？以前只能哭着重画，现在 37 秒直接把它炸成 20 个独立图层！",
+      "outline": "改稿痛点引入 → 实测一张复杂商品海报一键 Layerize 拆层 → 演示双击改字 + 移动商品自动补背景 → 适用场景与行动号召（CTA）。",
+      "gettingStarted": "直接在 Ideogram 4.6 界面上传现成 JPG/PNG 海报或生成结果即可触发 Layerize 拆层，重点测试“中文/英文文字双击重排”与“主体挪位后的背景补全”。",
+      "platformHeat": "AIbase 12 月 25 日重点新闻热点收录，设计圈关注度持续攀升。",
+      "sources": [
+        {
+          "label": "AIbase 报道详情",
+          "url": "https://www.aibase.com/zh/news/33119"
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "categoryKey": "feature",
+      "categoryName": "AI 新功能速递",
+      "title": "Devin 正式发布 iOS 手机端：通勤散步语音调度云端写代码、推送审 PR",
+      "difficulty": "🟡 低门槛配置",
+      "fact": "AI 实验室 Cognition 正式将编程助手 **Devin** 带到 iPhone 和 iPad 端（安卓版同步在 Google Play 开启公测，且由 Devin 自己的 Bot 构建）。用户在 iOS 端开启会话或实时语音对话沟通需求后，实际编码工作会由云端 Devin 持续接管推进，关闭 App 也不中断，遇到需要拍板的节点会自动发推送通知，支持直接在手机上审查并合并代码。",
+      "audience": "程序员 / 独立开发者 / 技术管理者 / AI 编程爱好者",
+      "painPoint": "跑长任务或改线上 Bug 时往往只能死守在电脑前干等，离开工位就没法跟进进度与合入代码。",
+      "value": "把“手机躺在床上/地铁上语音指挥 AI 写代码、合 PR”变成现实产品形态，极具未来感与讨论度，极易引发评论区热议。",
+      "titleSuggestions": [
+        "《写代码真不用守着电脑了？Devin 正式上线 iPhone/iPad 版，散步时动动嘴就能审代码合 PR！》",
+        "《编程进入“手机遥控云端”时代：Devin iOS 端发布，连安卓公测版都是它自己写的！》"
+      ],
+      "hook": "以后程序员下班散步的时候，可能会收到 AI 发来的一条推送：“代码我写完测好了，点一下合并吧！”",
+      "outline": "Devin 登顶手机端热点引入 → 拆解“手机语音下指令 + 云端不断线执行 + 推送审 PR”闭环 → 安卓版由 Bot 自举构建的彩蛋 → 人机协作未来讨论（CTA）。",
+      "gettingStarted": "已有 Devin 账号的 iOS 用户可下载客户端并关联仓库；安卓用户可关注 Google Play 公测通道。内容创作时建议突出“异步云端调度”体验。",
+      "platformHeat": "AIbase 日报 12 月 25 日头条榜 #2 热点新闻。",
+      "sources": [
+        {
+          "label": "AIbase 报道详情",
+          "url": "https://www.aibase.com/zh/news/33120"
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "categoryKey": "feature",
+      "categoryName": "AI 新功能速递",
+      "title": "智谱开源 7540 亿参数旗舰 GLM-5.4：首款 Loop Transformer 架构开放商用权重",
+      "difficulty": "🔴 进阶开发 / 架构思维",
+      "fact": "智谱正式开源 **7540 亿参数**旗舰大模型 **GLM-5.4**，并在 Hugging Face 开放 **MXFP8 与 BF16** 版本权重，全面支持本地部署、微调和商用。这是智谱首款采用 **Loop Transformer** 架构的旗舰模型，通过循环复用中间 28 层网络将等效深度从 78 层推升至 106 层，并结合门控渐进式更新、混合 KV Cache 与稀疏注意力索引复用提升推理能力。",
+      "audience": "AI 开发者 / 企业技术选型负责人 / 国产大模型关注者 / 开源社区玩家",
+      "painPoint": "近期部分前沿闭源大模型持续收紧调用门槛，企业和开发者急需能力对标一线且可合规微调商用的开源底座。",
+      "value": "7540 亿参数 + 新颖的 Loop Transformer 循环复用架构 + 开源可商用，非常适合做“国产开源大模型年底大检阅”或技术科普向视频。",
+      "titleSuggestions": [
+        "《7540 亿参数直接开源可商用！智谱 GLM-5.4 把“循环网络”玩出花，等效深度狂拉到 106 层》",
+        "《闭源模型越收越紧，国产开源直接放大招！深扒 GLM-5.4 首创 Loop Transformer 到底强在哪》"
+      ],
+      "hook": "别家还在无脑堆参数，智谱最新开源的 7540 亿参数 GLM-5.4 居然靠“循环复用中间 28 层”，硬生生把网络深度拉到 106 层！",
+      "outline": "发布动态与商用开放信号 → 大白话拆解 Loop Transformer 循环复用原理 → MXFP8/BF16 版本与社区量化意义 → 开发者选型建议（CTA）。",
+      "gettingStarted": "Hugging Face 已提供 MXFP8 与 BF16 权重，企业或进阶玩家可结合社区量化版本部署；普通用户可优先体验推理能力并科普其架构创新。",
+      "platformHeat": "AIbase 日报 12 月 25 日头条榜重点收录，站内关注度靠前。",
+      "sources": [
+        {
+          "label": "AIbase 报道详情",
+          "url": "https://www.aibase.com/zh/news/33118"
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "categoryKey": "tool",
+      "categoryName": "新颖实用 AI 工具",
+      "title": "Clash 正式接入 MCP 与 Skills：一句话让 Claude Code / ChatGPT 自动改规则、切节点",
+      "difficulty": "🟡 低门槛配置",
+      "fact": "知名网络代理工具 **Clash** 宣布正式接入 **MCP（Model Context Protocol）与 Skills**（将随 Clash 1.0.23 在下一版 TestFlight 率先开放体验）。配置好后，用户可以直接让 Muse、Claude Code、ChatGPT 等 AI Agent 操作 Clash，实现一句自然语言查配置、修改分流规则、切换节点及测延迟。",
+      "audience": "程序员 / AI 工具重度用户 / 跨境办公与科研人群 / 极客玩家",
+      "painPoint": "手动维护 YAML 分流规则、排查某个域名走错节点、挨个测延迟切换线路极其繁琐，小白更是经常改崩配置文件。",
+      "value": "X 平台单条突破 84.9 万浏览、4,401 点赞的现象级热点！既解决了极高频的真实痛点，又自带“甚至可以让 Claude 记住咱俩从小就在新加坡长大”的传播热梗，评论区互动率极高。",
+      "titleSuggestions": [
+        "《85 万人围观！Clash 正式接入 MCP 和 Skills：以后改规则、测延迟全让 Claude Code 一句话搞定》",
+        "《别再手改 YAML 配置文件了！当你的网络代理长出 AI 大脑，一句话自动切节点》"
+      ],
+      "hook": "以前是 AI 帮人干活，现在连 Clash 都正式接入 MCP 和 Skills 了——以后分流规则报错、节点卡顿，直接对着 Claude Code 说一句就行！",
+      "outline": "热梗与 85 万浏览热点引入 → 演示 AI 通过 MCP 操作 Clash 的 4 大能力（查配置/改规则/切节点/测延迟） → 安全边界提醒 → 跟进版本号指引（CTA）。",
+      "gettingStarted": "该能力随 `Clash 1.0.23` 在下一版 TestFlight 率先开放体验；接入后需在 Claude Code / ChatGPT / Muse 中启用对应 MCP 服务与 Skills。",
+      "platformHeat": "X 平台 @ClashbyClash 12 月 26 日发布，收获 **84.9 万+ 浏览、4,401 点赞**。",
+      "sources": [
+        {
+          "label": "X 官方原帖",
+          "url": "https://x.com/i/status/2136695158183952602"
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "categoryKey": "tool",
+      "categoryName": "新颖实用 AI 工具",
+      "title": "T3 Code v0.1.18 登顶 Product Hunt 今日榜首：在一个开源工作台统一调度所有 Coding Agent",
+      "difficulty": "🟡 低门槛配置",
+      "fact": "今日（12 月 28 日）登顶 **Product Hunt 新品榜单第 1 名**的 **T3 Code v0.1.18**，是一款定位为“**Run all your coding agents from one open source app**”的开源桌面工作台工具。它允许开发者在同一个统一界面中集中运行和调度不同厂商的 Coding Agent，避免在终端、IDE 和多个网页窗口之间反复横跳，也正在成为多模型工程协作流中的核心入口。",
+      "audience": "Vibe Coding 玩家 / 全栈开发者 / 同时使用 Claude Code、Codex、Gemini 的 AI 工程师",
+      "painPoint": "如今很少有人只用一个模型写代码，但同时开着 Claude Code、Codex、Gemini 终端和多个窗口，上下文切换和任务状态追踪极其割裂。",
+      "value": "Product Hunt 今日总榜冠军 + 开源免费 + X 圈工程化教程推荐组件，天然具备极客传播势能，非常适合做 1 分钟效率工具安利。",
+      "titleSuggestions": [
+        "《今天登顶海外热榜第一！开源神器 T3 Code：把你所有的 AI 编程助手装进同一个工作台》",
+        "《别再切十几个终端窗口写代码了！实测今日榜首 T3 Code，统一调度多款 Coding Agent》"
+      ],
+      "hook": "你的桌面上是不是同时开着 Claude Code、Codex 还有一堆命令行窗口？今天冲上 Product Hunt 第一名的开源工具，直接把它们全部收编进一个界面！",
+      "outline": "Product Hunt 榜首背景 → 展示多 Agent 混用时的桌面混乱痛点 → 演示 T3 Code 统一调度与多模型路由思路 → 开源获取方式与搭配建议（CTA）。",
+      "gettingStarted": "可从 Product Hunt 页面跳转开源仓库体验 v0.1.18，配合本机已配置的多个 Coding Agent 使用体验最佳。",
+      "platformHeat": "Product Hunt 12 月 28 日新品榜 **Rank #1**；同时在 X 平台近期 Antigravity 工程教程中被重点提及。",
+      "sources": [
+        {
+          "label": "Product Hunt - T3 Code v0.1.18",
+          "url": "https://www.producthunt.com/products/t3-code"
+        },
+        {
+          "label": "X 工程实践提及帖",
+          "url": "https://x.com/i/status/2136687256350212497"
+        }
+      ]
+    },
+    {
+      "order": 6,
+      "categoryKey": "tool",
+      "categoryName": "新颖实用 AI 工具",
+      "title": "GitHub 今日飙升王 Agent-Reach（单日 +1,913 星）：零 API 费让你的 Agent 看懂小红书、B站、YouTube 与 X",
+      "difficulty": "🟡 低门槛配置",
+      "fact": "今日 GitHub Trending AI 仓库中单日涨星最猛的开源项目 **Panniantong/Agent-Reach**（累计 **126,639 Stars**，今日暴涨 **+1,913 Stars**），核心能力是“**给你的 AI Agent 装上能看遍全网的眼睛**”。只需一个 CLI 工具、**零 API 费用**，就能让 AI Agent 直接读取和搜索 **Twitter (X)、Reddit、YouTube、GitHub、B站（Bilibili）与小红书**的内容。",
+      "audience": "AI 自媒体博主 / Agent 工作流搭建者 / 开源开发者 / 市场情报分析师",
+      "painPoint": "各大内容平台反爬严、官方 API 极其昂贵（如 X API），导致自己搭的 Agent 只能“闭门造车”，无法低成本获取全网一线信息。",
+      "value": "12.6 万星超级基建 + 单日暴涨近 2000 星 + 明确支持中文自媒体核心阵地（小红书、B站）和海外阵地（X、YouTube），做“搭建个人全网选题雷达”演示效果炸裂。",
+      "titleSuggestions": [
+        "《12 万星开源神器今天又爆涨近 2000 星！一行命令免费让你的 AI 看懂小红书、B站、YouTube 和 X》",
+        "《别再花冤枉钱买昂贵 API 了！装上 Agent-Reach，你的 AI 助手瞬间拥有全网实时视野》"
+      ],
+      "hook": "你的 AI 为什么总是活在几个月前的旧知识里？因为它根本看不见今天的小红书、B站和 X！这个 12 万星开源项目，零 API 费给它装上全网眼睛！",
+      "outline": "信息闭塞痛点引入 → 拆解 Agent-Reach 支持的 6 大平台与零费用特性 → 演示让 Agent 跨平台搜热点写简报 → GitHub 地址与合规使用提示（CTA）。",
+      "gettingStarted": "Python 编写，安装后通过单一 CLI 即可作为工具挂载给本地 Coding Agent 或自建工作流；建议配合本机环境按 README 完成各平台配置。",
+      "platformHeat": "GitHub Trending 今日榜单 **Rank #3**，累计 **126,639 Stars**、11,475 Forks，单日新增 **+1,913 Stars**（今日全榜最高日增）。",
+      "sources": [
+        {
+          "label": "GitHub - Panniantong/Agent-Reach",
+          "url": "https://github.com/Panniantong/Agent-Reach"
+        }
+      ]
+    },
+    {
+      "order": 7,
+      "categoryKey": "tip",
+      "categoryName": "实用 AI 提效技巧",
+      "title": "睡醒自动合并 20 个 PR！把“土豆姐”56 分钟 Agent 自主验收课直接丢给 AI 蒸馏成工作流",
+      "difficulty": "🟢 零代码小白即用",
+      "fact": "12 月 26~27 日在中文 X 圈引发刷屏级转发的效率玩法：面对行业分享者“土豆姐”近 1 小时的 Agent 实战访谈（别人睡前派任务醒来是 20 条“请手动验证”，她醒来 **20 个 PR 已自动合并**），众多博主总结出一套**“不自己硬啃长视频，直接甩一段审计提示词让 AI 自我进化”**的技巧——把视频转给 GPT / Claude / Gemini / Grok，附上提示词要求 AI 结合历史对话找出所有需人类频繁监督的环节，设计“自主执行 → 结果验证 → 错误修复 → 重新验证”闭环，并将可复用规则沉淀为 **Skills** 与自动检查机制。",
+      "audience": "ChatGPT / Claude / Gemini / Codex 付费用户 / 感觉自己在“给 AI 当全职监工”的开发者与职场人",
+      "painPoint": "花钱订阅了高级 AI 会员，结果每次 AI 干完一点就停下来让你确认和验收，人反而成了整个工作流里最大的效率瓶颈。",
+      "value": "多条同主题推文合计收获 42 万+ 浏览、3,100+ 点赞！既有“睡醒合并 20 个 PR vs 20 条待人工确认”的爆笑反差对比，又有拿来就能复制粘贴的完整 Prompt，收藏转发率极高。",
+      "titleSuggestions": [
+        "《花钱请 AI 上班，结果自己成了全职监工？把这段“工作流自检提示词”甩给它，彻底解放双手！》",
+        "《同样是睡前派活，为什么别人醒来自动合并 20 个 PR，你醒来全是“请手动验证”？》"
+      ],
+      "hook": "花着每月几百块的 AI 会员费，结果自己活成了 AI 的全职监工？今天教你一招“让 AI 自己给自己上课”，连 1 小时干货视频都不用你自己看！",
+      "outline": "反差段子引入（全职监工痛点） → 揭秘“自主执行 + 自我验收 + 错误自修”核心理念 → 放出可直接抄走的“AI 自检蒸馏提示词” → 展示 AI 给出的工作流改造清单（CTA）。",
+      "gettingStarted": "将原帖中的“Agent 自主执行与工作流审计提示词”发给你长期使用的 ChatGPT、Claude 或 Gemini（开启记忆/历史对话读取效果最佳），先挑一个近期频繁返工的任务做试点。",
+      "platformHeat": "X 平台 @JJBondBuilds（**14.8 万+ 浏览、1,388 赞**）、@Liszt639（**18 万+ 浏览、650 赞**）、@guochen622（**9.8 万+ 浏览、1,104 赞**）连续两日刷屏。",
+      "sources": [
+        {
+          "label": "X 高赞提示词帖 1",
+          "url": "https://x.com/i/status/2136688463634137198"
+        },
+        {
+          "label": "X 高赞提示词帖 2",
+          "url": "https://x.com/i/status/2136861093133959468"
+        },
+        {
+          "label": "原视频出处帖",
+          "url": "https://x.com/huxlab/status/2132497692970598434"
+        }
+      ]
+    },
+    {
+      "order": 8,
+      "categoryKey": "tip",
+      "categoryName": "实用 AI 提效技巧",
+      "title": "20 小时狂揽 9.5 万播放！NotebookLM 12 月新功能实战与个人知识复利工作流",
+      "difficulty": "🟢 零代码小白即用",
+      "fact": "12 月 27 日晚间，YouTube 频道“令狐AI複利實驗室”发布的《NotebookLM 最新完整教学！从经典神技到 12 月全新功能，搞懂实操方法》在短短 **20 小时内狂揽 95,546 次观看**。该视频系统串讲了 Google NotebookLM 截至 12 月底的全新功能迭代与经典资料处理技巧，将其从单纯的“PDF 总结器”升级为个人研究、学习与内容创作的复利知识引擎。",
+      "audience": "自媒体内容创作者 / 学生与科研人员 / 知识工作者 / 职场汇报人群",
+      "painPoint": "网上收藏了几十篇长文、PDF 报告和视频链接却从来不看；用普通聊天模型问资料经常出现幻觉、找不到准确出处。",
+      "value": "20 小时破 9.5 万播放充分证明年底学习复盘与知识管理需求大爆发，零代码、免费门槛低，极易在小红书和抖音二次拆解出高收藏保姆教程。",
+      "titleSuggestions": [
+        "《20 小时近 10 万人围观！Google 这个免费神级工具 12 月又升级了，帮你把收藏夹变成印钞机》",
+        "《别再让收藏夹吃灰了！NotebookLM 最新 12 月保姆级实操玩法，读资料效率翻 10 倍》"
+      ],
+      "hook": "你的收藏夹里是不是躺着几百篇“以后再看”的干货和 PDF？20 小时近 10 万人疯学的这套 NotebookLM 12 月新玩法，直接帮你把死资料盘活！",
+      "outline": "收藏夹吃灰痛点 → NotebookLM 12 月新功能与核心工作流拆解 → 实操演示如何投喂多源资料产出音频/洞察/大纲 → 个人知识复利模板指路（CTA）。",
+      "gettingStarted": "打开 Google NotebookLM 新建笔记本，导入多篇行业 PDF、网页链接或 YouTube 视频资料，结合最新 12 月交互功能进行交叉提问与内容生成。",
+      "platformHeat": "YouTube 发布仅 **20 小时**播放量即达 **95,546 次观看**，增速极快。",
+      "sources": [
+        {
+          "label": "YouTube 原视频",
+          "url": "https://www.youtube.com/watch?v=-rtlKk2FfKs"
+        }
+      ]
+    },
+    {
+      "order": 9,
+      "categoryKey": "tip",
+      "categoryName": "实用 AI 提效技巧",
+      "title": "别再只换大模型了！用“Harness / Loop / Graph”三层自检提示词，1 分钟诊断 Agent 为什么越搭越乱",
+      "difficulty": "🟡 低门槛配置",
+      "fact": "针对近期引发 **850 万浏览**的 Agent 三层架构拆解，X 圈（12 月 25 日）流传出一套极其好用的**“三层诊断提示词”**。很多用户以为 Agent 跑不稳是因为底层模型不够聪明，实际上模型只是冰山一角，真正决定上限的是外围的 **Harness（约束与工具环境）、Loop（执行反馈循环）和 Graph（任务流转图）**。只需把架构文章或三层框架甩给 Claude / GPT，让它对照你平时用 AI 的方式做无情诊断，就能立刻指出时间浪费在哪一层以及第一步该补哪里。",
+      "audience": "搭建自动化工作流的博主 / Agent 开发者 / 频繁吐槽“新模型还是不好用”的进阶用户",
+      "painPoint": "一遇到 AI 产出不稳就疯狂换模型、充更贵的会员、堆更长的系统提示词，结果越搭越乱、怎么调都不稳。",
+      "value": "一句话点醒梦中人（“出错的很少是模型那一层”），把枯燥的架构理论浓缩成一个任何人都能在 1 分钟内跑通的诊断动作，干货密度极高。",
+      "titleSuggestions": [
+        "《别再怪模型不够聪明了！850 万人围观的 Agent 三层铁律，1 分钟找出你的工作流为什么总翻车》",
+        "《为什么你换了最贵的大模型，Agent 还是越搭越乱？看懂 Harness、Loop、Graph 就够了》"
+      ],
+      "hook": "你的 AI Agent 总是干一半就翻车？别急着换更贵的模型，90% 的问题根本不出在模型，而是你漏了外面的这三层！",
+      "outline": "戳破“唯模型论”误区 → 用大白话讲透 Harness / Loop / Graph 三层分别管什么 → 给出“无情诊断提示词”模板 → 第一步排查动作清单（CTA）。",
+      "gettingStarted": "复制原帖中的诊断 Prompt 发给你常用的 AI，明确要求其“毫不客气地指出时间浪费在哪一层，并只给判断和第一步动作”。",
+      "platformHeat": "X 平台 @Yeeooc3（12 月 25 日）引述转发获 **12.1 万+ 浏览**，其引用的原拆解贴 @akarixbt 累计浏览达 **850 万级**。",
+      "sources": [
+        {
+          "label": "X 提示词实操帖",
+          "url": "https://x.com/i/status/2136283286267625794"
+        },
+        {
+          "label": "原架构拆解贴",
+          "url": "https://x.com/akarixbt/status/2129927765109416007"
+        }
+      ]
+    },
+    {
+      "order": 10,
+      "categoryKey": "agent",
+      "categoryName": "AI 编程与 Agent 落地",
+      "title": "小红书 & 抖音双双端出官方 Agent CLI：个人号免邀请码做小工具，直接开通付费+赞赏+免 Token 调模型",
+      "difficulty": "🟡 低门槛配置",
+      "fact": "12 月 25~26 日，国内两大超级流量平台连续放出重磅开发者红利：**抖音**推出“抖音小站”官方 CLI（v1.3.0，内置安卓性能诊断与移动端/PC端双发包），紧接着**小红书**也推出官方小工具 CLI（`redminitool` / `@skillbuilder/minitool-cli` v0.2.2）+ 开源 Skill + MCP 全家桶。更炸裂的是，**小红书普通实名个人号免邀请码即可上线“小工具”并直接开启付费（如设为 3 元）与赞赏收钱**；容器内置 `DeepSeek-V4.1-Flash-1017` 与自研“点点”模型（加白后免 API Key、免开发者 Token 费），还支持把壁纸/滤镜/实况图（Live Photo）直接存进手机相册并挂载在笔记下方形成变现闭环，全程可交给 Claude Code / Codex / Antigravity 自动跑通开发、真机预览与提审。",
+      "audience": "AI 编程创作者 / 独立开发者 / 小红书及抖音自媒体博主 / 想靠副业做轻量产品变现的人",
+      "painPoint": "用 AI 搓了一堆网页小工具，却没流量、没支付牌照、API 成本兜不住，最后只能放在角落吃灰。",
+      "value": "直接把“Vibe Coding + 国内顶尖公域流量 + 站内原生支付赞赏 + 免费模型基建”四环打通！信息差极大、变现路径极短，是当前最炸裂的实战立项题材。",
+      "titleSuggestions": [
+        "《小红书和抖音同时对 AI 编程敞开大门！个人号免邀请码做小工具直接收钱，还白嫖官方大模型？》",
+        "《普通人用 AI 写代码赚钱的终极闭环来了！实测小红书官方 Agent CLI，从开发到挂笔记收钱全自动》"
+      ],
+      "hook": "用 AI 写了小工具不知道怎么变现？小红书和抖音刚刚亲手把官方 CLI 喂到 Agent 嘴边了——个人号免邀请码就能直接设付费和赞赏，连模型 Token 费都能白嫖！",
+      "outline": "双平台官方 CLI 炸裂情报 → 小红书个人号 6 大逆天能力拆解（付费/赞赏、内置免 Token 模型、Live Photo 保存、挂笔记下变现） → 实操踩坑提醒（不能搜爆款/AI 内测需加白/首审选定免费付费后不可改） → 上手授权入口指路（CTA）。",
+      "gettingStarted": "在小红书创作服务平台进入 Builder Hub → 小工具 →「用 Agent 创作」获取开发口令，或直接让 Claude Code / Codex / Antigravity 安装 `@skillbuilder/minitool-cli`；注意官方明确该工具不可用于爬笔记或自动回评论，且内置 AI 接口需在官方群提交 UID 加白。",
+      "platformHeat": "X 平台 @leaf_sanren 12 月 26 日实测帖收获 **18.2 万+ 浏览、1,538 点赞**，前序抖音小站 CLI 帖同获高热传播。",
+      "sources": [
+        {
+          "label": "小红书官方 CLI 深度实测帖",
+          "url": "https://x.com/i/status/2136650708330205466"
+        },
+        {
+          "label": "抖音小站 CLI 实测帖",
+          "url": "https://x.com/leaf_sanren/status/2136304502227775942"
+        }
+      ]
+    },
+    {
+      "order": 11,
+      "categoryKey": "agent",
+      "categoryName": "AI 编程与 Agent 落地",
+      "title": "Claude Code 核心工程师 Addy Osmani 长文拆解：如何让 AI 像资深同事一样啃下大型项目",
+      "difficulty": "🔴 进阶开发 / 架构思维",
+      "fact": "12 月 26 日，知名工程师、Claude Code 核心开发 **Addy Osmani** 发布了关于“如何用 AI Agent 做大型工程项目”的深度长文，系统阐述了在 Agent 时代人与 AI 的正确协作方式及人类自身定位。中文技术圈迅速跟进并总结其核心反差：同样是付月费使用 Coding Agent，为什么绝大多数人把 AI 用成了“需要手把手盯着改的小白实习生”，而高阶玩家却能把 AI 变成“独当一面的资深同事”。",
+      "audience": "使用 Claude Code / Cursor / Codex / Antigravity 落地复杂项目的开发者与技术团队",
+      "painPoint": "小 Demo 一句话就能跑通，但一进真实生产级大型代码库，AI 就容易改崩上下文、偏离架构规范，让人觉得“还不如自己写快”。",
+      "value": "出自一线核心开发者之手，权威度拉满，且“小 Demo 很爽 vs 大项目翻车”是所有 AI 编程用户必经的真实痛点，极适合做深度干货拆解。",
+      "titleSuggestions": [
+        "《Claude Code 核心工程师亲授：为什么你的 AI 像实习生，别人的 AI 像资深架构师？》",
+        "《用 AI 写大项目总是越改越乱？一文读懂 Addy Osmani 的 Agent 大型工程协作心法》"
+      ],
+      "hook": "同样是每个月交钱开 Claude Code，为什么你的 AI 像一个一步一问的实习生，而核心工程师手里的 AI 却能像资深同事一样独立啃下大项目？",
+      "outline": "大项目翻车共鸣 → Addy Osmani 核心定位与人机协作原则拆解 → 给大项目配置“Agent 友好环境”的关键动作 → 进阶学习资料整理（CTA）。",
+      "gettingStarted": "建议先通读原文掌握“人类在大型项目中的架构把关、验收边界与任务拆解定位”，再直接将其喂给自己的 Coding Agent 对照当前仓库做工程规范优化。",
+      "platformHeat": "X 平台 @Yeeooc3 推荐帖收获 **14.5 万+ 浏览**，并有博主整理 8 篇合集供 Agent 直接学习。",
+      "sources": [
+        {
+          "label": "Addy Osmani 原推文",
+          "url": "https://x.com/addyosmani/status/2136723307953262903"
+        },
+        {
+          "label": "中文技术圈热度推荐帖",
+          "url": "https://x.com/i/status/2136774019399508251"
+        }
+      ]
+    },
+    {
+      "order": 12,
+      "categoryKey": "agent",
+      "categoryName": "AI 编程与 Agent 落地",
+      "title": "GitHub 爆款 Agent-Sprite-Forge：用一套 Agent Skills 一句话生成 2D 游戏美术并打包可玩网页游戏",
+      "difficulty": "🟡 低门槛配置",
+      "fact": "今日登上 GitHub Trending 总榜第 2 名的开源项目 **0x0funky/agent-sprite-forge**（累计 **8,947 Stars**，今日新增 **+770 Stars**），是一套专为 AI Coding Agent 打造的 **2D 游戏创作 Skills 集合**。开发者只需提出一个自然语言需求，Agent 就能通过这套 Skills 自动完成角色精灵图（Characters）、动作帧（Moves）、游戏地图（Maps）等全套 2D 美术资产生成，并一路组装成可直接在浏览器里试玩的完整小游戏。",
+      "audience": "独立游戏开发者 / Vibe Coding 玩家 / 想结合抖音/小红书小工具做互动小游戏的变现者",
+      "painPoint": "用 AI 写游戏逻辑很容易，但卡死在“缺成套一致的角色动作帧、地图瓦片和 2D 美术素材”，导致成品像简陋的色块 Demo。",
+      "value": "把专业 2D 游戏美术管线封装成标准 Agent Skills，还能与小红书/抖音小站 CLI 联动做出轻量化可玩小游戏直接试水变现，故事线极顺。",
+      "titleSuggestions": [
+        "《单日暴涨 770 星！装上这套 Agent Skills，让 AI 一句话包办 2D 游戏美术+地图+直接上线开玩》",
+        "《独立游戏一人成军！Agent-Sprite-Forge 让 Coding Agent 彻底打通“角色动作+完整网页游戏”》"
+      ],
+      "hook": "以前用 AI 做小游戏，代码 5 分钟写完，找角色动作图和地图素材卡 3 天！今天 GitHub 上这个爆火的开源 Skills，让 AI 一句话直接给你吐出整套可玩 2D 游戏！",
+      "outline": "AI 做游戏的“美术资产一致性”痛点 → 展示 `agent-sprite-forge` 的 Skills 流水线（角色/动作/地图/可玩包） → 脑洞联动：配合小红书/抖音小工具 CLI 上架变现 → 项目开源地址（CTA）。",
+      "gettingStarted": "Python 编写，拉取仓库后按 README 将对应 Skills 接入你常用的 Coding Agent，先从简单横版过关或像素风小游戏原型跑通全流程。",
+      "platformHeat": "GitHub Trending 今日榜单 **Rank #2**，累计 **8,947 Stars**、822 Forks，今日新增 **+770 Stars**。",
+      "sources": [
+        {
+          "label": "GitHub - 0x0funky/agent-sprite-forge",
+          "url": "https://github.com/0x0funky/agent-sprite-forge"
+        }
+      ]
+    }
+  ]
+}
