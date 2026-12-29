@@ -1,0 +1,335 @@
+{
+  "date": "2026-12-29",
+  "fetchedAt": "2026-12-29 08:02 CST",
+  "platforms": [
+    "AIbase 日报",
+    "36氪",
+    "Product Hunt",
+    "GitHub Trending",
+    "小红书",
+    "抖音",
+    "YouTube",
+    "X (Twitter)"
+  ],
+  "editorialLead": "今天全网 AI 圈呈现出**“跨项目/跨软件深度协同”与“代码接管创意生产”双轮爆发**——一边是 **Claude Cross-Project Messaging** 登顶 Product Hunt，打破工作区信息孤岛，加上阿里发布支持局部精修与 10 分钟长曲的 **HappyShrimp 2.0**、马斯克用 C 语言重写 Grok 训练栈冲击前沿；另一边是开源创作与 Agent 基础设施全线破圈：**agent-sprite-forge** 一句话出 2D 游戏冲上 GitHub 总榜第一，**Bloodshot** 与 **Kanadeus** 让 AI 编程助手直接写代码拍电影、做 Live2D 动效，**Agent-Reach** 单日暴涨 2,232 星打通全网信息读取。",
+  "topPick": {
+    "title": "《不用 API Key！GitHub 榜首神器让 Claude / Antigravity 一句话手搓整套 2D 游戏美术与可玩网页游戏》",
+    "reason": "今日登顶 GitHub Trending 总榜第 1（累计 10,687 Stars，单日暴涨 +1,492 Stars），完美踩中“零额外 API 费用 + 一句话做出可玩 2D 游戏”的强视觉、高爽感赛道，适配 Claude Code、Codex、Grok 与 Antigravity，实操画面前 3 秒就能抓人眼球，极易在抖音、小红书与 YouTube 引爆高完播和高收藏。",
+    "sourceLabel": "GitHub - 0x0funky/agent-sprite-forge",
+    "sourceUrl": "https://github.com/0x0funky/agent-sprite-forge"
+  },
+  "items": [
+    {
+      "order": 1,
+      "categoryKey": "feature",
+      "categoryName": "AI 新功能速递",
+      "title": "Claude Cross-Project Messaging 上线 Beta：不同项目工作区直接互相发消息交接任务",
+      "difficulty": "🟢 零代码小白即用",
+      "fact": "Anthropic 在 Claude 应用中推出全新测试功能 **Cross-Project Messaging**（面向上限翻倍至 1 月 3 日的 Pro、Max 和 Ultra 订阅用户），今日登上 Product Hunt 榜单第 1 名。过去每个 Claude Project 都是彼此隔离的“信息孤岛”，如今一个项目里的 Claude 可以直接向另一个项目里的 Claude 发消息、同步接口变更、查询文档引用或移交 Bug 修复任务并自动回传答复；同时支持 **Allow once / Always allow / Deny** 三级授权提示，防止敏感客户工作区之间发生数据串扰。",
+      "audience": "Claude 重度用户 / 多项目并行开发者 / 产品经理 / 效率博主",
+      "painPoint": "同时维护前后端、文档、客户端等多个 Claude Project 时，每次都要人工复制粘贴上下文和报错堆栈，极易遗漏细节。",
+      "value": "Product Hunt 今日榜首 + 精准解决“多项目上下文割裂”痛点，非常适合做成“一人公司多部门 AI 自动对接”的场景化实测视频，叠加 Anthropic 节日双倍额度活动极具时效热度。",
+      "titleSuggestions": [
+        "《告别复制粘贴！Product Hunt 今日第一：Claude 终于支持不同项目之间自己“开会传话”了》",
+        "《实测 Claude 跨项目协作！后端改完接口自动通知文档和前端项目，还带权限防串扰》"
+      ],
+      "hook": "以前用 Claude 分项目干活，后端项目改完接口，你还得自己复制去告诉前端项目——今天这个功能直接让它们自己互相发消息对齐了！",
+      "outline": "多 Project 信息孤岛痛点引入 → 演示 Cross-Project Messaging 跨项目发消息与任务交接 → 重点拆解三级权限确认防泄密机制 → 叠加 1 月 3 日前双倍额度薅羊毛建议（CTA）。",
+      "gettingStarted": "Pro/Max/Ultra 用户在 Claude Project 中默认开启（可在 `Project settings > General` 管理开关），首次跨项目通信时按弹窗选择单次或永久授权即可体验。",
+      "platformHeat": "Product Hunt 今日新品榜单 **Rank #1**，科技媒体与海外开发者社区热议；同步叠加 Anthropic 节日双倍用量促销（持续至 2027 年 1 月 3 日）。",
+      "sources": [
+        {
+          "label": "Product Hunt - Claude Cross-Project Messaging",
+          "url": "https://www.producthunt.com/products/claude"
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "categoryKey": "feature",
+      "categoryName": "AI 新功能速递",
+      "title": "阿里发布 HappyShrimp 2.0：支持人声口音模仿、局部精准改歌与 10 分钟长曲（同步开放 API）",
+      "difficulty": "🟢 零代码小白即用",
+      "fact": "阿里巴巴旗下音乐生成大模型 **HappyShrimp（快乐虾米）2.0** 近日正式发布并开放 API 调用，昨日（12 月 28 日）登上 AIbase 日报头条。新版本一次性带来四大能力：**人声精准模仿**（还原唱法、咬字与地域口音，支持双音色对唱分配）、**全能参考**（最多上传 3 段音频分别指定保留旋律/人声/配器）、**精细编辑**（用自然语言指令“改哪一句、哪几秒、什么别动”，局部改词改旋律不破坏原曲），以及最高 **10 分钟长曲**单次生成，直击短剧、播客与 Vlog 配乐痛点。",
+      "audience": "短视频与短剧创作者 / 播客主 / AI 音乐玩家 / 自媒体运营者",
+      "painPoint": "以往 AI 写歌只能“抽卡整首重来”，想改其中两句歌词或微调几秒旋律就会把整首歌毁掉，且时长太短需要后期反复拼接。",
+      "value": "“能像改文档一样局部精修 AI 音乐 + 10 分钟长曲免拼接 + 国内网页端/APP/千问直接用”，演示听觉冲击力极强，天然适合做“20 秒局部魔改原曲”对比视频。",
+      "titleSuggestions": [
+        "《阿里放大招！HappyShrimp 2.0 实测：一句话让 AI 局部改歌词改旋律，还能一口气生成 10 分钟长曲》",
+        "《AI 音乐终于告别抽卡了！国内免费直连的快乐虾米 2.0，连地域口音和双人对唱都能精准拿捏》"
+      ],
+      "hook": "以前 AI 写歌只要有一句唱歪了，只能整首重抽！阿里刚出的 HappyShrimp 2.0，居然可以直接对它说“只改第 30 秒那句歌词，其他别动”！",
+      "outline": "AI 写歌“抽卡不能局部改”痛点 → 实测 HappyShrimp 2.0 四大核心能力（双音色口音模仿/3段全能参考/局部精修/10分钟长曲） → 短剧与 Vlog 配乐变现场景 → 国内免费体验路径指路（CTA）。",
+      "gettingStarted": "国内用户可直接访问网页端（`www.happyshrimp.cn`）、安卓端快乐虾米 APP 或千问 AI 平台体验，开发者可直接接入开放 API。",
+      "platformHeat": "AIbase 12 月 28 日日报 **头条（Rank #1）** 收录，获国内 AIGC 与短剧圈高频转发。",
+      "sources": [
+        {
+          "label": "AIbase HappyShrimp 2.0 报道",
+          "url": "https://www.aibase.com/zh/news/33122"
+        },
+        {
+          "label": "AIbase 12月28日 AI 日报",
+          "url": "https://www.aibase.com/zh/daily/43140"
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "categoryKey": "feature",
+      "categoryName": "AI 新功能速递",
+      "title": "马斯克用 C 语言从零重构 Grok 训练栈：Grok 4.8 跑分首曝，20 天训练周期冲刺前沿",
+      "difficulty": "🟢 零代码小白即用",
+      "fact": "12 月 27 日马斯克公开未发布版 **1.8T 循环架构 Grok 4.8** 的内部评测图表后，过去 11 小时 YouTube 相关深度解析视频迅速走红。报道拆解了 xAI（已并入 SpaceX 体系）在核心团队重组后做出的激进决定：彻底抛弃旧有训练软件栈，**用 C 语言从零重写整套训练引擎**，将大型模型训练周期压缩至约 **20 天**（Grok 4.8 在 Artificial Analysis 预估跃升至约第 6 名，更大规模的 3.6T 模型预计 1 月中旬出炉），并已直接接入 Tesla **FSD v15.2 语音控车**、Cybercab 与 Optimus 机器人。",
+      "audience": "AI 行业观察者 / 科技财经受众 / 特斯拉车主与科技发烧友",
+      "painPoint": "大众对大模型新闻已审美疲劳，普通跑分刷榜很难看懂“各家底牌与护城河到底差在哪”。",
+      "value": "具备极强的戏剧冲突与科技叙事感（“11 位联创全走光 → 用 C 语言推倒重来 → 20 天跑一轮大模型 + 控车控机器人”），完播率天然极高，适合做深度科普或观点对谈。",
+      "titleSuggestions": [
+        "《推倒重来！马斯克扔掉旧代码用 C 语言重写 Grok，20 天炼出 Grok 4.8 杀回前十？》",
+        "《当别家还在卷聊天框，Grok 4.8 已经接管 FSD v15.2 自动驾驶和 Optimus 机器人了》"
+      ],
+      "hook": "11 个联合创始人走了十个、旗舰模型掉出前二十，马斯克做了一个极其疯狂的决定——把原来的训练代码全删了，用 C 语言从零重写！",
+      "outline": "Grok 从榜首跌落与团队地震悬念 → 用 C 语言重构训练栈将周期压到 20 天的工程逻辑 → 1.8T Grok 4.8 与 1 月中旬 3.6T 模型看点 → Grok 落地 FSD v15.2/Cybercab/Optimus 的实体生态差异化。",
+      "gettingStarted": "普通创作者可重点跟进 1 月中旬完整版 Grok 4.8 实测上线节点，提前准备“Grok 4.8 vs Claude Opus 5.6 / Gemini”横评脚本与对比题库。",
+      "platformHeat": "YouTube 热门科技解析视频发布 **11 小时收获 2.35 万+ 观看**，X 平台围绕 Artificial Analysis 56.8 分与 1 月发布节点展开大规模讨论。",
+      "sources": [
+        {
+          "label": "YouTube 深度解析原视频",
+          "url": "https://www.youtube.com/watch?v=FcBE3xtgIK4"
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "categoryKey": "tool",
+      "categoryName": "新颖实用 AI 工具",
+      "title": "Kanadeus：一张静态插画交给 AI 编程助手，生成 Live2D 式角色动画还能逐帧批注",
+      "difficulty": "🟡 低门槛配置",
+      "fact": "开发者 Linaqruf 开源的角色动画工作室 **Kanadeus** 昨日（12 月 28 日）获 AIbase 重点报道。用户只需提供**一张静态角色插画与动作描述**，AI 编程助手即可自动拆分层级并搭建骨骼绑定，让静态立绘获得类似 Live2D 的呼吸、眨眼与交互表现；更实用的是支持**播放时随时暂停并逐帧钉入批注**、对比不同版本并将修改意见回传给 AI 助手自动返修。",
+      "audience": "二次元/虚拟主播创作者 / 独立游戏制作人 / AI 漫剧与插画博主",
+      "painPoint": "传统 Live2D 拆层和绑定动辄花费数千元外包且沟通成本极高，而一般 AI 图生视频又无法精准控制局部眨眼、呼吸和交互反馈。",
+      "value": "“一张图变可交互 Live2D + 逐帧钉批注让 AI 改到满意为止”，视觉反馈直观又解压，非常适合做“帮粉丝把静态头像变成可动立绘”的互动向爆款视频。",
+      "titleSuggestions": [
+        "《别花大几千找人做 Live2D 了！开源神器 Kanadeus：一张插画交给 AI 助手直接动起来》",
+        "《治好 AI 动效抽卡！这个开源工作台能像审设计稿一样“逐帧钉批注”，让 AI 自动返修》"
+      ],
+      "hook": "以前想让一张静态二次元立绘像 Live2D 一样呼吸眨眼，没几千块搞不定——现在一个开源工具直接让 AI 编程助手替你拆层绑定，还能逐帧指哪改哪！",
+      "outline": "静态插画转 Live2D 高成本痛点 → Kanadeus 双模式拆图（默认重绘/像素保留）与绑定演示 → 逐帧暂停钉注返修核心亮点 → 导出限制（当前为 Iki 格式）与适用边界说明（CTA）。",
+      "gettingStarted": "项目采用 Apache 2.0/MIT 协议开源，内置离线预设镜头可先免素材试玩；完整自建需本地安装 Node.js 并搭配具备识图与改文件能力的 AI 编程助手。",
+      "platformHeat": "AIbase 12 月 28 日新闻热点收录，GitHub 开源仓库持续吸引二次元与独立游戏开发者关注。",
+      "sources": [
+        {
+          "label": "AIbase Kanadeus 报道",
+          "url": "https://www.aibase.com/zh/news/43139"
+        },
+        {
+          "label": "GitHub - Linaqruf/kanadeus",
+          "url": "https://github.com/Linaqruf/kanadeus"
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "categoryKey": "tool",
+      "categoryName": "新颖实用 AI 工具",
+      "title": "Bloodshot：OpenCode 团队开源“代码拍电影”一站式影视工坊，5MB 二进制包揽全流程",
+      "difficulty": "🔴 进阶开发 / 架构思维",
+      "fact": "知名开源项目 OpenCode 背后的团队 anomalyco 近日开源 **Bloodshot**（GitHub 已获约 **4.9k Stars**），昨日获 AIbase 重点报道。它把原本分散在 Blender、After Effects、Premiere、DAW 等多款软件里的工作流全部塞进同一套代码库：支持 **3D 建模贴图、金属光线追踪、OpenPBR 材质、物理特效、2D 动态图形合成、剪辑交付与音频母带处理**，每部影片可编译为仅约 **5MB** 的原生二进制文件，并专门为 AI 智能体内置了渲染前 CPU 音频检测、像素拾取与单帧重绘接口。",
+      "audience": "技术型视频创作者 / AI Agent 自动化制片团队 / 创意编程开发者",
+      "painPoint": "传统影视后期软件封闭笨重、无法被 Coding Agent 精准操控，跨软件导来导去既慢又难以保证每一帧的确定性复现。",
+      "value": "“用代码拍电影 + OpenCode 团队背书 + 专为 AI Agent 留好调试接口”，代表了未来 AI 自动化影视管线的新方向，极具技术前瞻性与传播话题度。",
+      "titleSuggestions": [
+        "《OpenCode 团队又整狠活！开源 5MB“代码拍电影”工坊 Bloodshot，3D 渲染到混音全归 AI 管》",
+        "《剪辑软件要被代码取代了？4.9k 星开源项目 Bloodshot：每一帧都能确定性重绘，专为 Agent 设计》"
+      ],
+      "hook": "做一条大片非得在 Blender、AE、PR 之间来回导素材吗？OpenCode 原班人马刚开源了一个狠东西——写代码直接拍电影，连最终工程编译出来才 5MB！",
+      "outline": "多软件割裂与 AI 难介入的痛点 → Bloodshot 一站式全链路能力拆解 → 为什么说“确定性单帧重绘 + 像素拾取”是为 AI 智能体量身定制 → 0.1.0 早期尝鲜与适用人群建议（CTA）。",
+      "gettingStarted": "支持 macOS、Linux（及实验性 Windows），提供独立 CLI 与 Homebrew 安装；目前处于 0.1.0 早期版本，适合技术极客与 Agent 自动化制片探索。",
+      "platformHeat": "GitHub 已获 **~4.9k Stars**，12 月 28 日获 AIbase 日报重点推荐。",
+      "sources": [
+        {
+          "label": "AIbase Bloodshot 报道",
+          "url": "https://www.aibase.com/zh/news/43138"
+        },
+        {
+          "label": "GitHub - anomalyco/bloodshot",
+          "url": "https://github.com/anomalyco/bloodshot"
+        }
+      ]
+    },
+    {
+      "order": 6,
+      "categoryKey": "tool",
+      "categoryName": "新颖实用 AI 工具",
+      "title": "visiongrep：专为 AI 编程助手打造的本地图片“grep”神器，零 API 费秒搜设计稿与截图",
+      "difficulty": "🟡 低门槛配置",
+      "fact": "今日登上 Product Hunt 榜单第 4 名的 MIT 开源命令行工具 **visiongrep**，定位非常精准——**“grep for images, built for AI agents”**。它在本地直接运行 CLIP 视觉模型（无需联网上传图片，也不需要任何 API Key），支持用自然语言文字描述、参考图示例或图文组合在本地文件夹中极速搜图，专门解决 Claude Code、Codex 等编程助手查找前端 UI 截图、设计资产时“逐张读取图片撑爆上下文”的问题。",
+      "audience": "Claude Code / Codex 开发者 / 前端工程师 / 本地素材多到爆的设计师",
+      "painPoint": "文件夹里几百张截图和 UI 稿，AI 编程助手根本不知道哪张是你要改的页面，逐张打开看图既慢又疯狂烧 Token。",
+      "value": "切中“AI Agent 省上下文 + 本地隐私保护 + 小而美开源 CLI”三大热点，30 秒就能看懂演示效果，极适合程序员与效率党收藏。",
+      "titleSuggestions": [
+        "《别再让 Claude Code 盲翻你的截图文件夹了！Product Hunt 热门神器 visiongrep 一秒本地搜图》",
+        "《给 AI 装上“图像 grep”！免 API 费纯本地运行，一句话从几百张 UI 稿里揪出目标图》"
+      ],
+      "hook": "当你让 Claude Code 找一张“上周截的红色报错弹窗图”，它只能一张张打开把上下文撑爆——今天 Product Hunt 上这个小工具一行命令直接搞定！",
+      "outline": "Agent 处理本地多图资产的痛点 → visiongrep 原理拆解（本地 CLIP + 文本/参考图搜图） → 接入 Claude Code / Codex 实操用法 → 开源免费与隐私优势总结（CTA）。",
+      "gettingStarted": "MIT 协议开源，本地安装命令行工具后无需配置云端 API Key，将其写入项目说明或让 Claude Code 直接调用 `visiongrep` 命令即可检索本地图像目录。",
+      "platformHeat": "Product Hunt 今日新品榜单 **Rank #4**，受 AI Coding 开发者关注。",
+      "sources": [
+        {
+          "label": "Product Hunt - visiongrep",
+          "url": "https://www.producthunt.com/products/visiongrep"
+        }
+      ]
+    },
+    {
+      "order": 7,
+      "categoryKey": "tip",
+      "categoryName": "实用 AI 提效技巧",
+      "title": "AI 老答非所问？任务末尾加这 1 句“逐个追问对齐指令”，逼出高质量周报与方案",
+      "difficulty": "🟢 零代码小白即用",
+      "fact": "小红书 1 天前刚爆出的一篇高收藏实操笔记（点赞 507、**收藏高达 1,048**，收藏率超点赞两倍），直击“给 AI 提需求它总是瞎编空话套话”的原因：需求缺背景时 AI 不敢停，只能靠猜硬写。博主给出的解法极其简单——在复杂任务末尾顺手贴上这 1 句话：**「请先不要着急给答案，针对缺的关键信息，一次只向我提一个问题，等我回答完再继续追问，直到完全摸清我的真实需求和限制条件，再输出方案。」**实测能让 AI 立刻停下来反问核心目的（如述职是为拿年终奖还是争晋升），输出质量直接翻倍。",
+      "audience": "职场打工人 / 文案策划 / 写周报做汇报的普通人 / AI 入门新手",
+      "painPoint": "每次让 AI 写年终述职、做方案或排错，AI 总是秒回一页假大空套话，改起来比自己重写还累。",
+      "value": "零门槛、复制即用、效果肉眼可见！刚好踩中“年底写述职报告/年度总结”的时间节点，且已被小红书 2 倍收藏点赞比验证为高转化干货，拿来拍口播或图文几乎必火。",
+      "titleSuggestions": [
+        "《写年终述职别再直接让 AI 瞎编了！末尾加上这一句话，AI 瞬间变身资深顾问》",
+        "《千人收藏的万能提问法：为什么加上“一次只问我一个问题”，AI 就不废话了？》"
+      ],
+      "hook": "是不是每次让 AI 写年底述职大纲，它二话不说就给你吐一页假大空套话？其实只要在最后多贴这一句话，它马上乖乖闭嘴先采访你！",
+      "outline": "展示“直接扔需求 → AI 瞎编废话”的翻车对比 → 揭秘这句黄金追问指令（贴出纯文本方便抄作业） → 年终述职报告实屏演示前后变化 → 互动征集（你最常在哪类任务被 AI 气到）。",
+      "gettingStarted": "无需任何插件或代码，把这句“一次只提一个问题”的约束存进手机/电脑剪贴板常用语，写周报、述职、方案策划时直接贴在 Prompt 末尾即可。",
+      "platformHeat": "小红书近 1 天发布，收获 **1,048 收藏、507 点赞**，属于高实用、高留存的爆款提问技巧。",
+      "sources": [
+        {
+          "label": "小红书高收藏实操原帖",
+          "url": "https://www.xiaohongshu.com/search_result/6b2e924e000000001003c469?xsec_token=ABS2r7A9xbJXuryu7Vrjbz2lmLJFvEg979D6kjTmPOxtM=&xsec_source="
+        }
+      ]
+    },
+    {
+      "order": 8,
+      "categoryKey": "tip",
+      "categoryName": "实用 AI 提效技巧",
+      "title": "5 分钟用开源工具 Orca 搭一支“AI 团队”：一张图+一句话自动产出文档、长图、视频与官网",
+      "difficulty": "🟡 低门槛配置",
+      "fact": "抖音热门实操视频（收获 **2.9 万点赞**）展示了如何用免费开源工具 **Orca**，在 5 分钟内把 **Claude、Codex、Gemini 和即梦** 编排成一支分工明确的“AI 创作团队”。用户只需要输入**一张产品图和一句话需求**，系统就会自动拆分并并行跑完“需求文档撰写 → 电商/宣传长图生成 → 15 秒宣传短片制作 → 产品官网落地页上线”全套流程，彻底告别在不同 AI 网页间来回复制粘贴。",
+      "audience": "电商运营 / 独立产品创作者 / 一人自媒体团队 / AI 多工具玩家",
+      "painPoint": "手里买了一堆模型，做个新品宣发还是得自己当“搬运工”，先去 Claude 写文案、再去即梦画图、最后去 Codex 写网页，流程割裂耗时。",
+      "value": "“5 分钟搭团队 + 一张图产出全套商业物料 + 2.9 万赞已验证爆款”，话题极具“超级个体生产力”爽感，适合做保姆级工作流串联演示。",
+      "titleSuggestions": [
+        "《别再自己当 AI 搬运工了！5 分钟用开源工具把 Claude、Gemini 和即梦组成自动宣发团队》",
+        "《2.9 万人点赞的懒人神流：只喂一张产品图，AI 自动交出需求文档、宣传片和官网》"
+      ],
+      "hook": "做个产品宣发，你还在 Claude 写完文案再复制去即梦生图、又复制去写网页吗？今天教你 5 分钟把它们绑成一个自动干活的 AI 团队！",
+      "outline": "多平台来回复制粘贴的疲惫痛点 → Orca 串联四款顶流模型（Claude/Codex/Gemini/即梦）的分工逻辑 → 一张产品图触发全链路交付实录 → 获取与上手门槛提示（CTA）。",
+      "gettingStarted": "需预先配置好对应模型能力，用 Orca 设定好各角色的任务交接顺序（文案→视觉→视频→前端落地页），适合有常规宣发/建站需求的创作者复刻。",
+      "platformHeat": "抖音原实操视频收获 **29,000 点赞**，评论区大量用户求完整配置文档。",
+      "sources": [
+        {
+          "label": "抖音 2.9 万赞原视频",
+          "url": "https://www.douyin.com/video/7714212915049467176"
+        }
+      ]
+    },
+    {
+      "order": 9,
+      "categoryKey": "tip",
+      "categoryName": "实用 AI 提效技巧",
+      "title": "顶级大佬的 7 步 AI Coding 工程化工作流：先“拷问文档与需求”再让 AI 写代码",
+      "difficulty": "🟡 低门槛配置",
+      "fact": "小红书昨晚（12 月 28 日 20:59）新发布的一份保姆级视频拆解笔记，系统梳理了海外顶级开发者 Matt Pocock 等人实战中的 **7 步斜杠命令 AI Coding 工作流**：① `/grill-with-docs`（结合文档深度拷问）→ ② `/wayfinder` & `/grill-me`（交互式面试对齐需求边界）→ ③ `/prototype`（快速做原型）→ ④ `/to-spec` & `/to-tickets`（生成规格书并拆成可执行工单）→ ⑤ `/implement`（按工单编写代码）→ ⑥ 手动验证与交叉审查 → ⑦ `/retro`（复盘沉淀经验）。把 Vibe Coding 从“盲盒写代码”拉回可控的工程化交付。",
+      "audience": "Vibe Coding 玩家 / 独立开发者 / Cursor 与 Claude Code 用户",
+      "painPoint": "很多人一上来就让 AI 直接写完整项目，结果越改越乱、Bug 修一个冒三个，根本不知道问题出在需求没对齐还是架构没拆细。",
+      "value": "把顶级高手的隐性开发节奏具象成 7 个清晰可抄的阶段命令（尤其是先 `/grill-me` 被 AI 拷问需求、最后 `/retro` 复盘），干货密度极高，非常适合做成“为什么你写不稳复杂项目”的进阶教程。",
+      "titleSuggestions": [
+        "《为什么你用 AI 写代码越写越崩？顶级大佬都在用的 7 步斜杠工作流，80% 的功夫花在写码前》",
+        "《从 /grill-me 到 /retro：拆解海外顶尖开发者的 Vibe Coding 全流程，手把手教你抄作业》"
+      ],
+      "hook": "普通人用 AI 写代码，第一句就是“帮我做个网站”；顶级大佬用 AI 写代码，前四步都在让 AI 疯狂“拷问”自己，直到工单拆明白了才动第一行代码！",
+      "outline": "对比“一句需求梭哈”与“工程化 7 步流”的返工率差异 → 逐一拆解 7 个斜杠阶段（拷问需求→原型→Spec工单→执行→交叉审查→复盘） → 如何把这套思路写进自己的 Skills/Commands → 行动号召（CTA）。",
+      "gettingStarted": "核心不在于死背命令名，而是在 Claude Code / Codex / Antigravity 中养成“先规划与追问（Plan/Grill）、再拆工单（Spec/Tickets）、最后交叉 Review 与复盘”的习惯。",
+      "platformHeat": "小红书 12 月 28 日晚间新发布实操长视频（13 分钟深度拆解），获精准独立开发者群体讨论。",
+      "sources": [
+        {
+          "label": "小红书昨日原视频笔记",
+          "url": "https://www.xiaohongshu.com/search_result/6b325d30000000001003e096?xsec_token=ABfnnMpElm0kfOWzka9D_19OdnkLjn6hRpnZA57JeFJDM=&xsec_source="
+        }
+      ]
+    },
+    {
+      "order": 10,
+      "categoryKey": "agent",
+      "categoryName": "AI 编程与 Agent 落地",
+      "title": "agent-sprite-forge（GitHub #1）：零 API 费！靠一个 AI 订阅一句话手搓 2D 游戏美术与可玩游戏",
+      "difficulty": "🟡 低门槛配置",
+      "fact": "今日登顶 GitHub Trending 总榜第 1 的 **0x0funky/agent-sprite-forge**（累计 **10,687 Stars**、922 Forks，单日暴涨 **+1,492 Stars**），是一套专为 **Claude Code、Codex、Grok 和 Antigravity** 打造的 Agent Skills。开发者亮点极其抓人：**不需要任何额外的生图/模型 API Key，仅凭你已有的单个 AI 订阅即可运行**，把一句自然语言直接变成完整的 2D 游戏角色立绘、招式动作序列、游戏地图，甚至可以直接打包出能在浏览器里玩的整套 2D 小游戏。",
+      "audience": "独立游戏开发者 / Vibe Coding 创作者 / 互动内容博主 / 编程教育者",
+      "painPoint": "用 AI 做 2D 游戏最头疼的就是“代码能跑但美术资产太丑、角色动作序列帧对不齐”，而且接第三方生图 API 既贵又麻烦。",
+      "value": "GitHub 今日榜首 + 无需额外 API Key + 生成结果是“能直接在浏览器里打怪放技能的 2D 游戏”，画面冲击力拉满，是目前最容易出 10 万+ 播放量 demo 视频的选题。",
+      "titleSuggestions": [
+        "《GitHub 今日第一！不用 API Key，一个 Skill 让 Claude/Antigravity 一句话做出可玩的 2D 游戏》",
+        "《1 万星爆火开源：Agent Sprite Forge 把角色、招式动画和地图全包了，浏览器打开直接开玩》"
+      ],
+      "hook": "以前做个 2D 像素游戏，光画角色和几帧挥剑动作就得折腾好几天——今天 GitHub 榜首这个 Skill，只靠你现有的 AI 订阅，一句话连立绘带可玩游戏全吐出来了！",
+      "outline": "展示“九尾狐剑士放技能打石巨人”可玩画面开场 → 拆解 agent-sprite-forge 核心能力（角色/动作/地图/整局游戏） → 零 API Key 兼容 Claude Code/Codex/Antigravity 的原理 → 现场 3 分钟实测出游戏（CTA）。",
+      "gettingStarted": "克隆仓库或按照 README 将 Skill 安装到你的 Claude Code / Codex / Grok / Antigravity 环境中，直接用自然语言描述游戏主角、招式和关卡即可生成。",
+      "platformHeat": "GitHub Trending 今日总榜 **Rank #1**，累计 **10,687 Stars**、922 Forks，今日新增 **+1,492 Stars**。",
+      "sources": [
+        {
+          "label": "GitHub - 0x0funky/agent-sprite-forge",
+          "url": "https://github.com/0x0funky/agent-sprite-forge"
+        }
+      ]
+    },
+    {
+      "order": 11,
+      "categoryKey": "agent",
+      "categoryName": "AI 编程与 Agent 落地",
+      "title": "Agent-Reach（12.8 万星）：一行 CLI 给 AI 装上“全网眼睛”，免 API 费读懂小红书/B站/YouTube/X",
+      "difficulty": "🟡 低门槛配置",
+      "fact": "长期霸榜且今日单日再涨 **+2,232 Stars**（今日全榜最高日增，总星标突破 **128,596 Stars**）的开源项目 **Panniantong/Agent-Reach**，主打“让你的 AI 读懂小红书、B站、YouTube、Reddit —— 不只是搜个标题”。它通过一个免费开源的 Python CLI 工具，实现**零 API 费用**检索并深度读取 Twitter、Reddit、YouTube、GitHub、B站、小红书等平台真实内容，既可本地一键装进 Claude Code、Codex、Cursor、OpenClaw、WorkBuddy，也提供免安装的云端版适配 ChatGPT 与 Claude 手机/网页端。",
+      "audience": "AI 自媒体博主 / 信息流研究者 / Agent 工作流搭建者 / 超级个体",
+      "painPoint": "普通 AI 联网搜索遇到小红书、B站、YouTube 或 X 就变成“瞎子”，要么搜不到正文评论，要么要买昂贵的第三方抓取 API。",
+      "value": "12.8 万星的现象级基础设施 + 精准解决“AI 读不了社媒平台正文”的切身痛点 + 刚刚新增免安装云端版降低了小白门槛，无论是自媒体建热点库还是个人搭情报雷达都是必装神器。",
+      "titleSuggestions": [
+        "《12.8 万星的开源核武器！一行命令让你的 AI 免 API 费读懂小红书、B站和 YouTube 正文》",
+        "《别让你的 Agent 当信息瞎子了！单日暴涨 2200 星的 Agent-Reach，现在连手机端都能免安装用》"
+      ],
+      "hook": "你让 AI 帮你调研小红书和 YouTube 爆款，它是不是总给你敷衍总结几个标题？这个 12.8 万星的开源神器，直接免费给 AI 装上能看懂全网的眼睛！",
+      "outline": "AI 联网搜索在社媒平台“失明”的痛点 → Agent-Reach 核心能力（零 API 费读取 6 大平台正文） → 本地 CLI 接入 Claude Code/WorkBuddy 与云端免安装版双路线演示 → 博主自动追热点落地思路（CTA）。",
+      "gettingStarted": "需 Python 3.10+ 环境，按仓库说明一行命令即可本地装配给 Claude Code / Codex / Cursor / OpenClaw；非技术用户也可直接使用项目提供的云端版入口。",
+      "platformHeat": "GitHub Trending **Rank #9**，总计 **128,596 Stars**、11,598 Forks，今日暴涨 **+2,232 Stars**（今日全榜最高日增）。",
+      "sources": [
+        {
+          "label": "GitHub - Panniantong/Agent-Reach",
+          "url": "https://github.com/Panniantong/Agent-Reach"
+        }
+      ]
+    },
+    {
+      "order": 12,
+      "categoryKey": "agent",
+      "categoryName": "AI 编程与 Agent 落地",
+      "title": "agent-wechat（GitHub #3）：Rust 开源微信客户端替代品，CLI 与 HTTP API 原生直连 OpenClaw 等 Agent",
+      "difficulty": "🔴 进阶开发 / 架构思维",
+      "fact": "今日冲上 GitHub Trending 第 3 名的 **thisnick/agent-wechat**（累计 **3,477 Stars**、1,569 Forks，今日新增 **+841 Stars**），是一款用 **Rust** 打造的开源微信客户端替代方案。与传统依赖模拟点击（RPA）、无障碍抓屏或易因更新崩溃的内存 Hook 不同，它基于微信 Linux 原生协议直接通信，**无需运行官方微信客户端**，即可同时提供独立桌面端、命令行（CLI）、HTTP API 与 **OpenClaw AI 智能体**原生接入能力。",
+      "audience": "开源极客 / AI Agent 自动化玩家 / 私域与消息工作流开发者",
+      "painPoint": "国内绝大多数个人 Agent 工作流最想打通的就是微信消息收发与群聊总结，但传统 RPA 方案脆弱、占前台窗口且随时可能随微信更新失效。",
+      "value": "“Rust 原生开源 + 免官方客户端 + 支持 OpenClaw 等智能体通过 CLI/API 接管微信”，踩中当前国内最火的 OpenClaw/个人 Agent 落地热潮，话题讨论度与 Fork 比例极高（1,569 Forks 接近 Star 的一半！）。",
+      "titleSuggestions": [
+        "《GitHub 今日第三！Rust 开源微信替代品 agent-wechat：告别脆弱 RPA，CLI/API 直连 AI 智能体》",
+        "《不用开官方微信也能让 Agent 自动收发总结？3400 星开源项目 agent-wechat 原理拆解》"
+      ],
+      "hook": "想让你的 AI Agent 自动读微信群总结日报，以前全靠容易崩溃的模拟点击 RPA——今天冲上 GitHub 前三的这个 Rust 项目，直接免客户端给你开放了 CLI 和 HTTP API！",
+      "outline": "微信接入 Agent 的传统痛点（RPA/内存 Hook 易失效） → agent-wechat 的 Rust 底层通信架构优势 → 桌面端/CLI/HTTP API 与 OpenClaw 联动场景 → 账号安全与合规风控提醒（CTA）。",
+      "gettingStarted": "项目提供桌面安装包与完整文档（`thisnick.github.io/agent-wechat/`），支持 Linux/桌面端及 OpenClaw 技能对接；实操演示时务必提醒用户遵守平台规范并用测试号评估风控。",
+      "platformHeat": "GitHub Trending **Rank #3**，累计 **3,477 Stars**、**1,569 Forks**（高活跃度复刻），今日新增 **+841 Stars**。",
+      "sources": [
+        {
+          "label": "GitHub - thisnick/agent-wechat",
+          "url": "https://github.com/thisnick/agent-wechat"
+        }
+      ]
+    }
+  ]
+}

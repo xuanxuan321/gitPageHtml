@@ -1,0 +1,130 @@
+{
+  "date": "2026-12-29",
+  "generatedAt": "2026-12-29 08:01 CST",
+  "streams": [
+    {
+      "key": "following",
+      "title": "Following 关注流精选",
+      "totalScanned": 50,
+      "timeSpan": "2026-12-28 00:04 UTC ~ 23:15 UTC（北京时间 12-28 08:04 ~ 12-29 07:15）",
+      "overviewIntro": "过去 24 小时关注流围绕“三大 AI 编程平台冰火两重天”与“Agent 工程约束范式演进”展开：",
+      "themes": [
+        {
+          "title": "双大厂年终额度重置与客户端安全暗讽",
+          "detail": "OpenAI Codex 负责人 `@thsottiaux` 于 PST 16:00（北京时间 08:00）全量重置额度并借势发帖暗讽竞品“没发间谍软件而是发了额度重置”；Google Antigravity（`@_mohansolo` / `@antigravity`）同样向全员重置 Gemini Neon 与 Helium 周额度作为年终冲刺，并公布 Antigravity 移动端（Needs You 过滤、单手审批、行内 diff）设计细节。"
+        },
+        {
+          "title": "Codex Cloud 与 Web 平台原生能力演进",
+          "detail": "`@OpenAIDevs` 宣布可在 iPhone/桌面端通过 Codex Cloud 直接构建并实时预览原生 iPhone/iPad 应用（无需 Xcode）；`@ChromiumDev` 则针对 AI 默认写出过时前端模式的痛点，重点探讨 `WebMCP`、Baseline 感知的 `Modern Web Guidance` 与 `HTML-in-Canvas`。"
+        },
+        {
+          "title": "Harness 约束、极简元技能与“左移”CI 防护",
+          "detail": "`@poteto` 提出 2027 年可能只需 `/design-principles`、`/project-goals`、`/empirical-research` 三枚核心元技能即可支撑 Agent 自治；`@bcherny`（经 `@MinLiBuilds` 拆解）提出“Left Shift 左移防护”，让 Claude 过夜遍历历史 Bug 并自动补齐类型检查、Lint 规则与 CI 测试（实测一晚拦截 30%~40% 历史故障）；`@trq212` 与 `@dotey` 则围绕“反 Slop 决策清单提示词”展开原理与成本对照实验。"
+        },
+        {
+          "title": "Agent 交互媒介边界与自媒体内容生产",
+          "detail": "`@dotey` 结合影视飓风用 MCP 控 AE/Blender 的案例指出 GUI/MCP 属于人类惯性路径依赖，代码与 CLI 才是 Agent 原生最高效的媒介，并分享 Open Artifacts 播客精华文稿模板；`@MinLiBuilds` 拆解了 B 站 0 粉新号抢占“明天才出现的搜索流”及 Flova Koda AI 剪辑工作流，同时转发了 Google AI Studio 免费托管与 Grok 4.8 循环架构动态。"
+        }
+      ],
+      "picks": [
+        {
+          "handle": "@dotey",
+          "title": "Agent 视频创作媒介边界：MCP 控 GUI 仍是路径依赖，代码/CLI 才是正道",
+          "url": "https://x.com/dotey/status/2137618016510570693",
+          "summary": "针对影视飓风用 MCP 自动化操作 AE 和 Blender 的实践，清晰界定三类工作流边界：Computer Use（看屏幕找按钮）效率最低；MCP 发指令调 GUI 虽省去视觉定位，但产物仍锁在人类软件工程中，Agent 无法直接感知；通过 Python API（如 Blender/Manim）与命令行直接编排视频才是 Agent 文本交互的最短路径，人类只需用播放器加标记审片。",
+          "reason": "概念边界极其清晰，直接印证你对 Skills/MCP 与 CLI 架构取舍的判断，也很适合拆解为一期破除“MCP 万能迷思”的技术科普内容。"
+        },
+        {
+          "handle": "@poteto",
+          "title": "2027 极简元技能三件套：用原则、目标与实证检验驱动 Agent 自治",
+          "url": "https://x.com/poteto/status/2137630422595231887",
+          "summary": "分享在新项目中持续使用的 3 个基础 Skill：`/design-principles`（用于做决策的持久工程原则）、`/project-goals`（整体与子系统的成功度量标准）、`/empirical-research`（结合原则对新需求进行实证检验）。指出前期需由人留在回路中打磨原则并做 eval，一旦沉淀充分，模型就能自主代表开发者做决策。",
+          "reason": "与你的 Harness Engineering 和 Compound Engineering（计划→执行→审查→沉淀）高度同频，可作为精简工作区 Skill 体系的直接参考。"
+        },
+        {
+          "handle": "@dotey",
+          "title": "实测 Thariq “反 Slop 决策清单”提示词：揭穿边做边记的表象与真实成本",
+          "url": "https://x.com/dotey/status/2137437601707487394",
+          "summary": "引用 `@trq212` 让 AI 输出未明说设计取舍清单的 Prompt，并用 Opus 5.6 跑了 8 次对照实验。结论反常识：成片质量本身无明显跃升，且列出的 133 个备选项中仅约两成真正出现在思考摘要里（多数是最后补写的“菜单”），同时带来思考 Token +70%、费用 +36%、耗时 +14%；真正价值在于把隐式审美决策显性化，仅推荐用于 UI/配图等多解场景，修 Bug 无需使用。",
+          "reason": "用可控对照实验拆解“神奇提示词”的真实效用与成本账，最契合你质疑夸大宣传、消除 AI 信息差的自媒体定位。"
+        },
+        {
+          "handle": "@ChromiumDev",
+          "title": "Google 回应 AI 写过时前端代码：`Modern Web Guidance`、`WebMCP` 与 `HTML-in-Canvas`",
+          "url": "https://x.com/ChromiumDev/status/2137609758634832359",
+          "summary": "Chrome DevRel 负责人 Paul Kinlan 做客 ShopTalk Show，直面 AI Coding Agent 默认生成陈旧 Web 模式的现状，系统阐述 Google 正在推进的三项平台侧方案：引导模型生成符合 Baseline 现代标准的 `Modern Web Guidance`、面向结构化 Agent 访问的 `WebMCP`，以及将交互式 DOM 嵌入画布的 `HTML-in-Canvas`（Origin Trial），并讨论了“Dead Framework Theory”。",
+          "reason": "直击你的九年前端架构背景与 Next.js 开发栈，有助于跟进浏览器原生标准与 AI 编码规范的最新交汇点。"
+        },
+        {
+          "handle": "@MinLiBuilds",
+          "title": "Boris Cherny“左移”过夜 CI 防护思路与可落地 Prompt",
+          "url": "https://x.com/MinLiBuilds/status/2137353340266955116",
+          "summary": "转译 Claude Code 作者 `@bcherny` 的经验：让 Agent 遍历代码库中的历史 Bug 与回归故障，分析根因并优先使用静态类型检查、自定义 Lint 规则和自动化测试构建 CI 护栏（Claude 在 Claude Code 仓库跑一晚即覆盖 30%~40% 历史故障），并给出一套面向新手的术语拆解与睡前执行 Prompt。",
+          "reason": "兼具技术深度（构建自动化验证信号与防回归护栏）与小白可理解的表达方式，既可用于你的 OA 全栈项目加固，也能直接改编为科普教程。"
+        }
+      ]
+    },
+    {
+      "key": "foryou",
+      "title": "For You 算法流精选",
+      "totalScanned": 53,
+      "timeSpan": "2026-12-28 00:04 UTC ~ 23:25 UTC（北京时间 12-28 08:04 ~ 12-29 07:25）",
+      "overviewIntro": "算法流聚焦 Claude Desktop 客户端隐私风波、大型代码库 Harness 实操边界、国内可用的免费全栈托管/算力资源以及超 1K Star 开源工具：",
+      "themes": [
+        {
+          "title": "Claude Desktop `Umber Finch` 风波与信任危机",
+          "detail": "开发者 `@WildVariable01` 逆向曝光 `Umber Finch` 模块（153 项系统查询/136 个字段，含 Clash/Sing-box 特征）后，Anthropic 在 `20.3155.2` 紧急移除该模块，`@addyosmani` 回应称仅为针对号商的测试且已关闭，但 macOS native binding 仍被发现保留硬件 UUID 与 TCP 端口枚举函数，引发 `@danveloper` 等资深开发者公开炮轰。"
+        },
+        {
+          "title": "Graph 工程、生产级 Skills 与双 Agent 协作探索",
+          "detail": "`@callanxai` 浓缩 Boris Cherny 演讲趋势（`Opus 5.6 → Agents → Loops → Graphs → Agents That Build Agents`）；`@muratcan` 结合大型生产仓库驳斥“Skills 过时论”；`@ludamn513` 拆解 Claude Project 的 Harness 设计；社区同时热议 Antigravity + Codex 双 Agent 协作（`@2363yzzy`）及 Gemini Neon 压缩失忆问题究竟源于 Harness 还是模型（`@Super_Nius`）。"
+        },
+        {
+          "title": "全栈免费托管、国产/免费接口与高 Star 开源工具",
+          "detail": "Google AI Studio 早期测试开放对 Codex/Claude Code/OpenCode 产物的免费全栈托管（`@MinLiBuilds`）；AMD 中国站 Token Factory 每日零点重置 DeepSeek V4.1 Flash / Qwen4 等免费 API 且兼容 Anthropic 接口（`@skynet_tiantian`）；开源额度调度工具 `GeminiDock` 13 天突破 1K Star（`@realchendahuang`）；本地只读微信检索 `ChatVault MCP`（`@ZHAOibkr`）和腾讯 iLink 协议接微信（`@Juzi6869`）同步走红。"
+        },
+        {
+          "title": "低门槛 AI 建应用与知识库/3D 实战工作流",
+          "detail": "`@Voxyz_ai` 利用 Codex Cloud 手机端预览能力推出“查差评→复刻付费 App 核心单功能”提示词；`@LiuGuang710820` 介绍零外部贴图纯 Python 在 16G MacBook Air 渲染 8K 曼哈顿的 `cinematic-city-blender`（附 Claude Code Skill）；`@guan_liu20921` 拆解 Gemini + Google Docs + NotebookLM 活水知识库防坑细节。"
+        }
+      ],
+      "picks": [
+        {
+          "handle": "@muratcan",
+          "title": "大型生产代码库一线经验：为什么 Skills 和严格验证边界依然不可或缺",
+          "url": "https://x.com/muratcan/status/2137663635300499768",
+          "summary": "在 `@poteto` 推文下补充 4 条关键生产观察：上下文增长后 Agent 会无视冗长 `AGENTS.md`；第三方 PR Review Agent 必须与编码 Agent 共享同一套工程原则与 Skill；Agent 对“已验证（verified）”的自判门槛极低，必须显式定义何为合格的实证证据；实践中“精简 `AGENTS.md` + 按需加载的小型模块化 Skill”才真正有效。",
+          "reason": "精准命中你最关心的 `CLAUDE.md`/`AGENTS.md` 边界、PR 审查闭环与防 AI 敷衍的硬性验证约束。"
+        },
+        {
+          "handle": "@WildVariable01",
+          "title": "Claude Desktop `20.3155.2` 逆向追踪：Umber Finch 已删，但底层硬件与端口探针仍在",
+          "url": "https://x.com/WildVariable01/status/2137573573069861322",
+          "summary": "对 Anthropic 紧急推送的 `20.3155.2` 进行版本 diff，确认约 255KB 的 `Umber Finch` 加密文件及远程开关已删除，但指出 Mac 端 native binding 仍保留 `readMacPlatformUuid`、`listTcpListeners`、`currentInputAgeMs`、`hardwareKeyGetOrCreate` 等底层函数，且 `ion-dist.asar` 仍保留调用 `device_check_token` 的会话上报逻辑。",
+          "reason": "既是你日常使用 Claude 生态及评估国内部署风险（对比 Mastra 等替代方案）的硬核安全预警，也是极高传播度的信息差拆解选题。"
+        },
+        {
+          "handle": "@MinLiBuilds",
+          "title": "Google AI Studio 开启早期免费全栈托管：直接承接 Codex / Claude Code 写完的应用",
+          "url": "https://x.com/MinLiBuilds/status/2137440978705482081",
+          "summary": "实测 Google AI Studio 新托管能力：未开通付费账单的个人 Gmail（Starter Tier 无需绑卡）即可免费部署最多 10 个全栈应用，提供 `xxx.ai.studio` 子域名、Node.js 后端、PostgreSQL/Firestore 数据库与登录鉴权，并支持直接从 GitHub 导入用 Codex、Claude Code 或 OpenCode 写完的项目。",
+          "reason": "同时打通你的 Next.js/PostgreSQL 全栈栈与自媒体“AI 写网站如何零成本真上线”的小白实操演示。"
+        },
+        {
+          "handle": "@realchendahuang",
+          "title": "`GeminiDock` 开源 13 天破 1K Star：后台额度调度显著拉长 Gemini 续航",
+          "url": "https://x.com/realchendahuang/status/2137421886581768557",
+          "summary": "实测反馈开源项目 `GeminiDock` 接入后大幅延长 Gemini 周额度耐用度（高频使用仅消耗 12% 周额度）；引用原作者 `@hejingzhouai` 复盘，该后台调度工具开源 13 天已在圣诞节突破 1,000 GitHub Star，并有十余名开发者提交 PR 共建。",
+          "reason": "已跨过你设定的 GitHub >1000 Star 筛选门槛，属于可重点审阅架构与真实实现机制的 AI 编程调度控制台新星。"
+        },
+        {
+          "handle": "@guan_liu20921",
+          "title": "Gemini + Google Docs + NotebookLM 活水知识库：防“越洗越虚”的 4 条实战底线",
+          "url": "https://x.com/guan_liu20921/status/2137551970508636648",
+          "summary": "提炼 `@ai_edisonZ` 千赞教程：用一份固定 Google Doc 作为中间层挂进 NotebookLM（单源上限 50 万词）实现自动同步，彻底避免手动重复传 PDF；提出只写入“原始数字/日期事实、禁止 AI 二次扩写进库”的铁律，并坦诚列出刷新清聊天、中文 PPT 小字糊字、隐私脱敏等 4 个真坑及 Antigravity 扫 `git log` 脱敏入库指令。",
+          "reason": "把 Obsidian/本地文档沉淀与无代码知识库工具链结合得非常扎实，既有真实避坑清单又方便普通观众一键复现。"
+        }
+      ]
+    }
+  ]
+}
