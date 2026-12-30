@@ -1,0 +1,130 @@
+{
+  "date": "2026-12-30",
+  "generatedAt": "2026-12-30 08:01 CST",
+  "streams": [
+    {
+      "key": "following",
+      "title": "Following 关注流精选",
+      "totalScanned": 57,
+      "timeSpan": "2026-12-29 00:13 UTC ~ 23:44 UTC（北京时间 12-29 08:13 ~ 12-30 07:44）",
+      "overviewIntro": "过去 24 小时关注流围绕工程约束左移、多 Agent 编排看板进化、Token 真实成本反思以及大厂端/云能力与安全风波展开：",
+      "themes": [
+        {
+          "title": "Harness 约束左移与三元技能",
+          "detail": "@poteto 展示 Grok `@build` 多 Project 协同模式，强调少写非结构化文本、重机械硬约束（mechanical enforcement）与极致左移，并提出 2027 只需 `/design-principles`、`/project-goals`、`/empirical-research` 三个元技能；@MinLiBuilds 跟进分享实验分支隔离与 `AGENTS.md` 按需读档防污染实操。"
+        },
+        {
+          "title": "多 Agent 编排看板成熟与选型",
+          "detail": "@dotey 重点推荐开源编排工具 **Paseo**（29k+ Stars、1,200+ 插件），称其内核轻量简洁，是二次开发与 BaoCut 多 Agent 支持的参考样板；@JinjingLiang 同步转发 **Orca v1.4.327**（200k+ Stars），新增无需项目的单键 Thread Launcher 与 Threads V2。"
+        },
+        {
+          "title": "Codex / GPT-6.3 Astra 与 Token 经济学反思",
+          "detail": "@thsottiaux（Tibo）连续发声，先不预告重置 Codex 额度并征集新年改进痛点，随后长文戳破“每百万 Token 单价对比”的行业迷思，强调应优化**成功完成任务的成本**；@trq212 转发 Codex Cloud 浏览器内建 iOS 兼容运行时（免 Xcode 预览迭代），@OpenAIDevs 公开 Astra 3D 空间声场生成教程。"
+        },
+        {
+          "title": "Antigravity 与 Web AI 工程基建",
+          "detail": "@antigravity 面向个人账号上线四大更新：远程 Agent 增强文件查看器、Web 端远程会话分叉（forking）、远程网页聊天支持交互式 MCP Apps，以及桌面与 Web 插件同步（含本地 hook 安全二次确认）；@ChromiumDev 发布 2026 浏览器端 AI 三大工程突破（Cross-Origin Storage API 模型缓存、Transformers.js WebGPU 原生工具调用、WebGPU + Built-in AI + WebMCP 零服务端推理）。"
+        },
+        {
+          "title": "代码替代神经网络 & 大厂安全风波",
+          "detail": "@dotey 密集解读翁家翌（@Trinkle23897）的“启发式学习”（365 字节 Python 代码完成宇树机器手转笔），借此提醒开发者能固化成确定性代码（如 Playwright E2E）的任务别每次烧模型；安全方面，谷歌披露 12 月 24-25 日云端测试环境因员工凭证漏洞遭入侵并被拷走 Gemini 4 Hydrogen / Carbon 代码副本，Anthropic Claude Desktop 反欺诈系统查询代码（150+ 底层采集项）则因隐私争议紧急关停回滚。"
+        }
+      ],
+      "picks": [
+        {
+          "handle": "@poteto",
+          "title": "机械硬约束 + 极致左移：多 Project 协同与 3 个元技能",
+          "url": "https://x.com/poteto/status/2137749795133354178",
+          "summary": "分享团队在 Grok `@build` 中用主协调 Project 联动另外 2 个 Project（含“Perf Demon”）及 4 人协作的实践：大幅减少非结构化长文本和堆砌 Skill，转而依赖高强度机械硬约束与极致左移（Shift Lefts）；引用贴进一步归纳 2027 年 Agent 只需 `/design-principles`（决策原则）、`/project-goals`（成功度量）与 `/empirical-research`（实证调研）三个元技能。",
+          "reason": "与你正在深耕的 Harness Engineering、Superpowers/Compound 闭环高度共振，尤其“用机械校验替代冗长自然语言指令”的思路，能直接帮你收敛 Claude Code / Codex 的规则膨胀问题。"
+        },
+        {
+          "handle": "@dotey",
+          "title": "开源多 Agent 编排看板 Paseo 架构点评（29k+ Stars）",
+          "url": "https://x.com/dotey/status/2137948729605075168",
+          "summary": "宝玉实名推荐开源项目 `getpaseo/paseo`，透露自己在 BaoCut 中接入多 Agent 与系统本地 Agent 时直接借鉴了 Paseo，评价其“架构轻量简洁、设计合理，适合二次开发或基于内核搭建自有 Agent 编排 App”；原帖作者补充 Paseo 一年已达 29k+ Stars、1,200+ 插件，正转向原生 GPUI 客户端与守护进程基础设施化。",
+          "reason": "Star 数远超你设定的 1,000 星质量门槛，且相比纯黑盒商业客户端，Paseo 轻量清晰的编排内核极适合作为你研究多 Agent 控制台架构与自建工作流的参照系。"
+        },
+        {
+          "handle": "@thsottiaux",
+          "title": "戳破“百万 Token 单价”幻觉：真正该算的是任务完成成本",
+          "url": "https://x.com/thsottiaux/status/2137718503365054966",
+          "summary": "OpenAI Codex/ChatGPT 负责人借同一句日英祝贺语在 GPT-3（14 tokens）与 GPT-4（9 tokens）的分词差异指出“不存在通用 Token”，即使分词器相同，不同模型完成任务耗费的推理、工具调用、重试与 Agent 死循环差异巨大，导致“廉价百万 Token”往往并不便宜，核心指标应是“成功完成一个任务的成本”。",
+          "reason": "概念边界极度清晰，直接戳中模型营销中常见的“Token 单价信息差”，既能指导你评估 Codex / Claude / 国产模型的真实工程性价比，也是绝佳的自媒体科普拆解主题。"
+        },
+        {
+          "handle": "@ChromiumDev",
+          "title": "2026 浏览器端 AI 三大工程突破：共享缓存、WebGPU 工具调用与 WebMCP",
+          "url": "https://x.com/ChromiumDev/status/2137956815740559618",
+          "summary": "Chrome 官方团队总结浏览器端 AI 落地的三项核心进展：拟议 Cross-Origin Storage API 实现隐私保护下的跨站大模型缓存共享；Transformers.js（月均 1,000 万下载）支持原生 WebGPU 工具调用与结构化 JSON；WebGPU + Built-in AI + WebMCP 组合实现 $0 服务端推理、离线可用与端侧隐私。",
+          "reason": "兼具 9 年前端架构视角与全栈 AI Chat 落地价值——当业内还在把所有推理和 MCP 往后端塞时，浏览器原生 WebMCP 与跨源模型缓存为你判断端云边界和制作前沿技术解读提供了权威依据。"
+        },
+        {
+          "handle": "@dotey",
+          "title": "启发式学习（Heuristic Learning）与 Agent 代码固化边界",
+          "url": "https://x.com/dotey/status/2138054552997798119",
+          "summary": "解析翁家翌提出的“启发式学习”——用 GPT-6.3 Astra 在仿真环境中反复演进代码，仅用 365 字节 Python 即解决宇树机器手转笔任务，训练后仅耗 CPU、不黑盒且反馈快，同时客观指出需依赖大模型试错、强依赖可量化标准及视觉任务局限；最后落在日常 Agent 工程：能固化为 Playwright 等确定性代码的 E2E 测试，就别每次烧 Computer Use 模型。",
+          "reason": "不仅是一个“365 字节代码击败神经网络”的强传播案例，更精准切中你最看重的“何时用 Agent 动态推理、何时固化为脚本约束”的真实工程边界。"
+        }
+      ]
+    },
+    {
+      "key": "foryou",
+      "title": "For You 算法流精选",
+      "totalScanned": 50,
+      "timeSpan": "2026-12-29 00:15 UTC ~ 22:20 UTC（北京时间 12-29 08:15 ~ 12-30 06:20）",
+      "overviewIntro": "算法流侧重中文开发者与 AI 创作者的一线实战拆解，集中在 Agent 三层架构辨析、软件工厂闭环、macOS 本地借调工具以及告别“许愿式提示词”的前端/视频工业化工作流：",
+      "themes": [
+        {
+          "title": "Agent 分层边界与软件工厂工程化",
+          "detail": "@kasong2048 清晰划分 Coding Agent、编排工具与 Personal Agent 三层抽象及可观测性差异；@libhhv 完整拆解 @poteto 通宵“软件工厂”7 步配置与 7 个开源仓库（Verific + Playwright + Bombadil 录屏验收）；@vista8 吐槽 Astra 6.3 并安利 `sccache` 将苹果电脑 Worktree 编译从 10 分钟压到 4 秒。"
+        },
+        {
+          "title": "零风控本地工具与端侧开源新星",
+          "detail": "@fly3nn 实测开源 **GeminiDock**，用 macOS 原生 `AXUIElement` 把本机 `Gemini.app` 变成纯后台零弹窗 CLI/MCP 子代理；@yttySs 分享 2.2k Star 多账号调度工具「叠号」；Telegram 开源 34MB 端侧语音模型 **TinyASR**（75 种语言、Apache 2.0）登顶 Hugging Face。"
+        },
+        {
+          "title": "告别前端“许愿式提示词”与自媒体工业化",
+          "detail": "@jiege2288 与 @Ethanm876 / @Diko6677 针对 AI 前端丑的问题，分别给出“6 大厂官方规范转 `DESIGN.md` + 截图验收”和“9 个开源 React UI 动效库参考”解法；@Tanghulu188 拆解卡兹克 AI 短视频流（含代码替代 AE 动效），另有 @jackxiongtzos 真人视频导演 Skill 与 @Hamburgerai 爆款钩子手册。"
+        }
+      ],
+      "picks": [
+        {
+          "handle": "@kasong2048",
+          "title": "划清三层 Agent 操作范式：为什么绕不开编排层的可观测性",
+          "url": "https://x.com/kasong2048/status/2137806709167198395",
+          "summary": "《React设计原理》作者提出 3 层 Agent 范式：① Coding Agent（Agy、cc、codex）；② 编排工具（Orca、Paseo、T3 Code）；③ Personal Agent（Muse、Dot、Grok Bot）。点破 2 与 1 的核心差异是“全链路可观测性与跨步骤归因”（1 的 harness 内部接口不开放，而 2 能将线上 bug 归因到历史 Agent 决策），并指出第 3 层用不顺往往是因为第 2 层闭环未打通。",
+          "reason": "概念划分极其锐利且来自一线前端架构师，直接回应你在研究的 Harness 编排与多 Agent 看板价值所在，也非常适合做成“理清各类 AI Agent 工具定位”的高质量图文选题。"
+        },
+        {
+          "handle": "@libhhv",
+          "title": "“软件工厂”7 步配置与 7 个开源仓库拆解：无录屏验证不合",
+          "url": "https://x.com/libhhv/status/2137916304212574469",
+          "summary": "长文系统还原 @poteto 团队实现月合并 PR 10,926、个人月合并 3,127 且回滚率仅 1/200 的整套工程底座：不写代码的主管 Bot（Matcha）、`pstack` 60 个 Skill、用 `Verific + Playwright + Bombadil` 对每个功能跑破坏性测试并输出操作录屏供人类秒审，以及“踩坑→删错例→写 Lint 规则（7 条增至 167 条）”和登录/支付强制人工审批的夜间安全边界。",
+          "reason": "几乎是你“Compound Engineering（计划→执行→审查→沉淀）”与“自动化验证信号”的完整工业级蓝图，既有可直接研究的开源仓库清单，也极具“揭秘顶流工程师如何让 AI 通宵干活”的传播张力。"
+        },
+        {
+          "handle": "@fly3nn",
+          "title": "开源 GeminiDock：用 macOS 原生辅助功能零风控调用本机 Gemini.app",
+          "url": "https://x.com/fly3nn/status/2137750001334006183",
+          "summary": "介绍开源项目 `hejingzhouai/geminidock`：不同于易触发风控封号的反代或抓包提 Cookie 方案，它直接通过 macOS `AXUIElement` 辅助功能 API 驱动已登录的本机 `Gemini.app`（Task 模式），封装成纯后台、零弹窗的 CLI 与 MCP 子代理，供 Antigravity / Codex / Claude Code / Cursor 分派代码审查、写单测与仓库调研，作者借此直接省掉 670 元/月的 Ultra 订阅。",
+          "reason": "既是你日常 Mac 开发工作流中安全压榨已有订阅、避开非授权反代风控的实用工具，也是自媒体极受欢迎的“零封号风险省钱提效黑科技”实测选题。"
+        },
+        {
+          "handle": "@jiege2288",
+          "title": "终结前端“许愿式提示词”：6 大厂设计规范转 DESIGN.md + 截图自检 Skill",
+          "url": "https://x.com/jiege2288/status/2137735354224418903",
+          "summary": "针对“用了顶级模型网页依然排版挤、没对齐”的痛点，按场景整理 Apple HIG、Google Material Design 3、Microsoft Fluent 2、IBM Carbon、Atlassian 与 Ant Design 六套官方规范，并提供一套可直接执行的工程提示词：要求 Agent 读取规范后生成根目录 `DESIGN.md`、统一 Design Tokens、封装前端设计 Skill，并强制每次改动后实际渲染截图自检并修正。",
+          "reason": "把“玄学审美提示词”降维成“Design Tokens 约束 + 渲染截图验证闭环”，既贴合你的 Next.js + Ant Design X 技术栈，又能直接拍成对比效果极强的“AI 建站祛除塑料感”小白教程。"
+        },
+        {
+          "handle": "@Tanghulu188",
+          "title": "AI 短视频工业化制作流拆解：用代码替代 AE 动效与截图重建 UI",
+          "url": "https://x.com/Tanghulu188/status/2137798059392438462",
+          "summary": "围绕 @Khazix0918 公开的团队视频制作经验，给出将其转化为个人可复用 `SKILL.md` 的五步框架：文案拆分镜、真人口播/实拍/AI 视频/代码动效配比、用前端代码实现原本需要 AE 的复杂动效、通过产品截图重建 UI 生成丝滑产品演示视频，以及按口播音频节奏自动匹配画面与字幕转场。",
+          "reason": "直接戳中你“用前端能力降低 AI 自媒体短视频制作门槛”的核心诉求，尤其是“用代码替代 AE”和“截图重建 UI 演示”非常适合你的技术背景快速落地。"
+        }
+      ]
+    }
+  ]
+}

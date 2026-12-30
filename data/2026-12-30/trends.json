@@ -1,0 +1,322 @@
+{
+  "date": "2026-12-30",
+  "fetchedAt": "2026-12-30 08:01 CST",
+  "platforms": [
+    "AIbase 日报",
+    "36氪",
+    "Product Hunt",
+    "GitHub Trending",
+    "小红书",
+    "抖音",
+    "YouTube"
+  ],
+  "editorialLead": "今天全网 AI 圈聚焦两大核心主线：**一是“开发与交互门槛再降维，多模态与物理世界加速接管”**（OpenAI 为 Codex Cloud 上线 iPhone/iPad 应用手机端实时预览，字节跳动推出 4D 世界模型 SeedWorld 1.0 Preview，Kimi K3.2Flash API 开放 5 档推理强度与 0.04 元/百万超低缓存价，腾讯混元开源 Hypa 仅凭 5 个接口复用 Claude Code/Codex 将物理智能体成功率拉升至 64.7%）；**二是“从单兵工具走向多 Agent 协同与垂类直出”**（Product Hunt 榜首被 Rust 无头浏览器 Stint Browser、35MB 离线语音 TinyASR 与英伟达安全框架 NOCA 占据，GitHub 上一句话生成可玩 2D 游戏的 `agent-sprite-forge` 与开源微信客户端 `agent-wechat` 单期暴涨近 2000 星，小红书与抖音则密集爆出 WorkBuddy 初始化避坑、Orca 让 5 个 AI 分工且自动切号等高收藏实操攻略）。",
+  "topPick": {
+    "title": "《不用电脑也能做 iOS 应用了？实测 Codex Cloud 手机端实时预览：聊天框旁直接试玩！》",
+    "reason": "12 月 29 日 AIbase 日报头版核心看点，兼具“手机端零 Xcode 做苹果 App”的大众强猎奇感与真实的原型验证提效价值；同时官方明确划定了“浏览器端 SwiftUI 实时试玩 vs 上架仍需 Mac Xcode”的边界，画面直观好演示，今天出片极易抢占高完播与高收藏流量。",
+    "sourceLabel": "AIbase 官方新闻详情",
+    "sourceUrl": "https://www.aibase.com/zh/news/43148"
+  },
+  "items": [
+    {
+      "order": 1,
+      "categoryKey": "feature",
+      "categoryName": "AI 新功能速递",
+      "title": "Codex Cloud 上线 iPhone / iPad 实时预览：手机端聊天即可边改边试玩 iOS 应用",
+      "difficulty": "🟢 零代码小白即用",
+      "fact": "OpenAI 开发者团队宣布旗下云端编程工具 **Codex Cloud** 新增 iPhone 与 iPad 应用实时预览功能，已正式向 ChatGPT Plus、Pro 和 Business 订阅用户开放。与今年 5 月仅用手机遥控 Mac 的方案不同，如今云端环境完全由 OpenAI 托管，用户用自然语言描述需求后，聊天界面旁会直接出现实时预览窗口（官方演示中只需一句提示词就能给滑板游戏加上后空翻按钮并立刻试玩）。该预览依托浏览器运行，目前支持苹果 **SwiftUI** 框架的部分功能；若要完成原生构建、签名与正式安装上架，仍需使用运行 Xcode 的 Mac。",
+      "audience": "独立开发者 / 产品经理 / 零代码创意玩家 / AI 编程博主",
+      "painPoint": "以往想验证一个 iOS 创意点子，必须坐在电脑前折腾庞大的 Xcode 环境配置与编译等待，碎片时间的灵感极易流失。",
+      "value": "“不用配置 Xcode、聊天框旁直接试玩 iOS 原型”自带强反差画面感，天然适合录屏演示“一句话改出可玩按钮”，破圈传播力极强。",
+      "titleSuggestions": [
+        "《不用电脑也能做 iOS 应用了？实测 Codex Cloud 手机端实时预览：聊天框旁直接试玩！》",
+        "《Xcode 先别急着打开！OpenAI 刚给 Codex 加上 iPhone 实时预览，做 App 原型快了多少？》"
+      ],
+      "hook": "以前做个苹果 App 光装 Xcode 就要折腾半天，现在 OpenAI 直接把 iOS 预览窗口塞进了聊天框旁边，说句话就能边改边玩！",
+      "outline": "痛点引入（手机灵感没法随时验证） → Codex Cloud 手机实时预览演示（修改界面并立刻交互） → 讲清边界（浏览器 SwiftUI 预览 vs 上架仍需 Mac Xcode） → 行动号召（评论区聊聊你最想手搓的第一个 iOS 小工具）。",
+      "gettingStarted": "拥有 ChatGPT Plus、Pro 或 Business 订阅即可体验，适合先用手机端快速跑通界面原型与交互逻辑，定稿后再切回 Mac 完成 Xcode 打包。",
+      "platformHeat": "AIbase 12 月 29 日日报头版焦点新闻，引发 AI 编程与独立开发圈热议。",
+      "sources": [
+        {
+          "label": "AIbase 官方新闻详情",
+          "url": "https://www.aibase.com/zh/news/43148"
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "categoryKey": "feature",
+      "categoryName": "AI 新功能速递",
+      "title": "Kimi K3.2Flash API 正式上线：5 档推理强度 + 缓存输入低至 0.04 元/百万 Tokens",
+      "difficulty": "🟡 低门槛配置",
+      "fact": "12 月 28 日，Kimi 开放平台宣布 **Kimi K3.2Flash** 模型商用 API 正式上线 `platform.kimi.com`（距模型 12 月 22 日发布仅隔 6 天），面向开发者与企业生产环境开放。API 支持 **5 档推理强度**（`reasoning_effort`：`low`、`medium`、`high`、`xhigh`、`max`），官方提示为防 `max` 档过度思考，推荐默认采用 `medium` 或 `high`。计价方面每百万 Tokens 输入 **2 元**、输出 **8 元**，而**命中缓存的输入仅 0.04 元**（仅常规输入价的 2%），对固定系统提示与多轮长上下文 Agent 极为友好。",
+      "audience": "AI 应用开发者 / Agent 搭建者 / 关注国产大模型性价比的个人站长",
+      "painPoint": "推理模型接入业务后，要么“简单问题也死磕思考导致延迟和费用双高”，要么多轮对话反复传系统提示词导致输入成本失控。",
+      "value": "“0.04 元/百万缓存输入 + 5 档推理旋钮”给足了精准可验证的成本对比数字，非常适合做成“国产推理 API 省钱架构指南”，开发者收藏率极高。",
+      "titleSuggestions": [
+        "《输入 2 元、缓存只要 4 分钱！Kimi K3.2Flash API 上线，5 档推理强度怎么选最省钱？》",
+        "《别再用最高档硬烧 Token 了！拆解 Kimi K3.2Flash 分级推理与缓存降本实战》"
+      ],
+      "hook": "同样跑一个长上下文 Agent，为什么别人接口账单只有你的 2%？看看 Kimi 刚开放的这个 5 档推理开关和缓存定价就懂了！",
+      "outline": "发布动态与价格拆解（2 元/8 元/0.04 元缓存） → 5 档 `reasoning_effort` 适用场景分级 → 官方避坑提示（慎用 `max` 防过度思考） → 行动号召（获取 API 快速接入文档指路）。",
+      "gettingStarted": "前往 `platform.kimi.com` 获取 API Key，在多轮 Agent 场景下固定 System Prompt 前缀以最大化命中 0.04 元/百万 Tokens 的缓存折扣，默认推理档位设为 `medium` 或 `high`。",
+      "platformHeat": "AIbase 日报重点收录，从模型发布到商用 API 开放仅隔 6 天。",
+      "sources": [
+        {
+          "label": "AIbase 官方新闻详情",
+          "url": "https://www.aibase.com/zh/news/43146"
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "categoryKey": "feature",
+      "categoryName": "AI 新功能速递",
+      "title": "字节跳动推出 SeedWorld 1.0 Preview 世界模型：面向企业开放 4D 动态仿真环境",
+      "difficulty": "🟢 零代码小白即用",
+      "fact": "12 月 29 日，字节跳动 Seed 团队推出 **SeedWorld** 世界模型，**SeedWorld 1.0 Preview** 已率先面向受邀企业合作伙伴开放并逐步扩大范围。该模型定位为可编程的 4D 动态世界模型，支持从文本、图像、视频或 3D 几何输入生成高精度动态世界，具备物理规律模拟、运镜控制、长时序场景记忆一致性以及原生音频同步生成能力，重点服务于具身智能强化学习与高保真仿真器构建。",
+      "audience": "AI 行业观察者 / 具身智能与游戏技术从业者 / 科技科普博主",
+      "painPoint": "普通文生视频模型只管“画面好看”，缺乏真实物理规律和长时序空间记忆，无法直接充当机器人或交互场景的训练仿真环境。",
+      "value": "字节继 Seedance 之后迅速推出 SeedWorld 1.0 Preview，天然适合做成“视频模型 vs 世界模型到底差在哪”的高传播行业科普选题。",
+      "titleSuggestions": [
+        "《字节悄悄放出 SeedWorld 世界模型！它跟普通的 AI 生成视频到底有什么区别？》",
+        "《从 Seedance 到 SeedWorld：字节跳动正在用 4D 世界模型给机器人造“练兵场”？》"
+      ],
+      "hook": "AI 生成视频已经卷到头了吗？字节刚放出的 SeedWorld 根本不是为了拍短片，而是直接模拟一个带物理规律的 4D 世界！",
+      "outline": "12.29 官宣快讯切入 → 3 分钟讲透“世界模型”与普通视频模型的本质差异 → SeedWorld 物理仿真与长时序记忆亮点 → 具身智能与游戏行业影响展望（CTA）。",
+      "gettingStarted": "目前处于受邀企业合作伙伴 Preview 阶段，自媒体创作者可聚焦“世界模型赛道格局对比（字节 SeedWorld vs 李飞飞团队 Martel）”产出深度解读内容。",
+      "platformHeat": "36氪 12 月 30 日早间快讯第一时间披露。",
+      "sources": [
+        {
+          "label": "36氪官方快讯",
+          "url": "https://36kr.com/newsflashes/4133936481937157?f=rss"
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "categoryKey": "tool",
+      "categoryName": "新颖实用 AI 工具",
+      "title": "Stint Browser：登顶 Product Hunt 今日榜首的 Rust 极速 Agent 专用无头浏览器",
+      "difficulty": "🟡 低门槛配置",
+      "fact": "今日（12 月 30 日）空降 **Product Hunt 榜单第 1 名** 的 **Stint Browser**，是一款使用 **Rust** 语言从底层编写的无头浏览器（Headless Browser），专为自动化脚本、网络爬虫与 AI Agent 执行网页任务打造。相比传统占用上百 MB 内存的 Chromium 自动化方案，它聚焦极致的启动速度与轻量并发能力，成为 AI Agent 访问互联网的轻量化新基建。",
+      "audience": "AI Agent 开发者 / 自动化脚本玩家 / 数据采集与独立开发者",
+      "painPoint": "让 Agent 频繁调用常规无头浏览器跑网页任务时，进程笨重、内存飙升、多任务并发卡顿。",
+      "value": "Product Hunt 日榜 Rank #1 自带“Rust + Agent 浏览器基建”双重硬核标签，非常适合技术流博主做轻量浏览器方案盘点与并发实测。",
+      "titleSuggestions": [
+        "《今天登顶海外新品榜第一！Rust 写的 Stint Browser，专为 AI Agent 而生的极速浏览器》",
+        "《别再用笨重的无头浏览器拖垮你的 Agent 了！试试今天 PH 榜首 Stint Browser》"
+      ],
+      "hook": "给 AI Agent 配个浏览器有多吃内存？今天冲上 Product Hunt 第一的工具，直接用 Rust 重写了 Agent 专用无头浏览器！",
+      "outline": "Product Hunt 榜首背景 → Agent 网页操作的性能瓶颈 → Stint Browser 核心定位与适用场景（脚本/爬虫/Agent） → 获取体验指路（CTA）。",
+      "gettingStarted": "适合作为自动化工作流或自建 Agent 的网页执行层替代方案，通过 Product Hunt 产品主页即可跳转项目页查看接入方式。",
+      "platformHeat": "Product Hunt 今日新品榜单 **Rank #1**。",
+      "sources": [
+        {
+          "label": "Product Hunt - Stint Browser",
+          "url": "https://www.producthunt.com/products/stint"
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "categoryKey": "tool",
+      "categoryName": "新颖实用 AI 工具",
+      "title": "TinyASR by Telegram：仅 35MB 体积、支持 75 种语言的离线语音转文字神器",
+      "difficulty": "🟢 零代码小白即用",
+      "fact": "今日登上 **Product Hunt 榜单第 4 名** 的 **TinyASR by Telegram**，是一款极度轻量的本地离线语音转文字（ASR）工具。它的单个模型体积仅约 **35 MB**，却支持高达 **75 种语言**的本地语音识别，无需把会议录音、口播素材或私人语音上传任何云端服务器，即可在端侧完成快速转写。",
+      "audience": "自媒体剪辑师 / 职场会议记录刚需族 / 注重隐私的开发者 / 播客创作者",
+      "painPoint": "商用语音转文字按小时收费不菲，而动辄几个 G 的开源大模型在普通轻薄本上跑不动，且敏感录音上传云端存在隐私泄露顾虑。",
+      "value": "“35 MB + 完全离线 + 75 种语言 + Telegram 出品”，每个参数都是强记忆点，30 秒就能演示完转写对比效果，极易成为高赞收藏效率爆款。",
+      "titleSuggestions": [
+        "《才 35MB 还完全离线！Telegram 出品的 TinyASR 支持 75 种语言，免费语音转文字新选择》",
+        "《别再花钱买按小时计费的语音转写了！这个 35MB 的本地小模型直接白嫖》"
+      ],
+      "hook": "35 兆大小、断网也能跑、一口气支持 75 种语言——今天 Product Hunt 上这个语音转文字工具小得有点离谱！",
+      "outline": "展示大体积 ASR 痛点 → 揭秘 TinyASR（35MB/75语种/完全离线） → 实测中英混杂口播或会议录音转写 → 端侧隐私应用建议（CTA）。",
+      "gettingStarted": "35MB 极低体积对设备几乎无门槛，适合集成到笔记工作流、剪辑自动出字幕脚本或断网环境下的快速语音听写。",
+      "platformHeat": "Product Hunt 今日新品榜单 **Rank #4**。",
+      "sources": [
+        {
+          "label": "Product Hunt - TinyASR by Telegram",
+          "url": "https://www.producthunt.com/products/telegram-messenger"
+        }
+      ]
+    },
+    {
+      "order": 6,
+      "categoryKey": "tool",
+      "categoryName": "新颖实用 AI 工具",
+      "title": "NVIDIA Open Computer Agent (NOCA)：英伟达开源的安全电脑操作 Agent 框架",
+      "difficulty": "🔴 进阶开发 / 架构思维",
+      "fact": "今日登上 **Product Hunt 榜单第 3 名** 的 **NVIDIA Open Computer Agent (NOCA)**，是由 NVIDIA-Labs 基于 Apache 2.0 协议开源的安全桌面自动化框架。针对 AI 接管电脑（Computer Use）易受提示词注入或越权删文件等风险，NOCA 采用**“权限与裁决留在模型之外（Authority outside the model）”**的隔离架构：大模型仅提议操作步骤，真实执行统一经过模型外部的确定性运行时与沙盒（如 OpenShell）严格校验。",
+      "audience": "Computer Use 研究者 / 企业 IT 与安全团队 / AI Agent 架构师",
+      "painPoint": "人人都想让 AI 自动点鼠标干活，但只要网页里藏了一句恶意提示词注入，失控的 Agent 就可能误删本地文件或泄露凭证。",
+      "value": "背靠英伟达开源与 Apache 2.0 协议，“如何把会控电脑的 Agent 关进安全沙盒”是企业落地最关心的痛点，适合做成硬核架构科普。",
+      "titleSuggestions": [
+        "《让 AI 接管电脑又怕它乱删文件？英伟达开源 NOCA 框架给出标准安全解法！》",
+        "《登顶 PH 前三！拆解 NVIDIA Open Computer Agent：为什么“权限不能交给大模型”？》"
+      ],
+      "hook": "AI 帮人点鼠标确实爽，但万一网页里藏了一句恶意指令让它转走你的文件怎么办？英伟达刚刚开源的这套框架，专门治这个隐患！",
+      "outline": "Computer Use 安全翻车风险引入 → NOCA 核心设计哲学（模型只提议、外部沙盒定生死） → Apache 2.0 开源生态意义 → 开发者体验指路（CTA）。",
+      "gettingStarted": "项目采用宽松的 Apache 2.0 协议开源，适合需要构建可控桌面自动化、浏览器操作沙盒的工程团队参考其外部权限拦截设计。",
+      "platformHeat": "Product Hunt 今日新品榜单 **Rank #3**。",
+      "sources": [
+        {
+          "label": "Product Hunt - NVIDIA Open Computer Agent",
+          "url": "https://www.producthunt.com/products/nvidia"
+        }
+      ]
+    },
+    {
+      "order": 7,
+      "categoryKey": "tip",
+      "categoryName": "实用 AI 提效技巧",
+      "title": "装完 WorkBuddy 别直接开聊！8 个必做初始化设置（开启记忆 + 自定义指令 + 远程使用）",
+      "difficulty": "🟢 零代码小白即用",
+      "fact": "针对近期热度飙升的国产办公工作台 **WorkBuddy**，小红书实操博主（@予桃.AI）昨天（12 月 29 日）发布高收藏教程指出：很多用户安装完 WorkBuddy 后直接开始提问，结果发现 AI 每次都记不住偏好、误以为是模型没选对，其实是因为**初始化没做好**。只需提前花 2 分钟完成核心配置——**打开技能自动更新和记忆功能、写好个人自定义指令、再配好远程使用**，就能大幅减少后续反复解释背景的时间。",
+      "audience": "WorkBuddy 新手用户 / 职场办公族 / 国产 AI 工具学习者",
+      "painPoint": "刚装好热门 AI 工具就盲目对话，导致 AI 每次都像失忆一样重新问背景，实际效率远低于预期。",
+      "value": "精准踩中 WorkBuddy 刚升级 5.0 后的新用户装机潮，笔记收藏数是点赞数的 **3.49 倍**，属于“照抄就能立马变好用”的刚需收藏级干货。",
+      "titleSuggestions": [
+        "《装完 WorkBuddy 千万别直接问问题！先做好这几步初始化设置，好用程度直接翻倍》",
+        "《为什么你的 WorkBuddy 总是记不住话？90% 的新手都漏了这 2 分钟设置！》"
+      ],
+      "hook": "刚装好 WorkBuddy 就急着开始聊？难怪你觉得它记不住事！先停下来花 2 分钟把这几个开关打开，效率瞬间不一样！",
+      "outline": "新手常见翻车现场（越聊越像失忆） → 核心初始化动作拆解（开启记忆、技能自动更新、自定义指令、远程连接） → 写好第一份个人指令模板 → 行动号召（点赞收藏照着改）。",
+      "gettingStarted": "打开 WorkBuddy 设置面板，优先启用记忆与技能自动更新，并在自定义指令中写明自己的职业身份、输出格式偏好与常用工作目录。",
+      "platformHeat": "小红书 12 月 29 日发布，仅 1 天收获 **2,225 收藏、638 点赞**（收藏/点赞比超 **3.49 倍**）。",
+      "sources": [
+        {
+          "label": "小红书高收藏原笔记",
+          "url": "https://www.xiaohongshu.com/search_result/6b3336b5000000000d0071e2?xsec_token=AB3-yPnxSJUmp48KVkVxtPprfXWOkq1zmzcbKyWXwHHjM=&xsec_source="
+        }
+      ]
+    },
+    {
+      "order": 8,
+      "categoryKey": "tip",
+      "categoryName": "实用 AI 提效技巧",
+      "title": "用开源免费的 Orca 让 5 个 AI 各管一摊：工作区隔离 + 额度耗尽自动切号",
+      "difficulty": "🟡 低门槛配置",
+      "fact": "昨天（12 月 29 日）小红书博主（@FredTalk）分享了一套基于开源免费工具 **Orca** 的多 AI 协同工作流，无需换新模型、直接复用手头现有会员：1）3 分钟改好简体中文并配好审批与编排能力；2）多家 AI 命令行统一接入，**额度用完还能自动切号**；3）**工作区隔离**让 3 个 AI 同时改同一个项目也不会互相覆盖；4）固定 Bot 分工（一家出方案、一家写界面、另一家复核）；5）支持合盖远程续跑与手机端连接。",
+      "audience": "同时订阅多家 AI 工具的重度用户 / Vibe Coding 开发者 / 效率极客",
+      "painPoint": "买了好几家 AI 会员，经常一家额度跑光了卡在半路要手动搬运上下文，或者多个 AI 同时改代码把项目文件覆盖乱套。",
+      "value": "“我只跟 1 个 AI 说话，背后让 5 个 AI 各管一摊”加上“自动切号 + 合盖远程续跑”，极度契合 AI 付费用户的真实爽点，收藏/点赞比达 2.8 倍。",
+      "titleSuggestions": [
+        "《别再手动切换窗口搬运代码了！我用开源工具 Orca 让 5 个 AI 协同干活，额度用完还能自动切号》",
+        "《只跟 1 个 AI 说话、背后 5 个 AI 分工干活！免费开源的 Orca 到底怎么配？》"
+      ],
+      "hook": "AI 写代码写到一半提示额度耗尽怎么办？我用这个免费开源工具把多家 AI 绑在了一起，不仅分工干活，没额度还能自动无痛交接！",
+      "outline": "多账号/多窗口切换痛点 → Orca 5 步搭建实操（中文界面、统一登录与切号、工作区隔离、角色分工、合盖远程） → 3 个省额度习惯分享 → 行动号召（CTA）。",
+      "gettingStarted": "只需先安装好各家已有会员的命令行工具，即可在 Orca 中统一管理并启用隔离工作区，适合长任务防中断与多模型交叉 Review。",
+      "platformHeat": "小红书 12 月 29 日发布，单日收获 **908 收藏、324 点赞**（收藏/点赞比 **2.80 倍**）。",
+      "sources": [
+        {
+          "label": "小红书实操原笔记",
+          "url": "https://www.xiaohongshu.com/search_result/6b33302500000000290133c9?xsec_token=AB3-yPnxSJUmp48KVkVxtPpv3ZfpDCCBcgKDAZF7kCBLE=&xsec_source="
+        }
+      ]
+    },
+    {
+      "order": 9,
+      "categoryKey": "tip",
+      "categoryName": "实用 AI 提效技巧",
+      "title": "ChatGPT SkyDive 语音控电脑实战：设计师一键串联“找参考→建模→渲染→画 CAD”",
+      "difficulty": "🟢 零代码小白即用",
+      "fact": "借助近期上线的 **ChatGPT SkyDive** 电脑实时操控能力，抖音设计领域实操博主（@杰西ying）率先跑通了一套**室内设计师 AI 语音工作流**：不再需要手动来回切换多个专业软件，直接通过语音指挥 AI 在电脑上串联完成**找参考、3D 建模、渲染出图与画 CAD** 等跨软件动作，展示了“语音控电脑”在重度桌面专业工作中的真实落地潜力。",
+      "audience": "室内/工业/平面设计师 / 传统专业软件从业者 / AI 落地场景探索者",
+      "painPoint": "多数人以为 AI 控电脑只能查查网页订外卖，对于流程复杂、软件繁多的专业设计行业看似遥不可及。",
+      "value": "抖音 **2.4 万点赞** 验证了“真实职业场景 + 新功能语音控电脑”的爆款公式！非常适合拆解并迁移成不同职业的提效模板。",
+      "titleSuggestions": [
+        "《2.4 万人围观！用 ChatGPT SkyDive 语音控电脑，室内设计师动动嘴就跑完建模和画 CAD？》",
+        "《别只拿 AI 聊天了！看懂这套“语音指挥电脑”工作流，你的行业也能提效 10 倍》"
+      ],
+      "hook": "还在用鼠标一点点抠图画 CAD？有人已经用 ChatGPT SkyDive 直接靠嘴指挥电脑找参考、建模、渲染一条龙了！",
+      "outline": "震撼演示开场（语音指挥跨设计软件操作） → 拆解工作流 4 个关键节点（找参考→建模→渲染→CAD） → 普通办公族如何迁移这套思路 → 行动号召（评论区打出你的职业，看看怎么语音自动化）。",
+      "gettingStarted": "先梳理清楚日常工作中最重复的 3 个跨软件步骤（如“整理素材→打开工具→批量导出”），再尝试用清晰分步的语音指令交给桌面操控工具执行。",
+      "platformHeat": "抖音热门榜单 Rank #1，单条视频收获 **24,000+ 点赞**。",
+      "sources": [
+        {
+          "label": "抖音爆款原视频",
+          "url": "https://www.douyin.com/video/7723920013211602216"
+        }
+      ]
+    },
+    {
+      "order": 10,
+      "categoryKey": "agent",
+      "categoryName": "AI 编程与 Agent 落地",
+      "title": "腾讯混元开源 Hypa：仅用 5 个接口复用 Claude Code / Codex，物理智能体成功率 34.0%→64.7%",
+      "difficulty": "🔴 进阶开发 / 架构思维",
+      "fact": "12 月 28 日，腾讯混元正式发布并开源物理智能体框架 **Hypa（Hunyuan Physical Agent）** 及基于 Hy4 训练的 **Hy4-Hypa**。团队发现 Claude Code、Codex 等 Coding Agent 已具备成熟的推理、规划、工具调用和长程执行能力，因此**直接固定现有的 Coding Agent Harness，仅通过 `/spec`、`/status`、`/observe`、`/act`、`/finish` 五个极简接口连接物理世界**（Robot-Use Agent），使平均任务成功率从 **34.0% 飙升至 64.7%**，同时显著降低 Token 消耗与训练成本。",
+      "audience": "AI Agent 架构师 / 具身智能开发者 / Claude Code & Codex 深度玩家",
+      "painPoint": "过去构建物理世界或硬件控制 Agent 往往从零重写整套规划与工具循环框架，重复造轮子且长程任务成功率低。",
+      "value": "“直接让写代码的 Claude Code / Codex 接上 5 个接口去控制物理机器人，成功率翻倍！”极度反常识且硬核，适合做成技术圈高转发深度解读。",
+      "titleSuggestions": [
+        "《把 Claude Code 接上 5 个接口去开机器人？腾讯混元开源 Hypa，成功率直接从 34% 干到 64.7%！》",
+        "《别重复造 Agent 轮子了！从代码智能体到物理智能体，腾讯混元 Hypa 的降维思路》"
+      ],
+      "hook": "你以为 Claude Code 和 Codex 只能用来写网页代码？腾讯混元刚开源了一个框架，直接用它们接上 5 个接口去操控物理机器人，成功率翻了近一倍！",
+      "outline": "反常识切入（Coding Agent 跨界控硬件） → 拆解 Hypa 四层架构与 5 个核心接口（`/spec` 到 `/finish`） → 34.0%→64.7% 成功率对比与 Tool/Code Mode 优势 → 对所有 Agent 开发者的启示（复用成熟 Harness）。",
+      "gettingStarted": "即便不做机器人开发，这种“复用成熟 Coding Agent Harness + 暴露 5 个极简领域接口（屏蔽底层特权信息）”的设计模式，也非常适合迁移到硬件控制、工业物联网或业务系统对接中。",
+      "platformHeat": "AIbase 12 月 29 日日报头条重点项目。",
+      "sources": [
+        {
+          "label": "AIbase 官方新闻详情",
+          "url": "https://www.aibase.com/zh/news/43144"
+        }
+      ]
+    },
+    {
+      "order": 11,
+      "categoryKey": "agent",
+      "categoryName": "AI 编程与 Agent 落地",
+      "title": "agent-sprite-forge 登顶 GitHub Trending：用 Agent Skills 一句话生成 2D 游戏美术与可玩网页小游戏",
+      "difficulty": "🟡 低门槛配置",
+      "fact": "开源项目 **0x0funky/agent-sprite-forge** 登顶今日 GitHub Trending 总榜第 1 名，累计斩获 **12,964 Stars**、单期暴涨 **+2,086 Stars**。它以 **Agent Skills** 形式驱动，能让 AI 编程助手根据自然语言请求直接产出 2D 游戏所需的美术精灵图、人物招式动画与地图素材，甚至**直接整合成可在浏览器中即开即玩的完整 2D 游戏**。",
+      "audience": "独立游戏开发者 / 创意内容博主 / 想尝试 AI 网页小游戏变现的个人开发者",
+      "painPoint": "Vibe Coding 写游戏逻辑很快，但一到画人物、切动作帧、拼地图就卡壳，做出来的游戏大多只能用简陋色块凑数。",
+      "value": "结合 36氪同期热议的“AI 网页小游戏爆火”风口，该项目精准打通了“游戏逻辑 + 2D 美术素材自动化”最后一环，成品展示效果极佳！",
+      "titleSuggestions": [
+        "《GitHub 榜首！装上这个开源 Skill，一句话让 AI 帮你画好角色动作并做出可玩网页小游戏》",
+        "《普通人做独立游戏的门槛真没了？单期暴涨 2000 星的 agent-sprite-forge 实测》"
+      ],
+      "hook": "AI 写代码不难，难的是让它把游戏人物、技能动作和地图一次性画好还直接能玩！今天 GitHub 第一的项目就把这事给办了！",
+      "outline": "GitHub 榜首热度引入 → 实测演示“一句话→角色精灵图→动作与地图→浏览器开玩” → 探讨 AI 小游戏出海/广告变现潜力 → 获取仓库地址（CTA）。",
+      "gettingStarted": "项目以 Agent Skills 形式组织（Python），克隆仓库并接入常用 Coding Agent（如 Claude Code、Codex），用自然语言指定美术风格与关卡玩法即可快速出图并运行。",
+      "platformHeat": "GitHub Trending 今日总榜 **Rank #1**，累计 **12,964 Stars**、1,071 Forks，单期新增 **+2,086 Stars**。",
+      "sources": [
+        {
+          "label": "GitHub - 0x0funky/agent-sprite-forge",
+          "url": "https://github.com/0x0funky/agent-sprite-forge"
+        }
+      ]
+    },
+    {
+      "order": 12,
+      "categoryKey": "agent",
+      "categoryName": "AI 编程与 Agent 落地",
+      "title": "agent-wechat 爆火 GitHub：Rust 开源微信替代客户端，原生打通 CLI、API 与 OpenClaw",
+      "difficulty": "🟡 低门槛配置",
+      "fact": "今日登上 GitHub Trending 第 4 名的 **thisnick/agent-wechat**（累计 **5,106 Stars**、单期暴涨 **+1,877 Stars**），是一款基于 **Rust** 构建的开源微信客户端替代方案。它不仅提供桌面端，更直接原生提供 **CLI 命令行、API 以及面向 OpenClaw 等 AI Agent 的接入能力**，探索如何把国内最高频的社交沟通入口变成可编程的 Agent 工具。",
+      "audience": "OpenClaw 等本地 Agent 玩家 / 个人效率极客 / Rust 与自动化脚本开发者",
+      "painPoint": "各种本地 AI Agent 跑得飞起，但国内用户最重要的消息通知和工作沟通全在微信里，一直缺乏开放的 CLI/API 接口用于自动化对接。",
+      "value": "“Rust + 开源微信客户端 + OpenClaw 接入”精准踩中近期国内最火的本地龙虾 Agent 生态热点，讨论度极高（需同步科普账号安全与合规边界）。",
+      "titleSuggestions": [
+        "《单期暴涨近 1900 星！GitHub 上爆火的 Rust 开源微信客户端，直接把 CLI 和 AI Agent 打通了？》",
+        "《OpenClaw 玩家狂喜？拆解开源项目 agent-wechat 的设计思路与实操风险避坑》"
+      ],
+      "hook": "AI Agent 什么都能干，就是没法顺手帮你看微信？GitHub 上这个用 Rust 写的开源微信客户端直接冲上了趋势榜第四！",
+      "outline": "国内 Agent 接入社交沟通的痛点 → `agent-wechat` 四大入口（桌面/CLI/API/OpenClaw）拆解 → 适用场景想象（消息摘要/个人日程提醒） → 重要安全与风控提示（仅限小号测试与技术学习）（CTA）。",
+      "gettingStarted": "建议先在隔离环境或非主力测试账号下阅读其 README 了解协议与权限边界，重点学习其将即时通讯消息流转化为 Agent CLI 工具的工程思路。",
+      "platformHeat": "GitHub Trending **Rank #4**，累计 **5,106 Stars**、2,115 Forks，单期新增 **+1,877 Stars**。",
+      "sources": [
+        {
+          "label": "GitHub - thisnick/agent-wechat",
+          "url": "https://github.com/thisnick/agent-wechat"
+        }
+      ]
+    }
+  ]
+}

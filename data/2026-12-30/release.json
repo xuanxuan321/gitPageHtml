@@ -1,0 +1,40 @@
+{
+  "date": "2026-12-30",
+  "checkedAt": "2026-12-30 08:04 CST",
+  "filterNote": "仅关注新功能，已过滤 Bug 修复与常规优化增强",
+  "tools": [
+    {
+      "key": "antigravity-2",
+      "name": "Antigravity 2.0",
+      "from": "2.43.1",
+      "to": "2.43.1",
+      "note": "暂无新版本发布（当前最新版本仍为 v2.43.1）。",
+      "features": []
+    },
+    {
+      "key": "antigravity-cli",
+      "name": "Antigravity CLI",
+      "from": "1.6.4",
+      "to": "1.6.5",
+      "features": [
+        "[v1.6.5] 在传递给自定义状态栏（status line）和终端标题脚本的 JSON 数据中新增 `model.quota_bucket` 字段，用于报告当前所选模型所受限的、有剩余配额比例的最紧启用配额桶在 `quota` 中的键名，以便脚本直接查询对应配额（若剩余比例相同则按最近一次未来重置时间排序；本地 Orchestrator 会在适用时解析其规划器模型）。在配额或模型选择加载完成前、使用自定义模型时，或无匹配配额桶适用时，将省略该字段。"
+      ]
+    },
+    {
+      "key": "openai-ecosystem",
+      "name": "OpenAI 生态",
+      "from": "2026-12-23",
+      "to": "2026-12-23",
+      "note": "暂无新版本发布（当前最新更新日期仍为 2026-12-23）。",
+      "features": []
+    },
+    {
+      "key": "claude-code",
+      "name": "Claude Code",
+      "from": "v2.1.358",
+      "to": "v2.1.358",
+      "note": "暂无新版本发布（当前最新版本仍为 v2.1.358）。",
+      "features": []
+    }
+  ]
+}
