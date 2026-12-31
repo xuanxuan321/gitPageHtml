@@ -1,0 +1,122 @@
+{
+  "date": "2026-12-31",
+  "generatedAt": "2026-12-31 08:03 CST",
+  "streams": [
+    {
+      "key": "following",
+      "title": "Following 关注流精选",
+      "totalScanned": 36,
+      "timeSpan": "2026-12-30 00:08 UTC ~ 22:55 UTC（北京时间 12-30 08:08 ~ 12-31 06:55，近 24 小时保留 36/60 条）",
+      "overviewIntro": "今日关注流聚焦多 Agent 工程落地边界、国产全双工桌面控制新秀，以及多模态与底层架构讨论：",
+      "themes": [
+        {
+          "title": "Agent 工具链与工程可控性",
+          "detail": "@FiniYang 实测拆解 Orca（向 Claude/Codex/Gemini 写入 29 类全局 Hook）与 Mira（`stream-json` / `codex app-server JSON-RPC` / ACP 协议直连、子进程临时注入）的底层差异；@dotey 分享放弃 `/loop` 自动合码、回归“人在回路（HITL）”逐条把关 PR 的反思，并给出结合 Cloudflare 插件每日只读审计账单（防 AI 写出全表扫描拖垮 D1）及交互式博客避坑指南。"
+        },
+        {
+          "title": "国产全双工桌面 Agent 与多模态更新",
+          "detail": "模思智能推出国内首个全双工桌面控制 Agent **Mossdive（纸飞机）**，基于 MOSS-Live 实现 1x 原速边看边听边说边操作且支持随时插话打断；阿里发布 **Qwen-Image-3.5**（百轮编辑像素一致、原生 RGBA 透明通道、最多 10 张参考图融合）；开源视频模型 **MAGI-2** 更新 2bit 极速引擎（5 秒视频提速 2.4 倍至 3 分钟内）。"
+        },
+        {
+          "title": "大模型应用、Skill 生态与宏观思辨",
+          "detail": "GPT-6.3 Astra 持续产出浏览器玻璃吹制、短片制作等高复杂度 Demo，@poteto 在 3D 水下场景提示词中引入 Navier-Stokes 方程并转发 Grok Bot 商户接入页；@_mohansolo 披露 Antigravity 上线约一周 Android 安装量突破 100 万；开源侧涌现书籍并行翻译 Skill `translate-book`（含多模态漫画气泡覆盖）及数字人真人感 Skill；@MinLiBuilds 译出微软 AI CEO 对 2027 年的 15 项预测并探讨“物理学压缩模型”思维。"
+        }
+      ],
+      "picks": [
+        {
+          "handle": "@FiniYang",
+          "title": "多 Agent 桌面控制台两条底层路线实测：全局 Hook vs 协议直连",
+          "url": "https://x.com/FiniYang/status/2138207758394499223",
+          "summary": "作者拆解 Mira（`server-main.cjs`）并用 `pgrep` 抓取运行期子进程参数，对比 Orca 类全局 Hook 方案（向本机 Claude 16 / Codex 9 / Gemini 4 写入 29 类常驻钩子，影响原生终端）与 Mira 协议直连方案（走官方 `stream-json`、`codex app-server JSON-RPC` 与 ACP，通过行内 `--settings`/`--mcp-config`/`--plugin-dir` 临时注入），同时提醒关注各家账号风控与每日额度边界。",
+          "reason": "直击你关注的 Claude Code Hooks、Codex CLI 与多 Agent 控制台选型，概念与底层架构边界极其清晰，无任何营销滤镜。"
+        },
+        {
+          "handle": "@dotey",
+          "title": "放弃纯自动 `/loop` 合码，回归“人在回路”的工程反思",
+          "url": "https://x.com/dotey/status/2138343685464948914",
+          "summary": "实测 yetone 工作流与长期运行 `/loop` 后选择放弃，指出全自动 loop 产出的 PR 极易流于无脑合并，久而久之丧失对代码修改脉络与设计决策的掌控；相比之下，人类在回路逐条与 Agent 协作处理 Issue/PR 既能确保质量，也更容易在过程中激发新的架构灵感。",
+          "reason": "直接呼应你对 Harness Engineering 与 Human-in-the-Loop（人工确认与审查阶段）的思考，为“何时该用全自动、何时必须人工把关”提供了真实一线样本。"
+        },
+        {
+          "handle": "@dotey",
+          "title": "AI 写出全表扫描拖垮 D1 引发 $216 账单？用 Codex `/loop` 建每日只读成本监控",
+          "url": "https://x.com/dotey/status/2138373951344853121",
+          "summary": "引用 @meathill1 案例（非技术朋友用 AI 手搓 BI 工具未建统计聚合层，导致疯狂全表扫 Cloudflare D1 耗尽限额并产生 $216 异常账单），随后给出可直接挂载 Cloudflare 插件的 Codex `/loop` 定时审计提示词，每日对比前日实际消耗、拆解 Worker/R2/D1 用量且严格限制“只分析不改配置”。",
+          "reason": "既戳中全栈开发中 AI 生成低效数据库查询的真实隐患，又提供了一套“可落地、带只读边界约束”的 Codex 自动化监控脚本，非常适配你的全栈工作流与避坑类自媒体选题。"
+        },
+        {
+          "handle": "@MinLiBuilds",
+          "title": "国内首个全双工桌面操作 Agent「Mossdive（纸飞机）」1x 原速实测",
+          "url": "https://x.com/MinLiBuilds/status/2138119974053093607",
+          "summary": "模思智能基于自研 MOSS-Live 推出 macOS 桌面端 Mossdive（纸飞机），实现“边听、边看、边说、边操作”四线并发，1x 原速演示语音指挥操控网易云音乐、Blender 等软件，且任务执行中支持人类随时打断纠偏，正面追击 OpenAI Skydive。",
+          "reason": "国产全双工 Computer Use 的重要里程碑（国内生态可用），同时“一句话声控专业软件（如 Blender）”极具视觉冲击力，适合作为自媒体热点速递与产品路线对比素材。"
+        },
+        {
+          "handle": "@dotey",
+          "title": "开源项目 `translate-book`：并行分块翻译与多模态漫画原图覆盖 Skill",
+          "url": "https://x.com/dotey/status/2138193486511780192",
+          "summary": "介绍 @0xdeusyu 开源的书籍翻译 Skill 与 CLI，支持 EPUB/PDF/DOCX/MD：先抽样建共享术语表，再分派多个 Agent 分身按块并行翻译并逐块核对对齐；漫画则用多模态大模型直接看图识别气泡文字与坐标，再用 Pillow + HTML/CSS 原地覆盖，避免高成本重绘原图。",
+          "reason": "工程拆解扎实（并行子代理 + 术语一致性约束 + 成本权衡），既是优秀的 Agent Skill 设计参考，也是普通用户一看就能上手的实用开源教程选题。"
+        }
+      ]
+    },
+    {
+      "key": "foryou",
+      "title": "For You 算法流精选",
+      "totalScanned": 37,
+      "timeSpan": "2026-12-30 00:27 UTC ~ 23:22 UTC（北京时间 12-30 08:27 ~ 12-31 07:22，近 24 小时保留 37/60 条）",
+      "overviewIntro": "今日算法流中“软件工厂（Software Factory）”工程化方法论与实操避坑内容尤为集中，同时涌现出前端 WebGL/动效突破与闭源 API 争议：",
+      "themes": [
+        {
+          "title": "Software Factory 与机械强制验证",
+          "detail": "@poteto 的 7 步“软件工厂”工作流在中文与英文圈持续刷屏：@0xCodez 详拆其 `DECIDE → ENFORCE → SPLIT → LAND → IMPROVE` 闭环（以 `oxc`、`stryker`、`Playwright`、`Bombadil` 等代码级机械检查替代易被遗忘的长提示词，双盲 2 Builder + 2 Reviewer 评审，单一 Lander 二分合并队列，一周主干提交 5,386 次仅回滚 3 次）；@lannieFaFa 与 @paper2parasol 也分别从架构分工和 7 个开源仓库角度进行了深度解读。"
+        },
+        {
+          "title": "基础设施、前端突破与账号保命指南",
+          "detail": "@CloudflareDev 推出专为 Agent 打造的**无状态浏览器**；@askKlaus 用 Opus 5.6 + GPT-6.3 Astra 在 5 天内纯 WebGL 代码手搓出电影级 3D 场景（非视频生成）；@op7418 展示 Astra 单目手机视频零绿幕 MR 特效；@thecreativesys 分享为 UI 注入弹簧动效与拟人光标的 Skill；@KernelAILab 实测利用 Google AI Pro 每月 $10 GCP 赠金零成本搭建俄勒冈静态 IP 防封号；@linyi64965449 介绍真机群控工具 Lusor（付款前弹窗人工确认）。"
+        },
+        {
+          "title": "行业争议、自媒体工作流与算力羊毛",
+          "detail": "@VictorTaelin 控诉预付 10 万美元遭 Anthropic 拦截研究提示词且拒绝退款（432 万曝光）；@inbetaforever 评 SpaceX 蒸馏 Claude 争议；自媒体侧出现 @HanZhang415188 的 Orca Bot 自动化运营复盘、@leaf_sanren 对 Mossdive 微信 1x 原速接管的实测对比 Skydive、@KairoJiang 分享 1.4 万张姿势/服装/三视图角色卡免下载直连库，以及 @DDJCXX 提醒 Google Flow 积分月底清零并附历史短片开源 Skill。"
+        }
+      ],
+      "picks": [
+        {
+          "handle": "@0xCodez",
+          "title": "Lauren Tan (@poteto) 2027「软件工厂」5 步架构全拆解：用代码强约束取代长提示词",
+          "url": "https://x.com/0xCodez/status/2138366337223414102",
+          "summary": "系统梳理 @poteto 团队实现周均 5,386 次主干提交（仅 3 次回滚）的工程体系：1）用 `design-principles` / `project-goals` / `empirical-research` 三页决策文档消除反复提问；2）将规则下沉为 `oxc` 自定义 lint、`stryker` 变异测试等硬检查；3）2 个隔离 Builder + 2 个不同模型盲审 Reviewer + `Playwright`/`Bombadil` 验收；4）单一 `Lander` 二分合并队列（全量测试从 22 分压到 2 分 38 秒）；5）用 `promptfoo` 对规则改动做盲测 A/B 验证。",
+          "reason": "与你深耕的 Harness Engineering（约束系统、隔离执行、自动化验证信号、沉淀规则）高度同频，堪称目前 X 上颗粒度最高的多 Agent 工程落地蓝图。"
+        },
+        {
+          "handle": "@KernelAILab",
+          "title": "防 Google 账号封禁：用 Pro 每月 $10 GCP 赠金零成本自建俄勒冈静态 IP 节点",
+          "url": "https://x.com/KernelAILab/status/2138283420513890479",
+          "summary": "针对机场 IP 跳变导致 Google 账号被封的痛点，实测用 Google AI Pro 每月附带的 $10 GCP 赠金，配合俄勒冈免费额度 `e2-micro` 机型自建独享静态 IP（约 $3.65/月全额抵扣，实付 $0），Google/Flow/Gemini API 延迟降至 ~1 秒；同时总结了关闭 AI Studio 结算防误烧赠金、分流锁定核心服务、多端共用单 IP 三条避坑细节。",
+          "reason": "对日常重度使用 Gemini、Antigravity 与 Flow 的国内开发者极度实用，实操步骤清晰且成本透明，是立即可用的基础设施保命指南。"
+        },
+        {
+          "handle": "@askKlaus",
+          "title": "Opus 5.6 + GPT-6.3 Astra 纯 WebGL 代码 5 天构建电影级 3D 交互场景",
+          "url": "https://x.com/askKlaus/status/2138261673022804210",
+          "summary": "作者仅凭 Opus 5.6 与 GPT-6.3 Astra 协作 5 天，完全不依赖 Blender 或游戏引擎，全场景由 WebGL 代码实时渲染，音效由 Suno 生成后经 Astra 重制，成片观感接近高质量视频生成但实为纯前端代码驱动。",
+          "reason": "精准踩中你的资深前端背景与“AI 创建网站/揭秘真实技术原理”的自媒体方向，非常适合拆解“看起来像视频生成、实际是 WebGL 代码渲染”的认知信息差。"
+        },
+        {
+          "handle": "@VictorTaelin",
+          "title": "预付 10 万美元遭 Anthropic 拦截研究提示词并拒退：闭源 API 风险警钟",
+          "url": "https://x.com/VictorTaelin/status/2138069426578805175",
+          "summary": "研究者公开控诉在向 Anthropic 预付 10 万美元用于 AI 研究后，对方单方面调整风控规则拦截其所有研究提示词且拒绝退款，引发超过 430 万浏览的行业大讨论，集中暴露了高度绑定闭源商业 API 的合规与可用性脆弱点。",
+          "reason": "从反面印证了你对闭源模型深度绑定风险的警惕，也能作为探讨“开源/多模型替代（如 Mastra 多模型路由）为何重要”的有力现实论据。"
+        },
+        {
+          "handle": "@HanZhang415188",
+          "title": "Orca Bot 全自动运营自媒体 7 天 200 万曝光复盘：10 步流程、7 项质检与短板",
+          "url": "https://x.com/HanZhang415188/status/2138157155551264912",
+          "summary": "公开用 Orca Bot 自动化运营自媒体账号的完整链路（近 7 天四平台播放 33.5 万、小红书曝光 200.8 万），包括模板化分镜、Orca 五件套配置、10 步执行流与 7 项自动化质检，并诚实复盘了当前流程存在的短板。",
+          "reason": "把多 Agent 编排与质检思路直接迁移到自媒体内容生产场景，既能启发你的 AI 账号提效，也符合你重视“复盘短板、不神化工具”的务实视角。"
+        }
+      ]
+    }
+  ]
+}

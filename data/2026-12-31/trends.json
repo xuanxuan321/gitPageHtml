@@ -1,0 +1,331 @@
+{
+  "date": "2026-12-31",
+  "fetchedAt": "2026-12-31 08:01 CST",
+  "platforms": [
+    "AIbase 日报",
+    "36氪",
+    "Product Hunt",
+    "GitHub Trending",
+    "小红书",
+    "抖音",
+    "YouTube",
+    "X (Twitter)"
+  ],
+  "editorialLead": "2026 年收官日全网 AI 圈呈现**“Coding Agent 工程化成熟”与“多模态实时交互降维打击”**双线爆发——工程侧，`cursor/plugins` 登顶 GitHub 榜首、`@poteto` 公开月合万级 PR 的“通宵软件工厂”7 步配置（44 万+ 围观），腾讯混元甚至开源 `Hypa` 用 5 个接口复用 Coding Harness 指挥物理机器人；交互与 C 端侧，国内首个全双工控电脑 `Mossdive` 正面对标 OpenAI Skydive，Codex Cloud 上线手机端 iOS 实时预览，免费版 Gemini 凭借 `Helium` 模型与暗号玩法再度收割大众高赞收藏。",
+  "topPick": {
+    "title": "《44 万人围观！她公开了“通宵软件工厂”7 步配置：一个人月合 3127 个 PR，回滚率仅 1/200》",
+    "reason": "12 月 29 日在 X 平台引发 44.8 万+ 浏览、4,784 点赞的高热讨论，既有极具冲击力的真实团队战绩（月合并 PR 从 809 涨至 10,926、回滚率约 1/200），又直击所有人“想让 Agent 通宵干活却怕产出一堆垃圾代码”的核心痛点，其中“无录屏验证不合并”与“把错题转成 167 条 Lint 规则”的实战心法极具收藏与二次创作价值。",
+    "sourceLabel": "X 平台通宵软件工厂 7 步拆解原帖",
+    "sourceUrl": "https://x.com/libhhv/status/2137916304212574469"
+  },
+  "items": [
+    {
+      "order": 1,
+      "categoryKey": "feature",
+      "categoryName": "AI 新功能速递",
+      "title": "Codex Cloud 上线手机端 iOS/iPad 实时预览：不用电脑也能边聊边试玩 App",
+      "difficulty": "🟢 零代码小白即用",
+      "fact": "OpenAI 开发者团队宣布旗下 **Codex Cloud** 新增 iPhone 与 iPad 应用实时预览功能，已向 ChatGPT Plus、Pro 与 Business 订阅用户开放。用户无需配置 Xcode，直接在手机聊天界面描述需求，即可在旁侧预览窗口实时生成界面并试玩（官方演示一句提示词即可为滑板游戏加入后空翻按钮并立即体验）。该预览基于云端与浏览器 SwiftUI 子集运行，若需正式打包签名上架 App Store 仍需 Mac 版 Xcode。",
+      "audience": "iOS 独立开发者 / 产品经理 / 零基础 App 创意玩家 / 效率测评博主",
+      "painPoint": "以前在手机上指挥 AI 写 iOS 应用只能纯看代码或遥控本地 Mac，无法在通勤路上直接点开交互原型体验效果。",
+      "value": "“不装 Xcode、在手机上边聊边玩自己做的 iOS 小应用”极具视觉反差与破圈传播力，天然适合做成 1 分钟通勤实操演示视频。",
+      "titleSuggestions": [
+        "《不用电脑、不装 Xcode！OpenAI 把 iPhone 应用实时预览塞进手机里了》",
+        "《在地铁上用嘴做了一款 iOS 小游戏？实测 Codex Cloud 手机端实时预览到底能干嘛》"
+      ],
+      "hook": "以后做 iPhone 应用可能连电脑都不用开了——现在在手机上跟 AI 聊两句，旁边直接弹出可试玩的 App 界面！",
+      "outline": "通勤手机开发痛点引入 → 实测 Codex Cloud 聊天+侧边实时试玩效果 → 客观说明边界（浏览器 SwiftUI 子集，正式上架仍需 Mac） → 行动号召（评论区分享你想手搓的第一个 App）。",
+      "gettingStarted": "需订阅 ChatGPT Plus / Pro / Business，在 Codex Cloud 发起 SwiftUI 原型任务后即可点开对话旁的实时预览窗口试玩，适合快速验证交互 Demo。",
+      "platformHeat": "AIbase 12 月 29 日日报重点收录，开发圈热议“移动端 Vibe Coding 闭环”。",
+      "sources": [
+        {
+          "label": "AIbase 新闻详情",
+          "url": "https://www.aibase.com/zh/news/43148"
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "categoryKey": "feature",
+      "categoryName": "AI 新功能速递",
+      "title": "国产首个全双工控电脑 Agent「Mossdive（纸飞机）」上线内测：边听边看边操作",
+      "difficulty": "🟡 低门槛配置",
+      "fact": "12 月 30 日，模思智能（MOSS）正式推出国内首个全双工语音控电脑系统 **Mossdive（纸飞机）**，现已上线 MosMos macOS 桌面端内测。基于自研 **MOSS-Live** 底座，Mossdive 实现了“边听、边看、边说、边操作”四件事 **1× 原速同步进行**——它能在看懂屏幕的同时跨软件完成打开网易云放歌、操作专业软件等任务，且干活途中用户随时开口插话就能立即打断与微调。",
+      "audience": "Mac 效率党 / 3D 建模与剪辑从业者 / AI 产品经理 / 科技博主",
+      "painPoint": "传统 Computer Use 属于“发完指令干等跑完”的半双工模式，AI 一旦点歪了很难在过程中用自然语言实时喊停纠偏。",
+      "value": "精准对标 OpenAI Skydive 且放出 10 组 1× 原速实测，一句“2027 年所有专业软件都值得用听懂人话重构一遍”极易引发产品圈和设计圈深度共鸣。",
+      "titleSuggestions": [
+        "《正面硬刚 OpenAI Skydive！国产首个“边听边看边控电脑”的 AI 纸飞机上线，全程没碰鼠标》",
+        "《以后学 Blender 和剪辑不用背快捷键了？全双工控电脑 Agent 实测：动嘴随时打断它干活！》"
+      ],
+      "hook": "注意看，下面这段演示全程 1 倍原速没开加速——我只是动动嘴，AI 边听我说话边帮我操作 Mac 放歌、改操作，还能随时喊停！",
+      "outline": "1× 原速演示引入 → 拆解全双工与传统 AI 控电脑的核心代差 → 畅想专业软件（Blender/剪辑/CAD）语音重构前景 → 内测体验动态指路（CTA）。",
+      "gettingStarted": "目前已上线 MosMos macOS 桌面端内测（需向官方申请内测邀请码），可先结合官方 10 组 1× 原速演示视频拆解交互场景。",
+      "platformHeat": "12 月 30 日 X 平台官方发布 10 组演示，国内 AI Builder 解读帖收获 **1.58 万+ 浏览**。",
+      "sources": [
+        {
+          "label": "X 官方发布原帖",
+          "url": "https://x.com/MOSS_Global/status/2138114091411722628"
+        },
+        {
+          "label": "AI Builder 实测解读",
+          "url": "https://x.com/MinLiBuilds/status/2138119974053093607"
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "categoryKey": "feature",
+      "categoryName": "AI 新功能速递",
+      "title": "Kimi K3.2Flash API 正式上线：首创 5 档推理强度可控，缓存命中仅 0.04 元/百万 Token",
+      "difficulty": "🟡 低门槛配置",
+      "fact": "12 月 28 日，Kimi 开放平台正式上线 **Kimi K3.2Flash** 商用 API（`platform.kimi.com`），距离模型发布仅隔 6 天。接口支持 `low / medium / high / xhigh / max` 共 **5 档推理强度**（`reasoning_effort`）调节，让开发者在响应速度与思考深度间按需分配预算；定价输入 2 元/百万 Token、输出 8 元/百万 Token，**命中缓存的输入低至 0.04 元/百万 Token（仅为原价 2%）**。",
+      "audience": "Agent 开发者 / 独立开发创业者 / 企业 AI 工程团队 / 成本敏感型玩家",
+      "painPoint": "Agent 跑长上下文与固定系统提示词时账单飙升，且简单任务与复杂任务无法灵活切换推理深度。",
+      "value": "“5 档推理油门 + 2% 骨折级缓存输入价”直接给出生产级降本解法，非常适合做成开发者性价比对比或实战接入手册。",
+      "titleSuggestions": [
+        "《缓存输入只要 4 分钱？！Kimi K3.2Flash API 上线，自带 5 档推理强度省钱到离谱》",
+        "《别再用一刀切的推理模型烧钱了！手把手教你用 5 档 reasoning_effort 给 Agent 降本 80%》"
+      ],
+      "hook": "跑 Agent 最怕重复带几万字提示词把 API 费烧穿？Kimi 刚上的这个接口，直接把命中缓存的价格打到了每百万 Token 四分钱！",
+      "outline": "Agent 推理账单痛点 → 拆解 5 档 `reasoning_effort` 参数用法（常规首选 `medium/high`，避免 `max` 过度思考） → 0.04 元缓存价最佳适用场景 → 接入文档指路（CTA）。",
+      "gettingStarted": "登录 `platform.kimi.com` 获取 API Key 后参照官方 Quickstart 配置 `reasoning_effort`，固定系统提示词的多轮 Agent 负载可直接吃满 98% 缓存折扣。",
+      "platformHeat": "AIbase 12 月 29 日日报重点收录，引发开发者社区对分级推理预算与缓存降本的热议。",
+      "sources": [
+        {
+          "label": "AIbase 新闻详情",
+          "url": "https://www.aibase.com/zh/news/43146"
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "categoryKey": "tool",
+      "categoryName": "新颖实用 AI 工具",
+      "title": "Impeccable：13 万星开源 Coding Agent“审美外挂”，一键根除 AI 网页廉价感",
+      "difficulty": "🟡 低门槛配置",
+      "fact": "近期霸榜 GitHub Trending 的开源项目 **pbakaus/impeccable**（累计 **133,977 Stars**），专为解决 AI 生成网页千篇一律的“廉价模板味（AI slop）”而生。只需在项目目录执行 `npx impeccable install`，即可为 Claude Code、Codex CLI、Google Antigravity、Gemini CLI、Cursor 等近 20 款主流工具注入专业设计词汇，并通过自带的 `critique` 与 `audit` 指令在发货前自动完成页面审美审计与优化。",
+      "audience": "Vibe Coding 玩家 / 独立开发者 / 建站接单自由职业者 / 产品经理",
+      "painPoint": "用 AI 生成的网站虽然功能正常，但满屏蓝紫渐变和塑料卡片，客户一眼就能认出是 AI 糊出来的半成品。",
+      "value": "13 万+ Stars 背书 + 极强的“使用前 vs 使用后”视觉对比冲击力 + 支持全主流工具零账号一键安装，收藏与转发潜力极高。",
+      "titleSuggestions": [
+        "《13 万星开源“去 AI 味”神器！一行命令装进 Claude Code 和 Antigravity，手搓网页直接变高级》",
+        "《为什么你用 AI 做的网站一眼廉价？因为你没给 Agent 装上这套专业设计词典》"
+      ],
+      "hook": "左边是你平时用 AI 写的土味卡片网页，右边是装了这行命令后它自己重构出的出版级页面——这差距只需要 10 秒钟！",
+      "outline": "展示典型“AI 廉价风”网页痛点 → 介绍 `impeccable` 的工作方式（专业设计词汇 + `critique/audit` 自审） → 同一需求安装前后对比 → 安装命令汇总（CTA）。",
+      "gettingStarted": "无需注册账号，在项目根目录运行 `npx impeccable install`，重启编程工具后执行 `/impeccable init`（Codex 为 `$impeccable init`）即可调用。",
+      "platformHeat": "GitHub Trending 今日 **Rank #5**，累计 **133,977 Stars**、8,202 Forks，单日新增 **+1,065 Stars**。",
+      "sources": [
+        {
+          "label": "GitHub - pbakaus/impeccable",
+          "url": "https://github.com/pbakaus/impeccable"
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "categoryKey": "tool",
+      "categoryName": "新颖实用 AI 工具",
+      "title": "workflou & Left on README：今日登榜 Product Hunt 的两款 Vibe Coding 救星",
+      "difficulty": "🟢 零代码小白即用",
+      "fact": "今日（12 月 31 日）Product Hunt 新品榜第 2、第 3 名双双瞄准了 AI 写代码普及后的真实后遗症：**workflou**（Rank #2）主打“AI 写好了你的应用，现在看清它到底怎么运转”，帮非技术背景的创作者可视化理解应用逻辑流；**Left on README**（Rank #3）则可统计分析你平时对待 Coding Agent 的交互方式，以及对话背后烧掉了多少真实成本。",
+      "audience": "Vibe Coding 非技术创业者 / 频繁调用 AI 编程的开发者 / 效率工具测评号",
+      "painPoint": "靠自然语言聊出一个能跑的 App 后，既不敢动手改里面的逻辑（看不懂代码流转），也对真实 Token 花销毫无概念。",
+      "value": "将海外新品榜紧邻的两款热榜产品组合成“AI 编程后的两个必备后视镜”，切入点新颖扎心，评论区极易引发晒成本与聊翻车经历的互动。",
+      "titleSuggestions": [
+        "《AI 帮你把 App 写完之后呢？今天登榜海外热榜的两款工具，专治“看不懂代码”和“盲目烧钱”》",
+        "《测测你平时是怎么“PUA”你的 Coding Agent 的！今天 Product Hunt 第三名太扎心了》"
+      ],
+      "hook": "用 AI 写出一个能跑的软件很容易，但你敢说你真的看懂它里面怎么流转的、又为你烧掉了多少冤枉钱吗？",
+      "outline": "Vibe Coding “只生不管”尴尬现状 → 工具一 `workflou`（拆解生成应用的运行架构） → 工具二 `Left on README`（复盘 Agent 交互习惯与成本） → 试用指路与投票互动（CTA）。",
+      "gettingStarted": "直接通过 Product Hunt 今日榜单页面跳转到官网体验，建议在刚用 AI 跑完一个项目后做一次架构梳理与成本复盘。",
+      "platformHeat": "Product Hunt 12 月 31 日新品榜 **Rank #2（workflou）** 与 **Rank #3（Left on README）**。",
+      "sources": [
+        {
+          "label": "Product Hunt - workflou",
+          "url": "https://www.producthunt.com/products/workflou"
+        },
+        {
+          "label": "Product Hunt - Left on README",
+          "url": "https://www.producthunt.com/products/left-on-readme"
+        }
+      ]
+    },
+    {
+      "order": 6,
+      "categoryKey": "tool",
+      "categoryName": "新颖实用 AI 工具",
+      "title": "Agent Sprite Forge：单日暴涨 2300+ 星！免 API Key 让 Agent 一句话做出可玩 2D 游戏",
+      "difficulty": "🟡 低门槛配置",
+      "fact": "冲上今日 GitHub Trending 总榜第 2 名的开源技能项目 **0x0funky/agent-sprite-forge**，是一套适配 Claude Code、Codex、Grok 与 Google Antigravity 的 2D 游戏创作 Skills。它能把用户的一句游戏创意直接变成成套的 2D 角色美术、动作序列帧（Moves）、地图资源，甚至直接打包生成**可在浏览器中立刻游玩的小游戏**，且无需额外购买生图 API Key，一个现有 AI 会员订阅即可跑通。",
+      "audience": "独立游戏爱好者 / 自媒体科普博主 / AI 编程入门玩家 / 亲子创意教育家长",
+      "painPoint": "让 AI 写小游戏时，逻辑代码跑通了但画面全靠丑陋色块凑数，想配齐统一画风的角色动作和地图往往需要反复抽卡切图。",
+      "value": "“免额外 API Key + 角色动作地图一条龙 + 浏览器直接开玩”，实机试玩画面极度吸睛，是绝佳的短视频互动科普选题。",
+      "titleSuggestions": [
+        "《单日暴涨 2300 星！免 API Key，用这组开源技能让 AI 直接吐出角色动画和可玩小游戏》",
+        "《别再用方块凑数了！GitHub 榜二神器让 Claude Code 和 Antigravity 变身 2D 游戏工作室》"
+      ],
+      "hook": "以前让 AI 写小游戏，主角永远是个只会跳的小方块——今天 GitHub 涨星榜第二的项目，直接让它连角色动作、地图带游戏一锅端！",
+      "outline": "对比传统 AI 游戏“色块画风”痛点 → 介绍 `agent-sprite-forge` 一站式能力（角色/动作/地图/可玩成品） → 现场演示一句话出游戏并试玩 → 免 API Key 优势总结（CTA）。",
+      "gettingStarted": "仓库自带简体中文文档，将技能配置接入 Claude Code / Codex / Antigravity 后，按 Quickstart 提示直接描述游戏玩法和风格即可生成。",
+      "platformHeat": "GitHub Trending 今日 **Rank #2**，累计 **14,738 Stars**、1,188 Forks，单日新增 **+2,326 Stars**。",
+      "sources": [
+        {
+          "label": "GitHub - 0x0funky/agent-sprite-forge",
+          "url": "https://github.com/0x0funky/agent-sprite-forge"
+        }
+      ]
+    },
+    {
+      "order": 7,
+      "categoryKey": "tip",
+      "categoryName": "实用 AI 提效技巧",
+      "title": "Gemini 免费版迎来 Helium 模型大升级：“暗号切换”+ 7 大保姆级零成本玩法",
+      "difficulty": "🟢 零代码小白即用",
+      "fact": "12 月 30 日 YouTube 爆火教程实测：Google 已将 12 月 18 日发布的新模型 **Helium** 全面下放给免费版 Gemini（第三方评测 55 分追平 Claude Opus 5.5，每 5 小时自动补满额度）。视频拆解了 7 大零付费神器用法，包括**“固定指示 + 暗号切换”**（默认用 5 句白话先讲结论，只要在句首打“马铃薯”就立刻切换为严厉挑刺模式）、**画布直出跨年烟火/家具尺寸排布小工具**，以及**改图加一句“狗不要变”锁定主体**。",
+      "audience": "不想乱开付费会员的上班族 / 学生党 / AI 轻度日常用户 / 生活效率博主",
+      "painPoint": "每月买多个 AI 会员浪费钱，同时苦恼 AI 回复动辄两页废话、P 图时经常把原本主角的脸和毛色改歪。",
+      "value": "“先别花钱订 AI，免费版每 5 小时刷新且追平旗舰”本身就是超级刚需，“马铃薯暗号”与“狗不要变”等可秒抄口诀极易引爆转发。",
+      "titleSuggestions": [
+        "《先别花钱开会员！免费版 Gemini 换上 Helium 模型后突然起飞，这 7 个隐藏用法太香了》",
+        "《一个“马铃薯”暗号让 AI 瞬间变严厉？把免费 Gemini 调教成顶配私人助手的保姆级教程》"
+      ],
+      "hook": "想花钱订阅 AI 会员的人先停一下！你手里的免费版 Gemini 最近刚刚悄悄换上了新大脑，每 5 小时白送一次满血额度！",
+      "outline": "Helium 免费下放与额度实测 → 3 个高能场景演示（跨年名字烟火 + 沙发尺寸布局 + “狗不要变”改图） → 必学“5 句结论 + 马铃薯暗号挑刺”设置教学 → 行动号召（收藏自测）。",
+      "gettingStarted": "点击左下角设置 → 个人化智慧服务 →「给 Gemini 的指令」，新增“先讲结论五句白话”与“开头输入暗号则专门挑毛病”两条规则；换话题记得新开对话更省额度。",
+      "platformHeat": "YouTube 频道“可波 AI 白话”发布仅 1 天收获 **58,964 次观看**。",
+      "sources": [
+        {
+          "label": "YouTube 保姆级实测原视频",
+          "url": "https://www.youtube.com/watch?v=KdUXdlMGMV4"
+        }
+      ]
+    },
+    {
+      "order": 8,
+      "categoryKey": "tip",
+      "categoryName": "实用 AI 提效技巧",
+      "title": "别再跟 AI 说“再真实一点”了！12 个专业视觉关键词，直接拉开画面质感差距",
+      "difficulty": "🟢 零代码小白即用",
+      "fact": "12 月 28 日发布在小红书的高赞高藏笔记（博主“料到Ai”）直击视觉创作者通病：面对发假的 AI 画面，反复让 AI“再真实一点、再高级一点”几乎无效，因为模型听不懂抽象形容词。作者在同一条拉力赛赛道场景下做对照试验，将 **12 个提升画面真实感的专业摄影与渲染关键词**逐个叠加进去，直观展示了同一画面从“假质感”蜕变为“实拍质感”的惊人反差。",
+      "audience": "AI 视频与绘图创作者 / 电商设计师 / Vibe Coding 动画玩家 / 提示词学习者",
+      "painPoint": "明明一眼看出 AI 画面很假，却说不出专业名称，只能盲目抽卡反复说“再真实一点”导致算力全浪费。",
+      "value": "以“否定错误做法 ❌ + 同赛道对照实测 ✅”呈现，教学直观、视觉反差拉满，天然适合沉淀为高收藏干货贴。",
+      "titleSuggestions": [
+        "《别再求 AI“再真实一点”了❌ 换上这组专业摄影词，画面直接从塑料变电影》",
+        "《为什么你做的 AI 视频总有“塑料感”？同一条赛道实测，加进真实感关键词前后差距有多大》"
+      ],
+      "hook": "是不是每次看 AI 生成的视频，总觉得假得要命却说不出哪里假，只能一遍遍跟它说“再真实一点”？",
+      "outline": "戳破“再真实一点”无效玄学 → 同赛道叠加专业关键词的前后对比实测 → 拆解光影/材质/镜头/环境粒子等核心词库 → 行动号召（点赞收藏对照词卡）。",
+      "gettingStarted": "撰写图像或视频提示词时，把“真实、高级、有质感”全部替换为具体的物理光学与摄影词（如镜头参数、材质微瑕、光影衰减、空气微尘、动态模糊）。",
+      "platformHeat": "小红书发布 2 天收获 **9,311 点赞、8,563 收藏、307 评论**（收藏/点赞比近 1:1）。",
+      "sources": [
+        {
+          "label": "小红书高赞高藏原笔记",
+          "url": "https://www.xiaohongshu.com/search_result/6b32530300000000250389b3?xsec_token=ABfnnMpElm0kfOWzka9D_19O-XNCQmUt-zXj-Cn6PoyPg=&xsec_source="
+        }
+      ]
+    },
+    {
+      "order": 9,
+      "categoryKey": "tip",
+      "categoryName": "实用 AI 提效技巧",
+      "title": "Google 设计套件 + Antigravity 10 大免费技能组合：一套标准让 AI 做出高级创意网站",
+      "difficulty": "🟡 低门槛配置",
+      "fact": "12 月 30 日晚间 X 平台热传一套结合 **Google Design Kit 与 Antigravity** 的 10 大免费技能清单：不再靠临场手写长提示词碰运气，而是为 Agent 直接装配专业设计系统与前端规范。包括 **Gemini Frontend Design**（去 AI 味）、**Extract Design MD**（从现有好网站提取规范）+ **DESIGN.md**（固化品牌视觉）、**Atmospheric Glass**（玻璃拟态）、**Nano Banana Parallax**（2.5D 视差滚动）以及 **Modern Web Guidance / A11y / Remotion** 等技能。",
+      "audience": "Antigravity 用户 / AI 全栈开发者 / 独立产品设计师 / 技术流博主",
+      "painPoint": "每开一个新网页项目都要重新口述配色、字体和交互规范，耗时且极易风格跑偏。",
+      "value": "展示了“先用 `Extract Design MD` 提炼参考站规范 → 写入 `DESIGN.md` → 挂载设计技能开干”的工业化前端提效工作流，清单感极强。",
+      "titleSuggestions": [
+        "《别再靠提示词碰运气做网页了！给 Antigravity 装上这 10 个免费设计技能，质感直接起飞》",
+        "《从“照抄大站设计规范”到做出 2.5D 视差官网：2027 年最强 AI 前端设计技能包盘点》"
+      ],
+      "hook": "顶级 AI 玩家做网站根本不是靠背几百字提示词，而是直接把这 10 套免费设计技能和规范塞进 Agent 的工具箱里！",
+      "outline": "为什么长提示词依然做不好前端 → 演示核心三连招（`Extract Design MD` 萃取参考站 → `DESIGN.md` 固化 → 前端/视差/无障碍技能协同） → 10 大免费技能速览 → 行动号召（保存清单）。",
+      "gettingStarted": "可先找一个审美在线的目标网站，用 `Extract Design MD` 抽取色彩、排版与间距规则存入项目 `DESIGN.md`，再搭配 `Modern Web Guidance` 指导 Agent 实现。",
+      "platformHeat": "X 平台发布不到一天收获 **41,611+ 浏览、464 点赞、43 转发**。",
+      "sources": [
+        {
+          "label": "X 原帖技能清单",
+          "url": "https://x.com/RealMarvelX/status/2138309433088176195"
+        }
+      ]
+    },
+    {
+      "order": 10,
+      "categoryKey": "agent",
+      "categoryName": "AI 编程与 Agent 落地",
+      "title": "前 GitHub 工程师土豆姐公开「通宵软件工厂」7 步配置：月合 1 万+ PR、回滚率仅 1/200",
+      "difficulty": "🔴 进阶开发 / 架构思维",
+      "fact": "12 月 29 日 X 平台全网刷屏的 Agent 落地标杆案例：工程师 `@poteto` 公开了团队跑通“通宵软件工厂”的 **7 个步骤与 7 个开源仓库**，将团队月合并 PR 从 809 推升至 **10,926**（个人单月 3,127 PR，回滚率约 **1/200**）。核心设计包括：由不写代码的主管 Bot（Matcha）统筹派活；配备含 60 个技能的 `pstack`；死守**“无录屏验证绝对不合并”**（Verific + Playwright + Bombadil 自动破坏性找茬）；把踩过的坑转化为 167 条静态 Lint 规则并删除错误示范，最后才开启夜班自主合码。",
+      "audience": "AI 研发团队负责人 / 独立开发者 / 高阶 Coding Agent 用户 / 行业观察博主",
+      "painPoint": "让 Agent 无人值守干活，最怕第二天醒来发现“AI 说改好了但按钮根本点不动”，或把错误示范复制到上百个文件里。",
+      "value": "44 万+ 浏览的现象级工程实战复盘，完整给出了“分工、录屏验收、错题转规则、安全红线（登录/支付必人工审）”的工业级答案。",
+      "titleSuggestions": [
+        "《44 万人围观！她公开了“通宵软件工厂”7 步配置：一个人月合 3127 个 PR，回滚率仅 1/200》",
+        "《别让 AI 半夜瞎写垃圾代码了！看顶级团队如何用“无录屏不合并 + 167 条规则”驯服 Agent》"
+      ],
+      "hook": "睡前对 AI 说一句“我要睡了，天亮前把这批需求全合并”——她靠这套配置一个人一个月合并了 3127 个 PR，出错回滚率却只有两百分之一！",
+      "outline": "震撼战绩引入（809 → 10,926 PR） → 指出真正瓶颈在验收与规则沉淀 → 精讲 4 大核心工程机制（Matcha 分工 / 录屏验收 / 错题转 Lint / 安全红线） → 开源仓库清单指引（CTA）。",
+      "gettingStarted": "切忌跳过验收直接开夜班模式；建议按“先建自动化操作录屏验收 → 再把踩坑写成静态 Lint 规则 → 锁定登录/支付人工审批”三步逐步放权。",
+      "platformHeat": "X 平台中文深度拆解贴收获 **44.8 万+ 浏览、4,784 点赞、632 转发**。",
+      "sources": [
+        {
+          "label": "X 平台中文拆解原帖",
+          "url": "https://x.com/libhhv/status/2137916304212574469"
+        }
+      ]
+    },
+    {
+      "order": 11,
+      "categoryKey": "agent",
+      "categoryName": "AI 编程与 Agent 落地",
+      "title": "Cursor 官方插件规范 `cursor/plugins` 登顶 GitHub 榜首：自动沉淀 AGENTS.md 记忆",
+      "difficulty": "🟡 低门槛配置",
+      "fact": "今日登顶 GitHub Trending 总榜第 1 名的 **cursor/plugins**，是 Cursor 官方开源的插件规范（`.cursor-plugin/plugin.json`）与官方插件合集。其中最吸睛的三款官方插件包括：**Continual Learning**（从对话记录增量提炼高信噪比条目，自动更新 `AGENTS.md` 长期记忆）、**Thermos**（启动多子 Agent 并行执行深度安全与代码质量核爆级审查）以及 **Cursor Team Kit**（打通 CI、Code Review 与本地自动化的团队流）。",
+      "audience": "Cursor 用户 / 研发效能工程师 / Agent 插件开发者 / AI 编程博主",
+      "painPoint": "项目里的 `AGENTS.md` 规则靠人工手写总是很快过时，且复杂分支提交前的安全与质量审查极耗人力。",
+      "value": "GitHub 今日总榜 Rank #1，直观展现了 AI IDE 向“标准化插件 + 对话自我进化记忆 + 多 Agent 并行审计”迈进的最新行业格局。",
+      "titleSuggestions": [
+        "《登顶 GitHub 第一！Cursor 官方插件库开源：能让 AI 从对话里自己升级 AGENTS.md 了》",
+        "《别再手写规则文档了！拆解 Cursor 官方开源的 3 个神级团队插件（含多 Agent 核爆级审计）》"
+      ],
+      "hook": "今天冲上 GitHub 趋势榜第一的 Cursor 官方插件库里，藏着一个能让 AI 自动从聊天记录里给自己写记忆规则的黑科技！",
+      "outline": "GitHub 总榜第一背景引入 → 拆解 3 大硬核官方插件（Continual Learning 自动写记忆 / Thermos 并行深审 / Team Kit） → 如何复用或魔改插件规范 → 行动号召（收藏仓库）。",
+      "gettingStarted": "每个插件均位于仓库根目录独立文件夹中，可直接参考 `continual-learning/` 与 `thermos/` 的结构与提示词逻辑，快速迁移到团队项目。",
+      "platformHeat": "GitHub Trending 今日总榜 **Rank #1**，累计 **32,613 Stars**、3,445 Forks，单日暴涨 **+2,574 Stars**。",
+      "sources": [
+        {
+          "label": "GitHub - cursor/plugins",
+          "url": "https://github.com/cursor/plugins"
+        }
+      ]
+    },
+    {
+      "order": 12,
+      "categoryKey": "agent",
+      "categoryName": "AI 编程与 Agent 落地",
+      "title": "腾讯混元开源物理智能体框架 Hypa：5 个极简接口复用 Claude Code/Codex，成功率翻倍",
+      "difficulty": "🔴 进阶开发 / 架构思维",
+      "fact": "12 月 28 日，腾讯混元开源物理智能体框架 **Hypa（Hunyuan Physical Agent）** 及 Hy4-Hypa 模型。团队提出极具突破性的架构思路：既然 Claude Code、Codex 等 Coding Agent 已具备成熟的推理与长程规划能力，控制物理世界的 Robot-Use Agent 无需重造轮子，只需固定现有 Coding Agent Harness，通过 `/spec`、`/status`、`/observe`、`/act`、`/finish` **5 个极简接口**即可接入物理场景。基准实测平均成功率从 **34.0% 跃升至 64.7%**，单任务成本从 **$1.28 降至 $0.52**。",
+      "audience": "Agent 架构师 / 具身智能开发者 / 技术商业分析博主 / 硬核 AI 关注者",
+      "painPoint": "数字智能体与物理机器人智能体长期割裂，后者从零搭建规划与工具调用底座试错成本极高。",
+      "value": "“直接拿写代码的 Coding Agent 底座去驱动物理机器人，成功率翻倍、成本砍半”，兼具极强技术洞察与跨界破圈科普价值。",
+      "titleSuggestions": [
+        "《把写代码的 Agent 直接拿去开机器人？腾讯混元开源 Hypa：5 个接口让成功率翻倍、成本砍半！》",
+        "《具身智能迎来“Coding Agent 时刻”：为什么未来机器人大脑可以直接复用编程智能体底座？》"
+      ],
+      "hook": "你敢信吗？以后控制现实世界机器人的大脑，可能就是你每天用来写代码的 Claude Code 和 Codex 同一套底座！",
+      "outline": "Coding Agent 与机器人跨越融合的契机 → 拆解 Hypa 四层架构与 5 个极简接口设计 → 硬核基准数据对比（成功率 34%→64.7%，轮数 66→18，成本降近 60%） → 行业意义总结（CTA）。",
+      "gettingStarted": "适合关注 Agent 系统解耦与 MCP/Tool 接口设计的高阶开发者，重点借鉴其“Model + Harness + Embodiment + Physical Scene”分层与极简接口思想。",
+      "platformHeat": "AIbase 12 月 29 日日报重点报道，RoboDojo 与 RoboTwin2.0C2R 基准交互轮数由 66 轮降至 18 轮、耗时减半。",
+      "sources": [
+        {
+          "label": "AIbase 深度报道详情",
+          "url": "https://www.aibase.com/zh/news/43144"
+        }
+      ]
+    }
+  ]
+}
