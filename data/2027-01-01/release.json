@@ -1,0 +1,40 @@
+{
+  "date": "2027-01-01",
+  "checkedAt": "2027-01-01 08:02 CST",
+  "filterNote": "仅关注新功能，已过滤 Bug 修复与常规优化增强",
+  "tools": [
+    {
+      "key": "antigravity-2",
+      "name": "Antigravity 2.0",
+      "from": "2.43.1",
+      "to": "2.43.1",
+      "note": "暂无新版本发布（当前最新版本仍为 v2.43.1）。",
+      "features": []
+    },
+    {
+      "key": "antigravity-cli",
+      "name": "Antigravity CLI",
+      "from": "1.6.6",
+      "to": "1.6.7",
+      "features": [
+        "[v1.6.7] 为 `agy conversations clean` 新增 `--hidden` 和 `--agent`（支持逗号分隔或重复传入）过滤参数，用于删除在会话列表中隐藏的根会话（如工作流 worker）或匹配指定代理名称的会话及其子代理；两者可与 `--older-than`、`--keep-recent` 和 `--min-size` 组合使用（不支持与显式指定的会话 ID 混用），并会自动跳过已固定（pinned）、已加星标（starred）或其关联祖先已固定/加星标的子树。"
+      ]
+    },
+    {
+      "key": "openai-ecosystem",
+      "name": "OpenAI 生态",
+      "from": "2026-12-23",
+      "to": "2026-12-23",
+      "note": "暂无新版本发布（当前最新更新日期仍为 2026-12-23）。",
+      "features": []
+    },
+    {
+      "key": "claude-code",
+      "name": "Claude Code",
+      "from": "v2.1.358",
+      "to": "v2.1.358",
+      "note": "暂无新版本发布（当前最新版本仍为 v2.1.358）。",
+      "features": []
+    }
+  ]
+}

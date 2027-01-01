@@ -1,0 +1,354 @@
+{
+  "date": "2027-01-01",
+  "fetchedAt": "2027-01-01 08:01 CST",
+  "platforms": [
+    "AIbase 日报",
+    "36氪",
+    "Product Hunt",
+    "GitHub Trending",
+    "小红书",
+    "抖音",
+    "YouTube"
+  ],
+  "editorialLead": "2027 年元旦开篇，AI 圈的焦点正从“卷聊天”彻底转向**“多模态端侧落地”与“可掌控的 Agent 工程资产”**——一边是 **Sand AI 482B 音画同出开源模型 MAGI-2**、**面壁 MiniCPM-o 5.5 端侧全双工**以及 **腾讯 WorkBuddy 三大模型两周限免**把高阶能力拉到平民门槛；另一边，**Agent Sprite Forge 登顶 GitHub 榜首**引爆“AI 游戏元年”热议，而 **Anthropic 隐私风波与全球程序员 MITNC 反击**则提醒所有创作者与开发者：把 Skills、Prompt 与共用大脑沉淀在自己手里才是硬道理。",
+  "topPick": {
+    "title": "《1.5 万星登顶 GitHub 第一！用 Claude Code 一句话做出 8 种画风 2D 游戏，无需 API Key 直接玩！》",
+    "reason": "GitHub Trending 今日总榜 Rank #1（单日暴涨 +1,260 Stars），恰好与 36氪《2027年，很可能是AI游戏元年？》形成跨平台话题共振；仓库自带 8 种画风同场战斗的震撼演示与在线可玩游戏《HUNDRED BONES》，不需要额外 API Key 即可实操复现，视觉冲击力极强，元旦假期出片最易破圈。",
+    "sourceLabel": "GitHub - 0x0funky/agent-sprite-forge",
+    "sourceUrl": "https://github.com/0x0funky/agent-sprite-forge"
+  },
+  "items": [
+    {
+      "order": 1,
+      "categoryKey": "feature",
+      "categoryName": "AI 新功能速递",
+      "title": "腾讯 WorkBuddy 同步上线 DeepSeek-V4.1-Flash 与 GLM-5.3-Flash：三大模型集体两周限免",
+      "difficulty": "🟢 零代码小白即用",
+      "fact": "12 月 31 日，腾讯旗下办公与开发智能体工作台 **WorkBuddy** 宣布推出多款大模型限免活动：在原有 `Hy4.1flash` 限免延续至 2027 年 1 月 31 日的基础上，同步上线 **DeepSeek-V4.1-Flash** 与智谱 **GLM-5.3-Flash**，并于 12 月 31 日至 2027 年 1 月 14 日开启为期两周的全量限免。活动覆盖 WorkBuddy 个人版与企业旗舰版，支持 **1M 超长上下文窗口**与原生多模态理解，限免期间每日赠送免费额度。",
+      "audience": "国内职场打工人 / 编程初学者 / 学生党 / 国产 AI 工具深度用户",
+      "painPoint": "海外 AI 会员价格高、网络与支付门槛麻烦，很多新手想体验 1M 长上下文和多模型对比却舍不得同时充三家会员。",
+      "value": "“国内大厂直连 + 三款主力大模型齐聚 + 两周免费白嫖”，属于典型的元旦假期低门槛薅羊毛与实测对比选题，极易获得高收藏与评论区“求入口”互动。",
+      "titleSuggestions": [
+        "《元旦白嫖大礼包！腾讯 WorkBuddy 一口气限免三大模型，1M 上下文免费用两周！》",
+        "《不用充三份会员了！DeepSeek + 智谱 Flash + 混元在 WorkBuddy 集体限免，打工人实测真香》"
+      ],
+      "hook": "新年第一天不用花一分钱！DeepSeek-V4.1-Flash 和智谱 Flash 刚刚同步上线同一个工作台，还直接给你免单两周！",
+      "outline": "元旦免费福利快报（截止 1 月 14 日 / 31 日） → 三款模型各自擅长场景拆解（DeepSeek 推理编程 / GLM 视觉理解 / 混元办公长文） → 1M 上下文读百页 PDF 实测 → 行动号召（评论区交流额度用法）。",
+      "gettingStarted": "直接打开 WorkBuddy 个人版或企业旗舰版客户端，在模型列表中选择带有“限时免费”标识的 DeepSeek-V4.1-Flash、GLM-5.3-Flash 或 Hy4.1flash 即可调用。",
+      "platformHeat": "AIbase 12 月 31 日头条日报重点报道，单日相关快讯连续霸榜热推。",
+      "sources": [
+        {
+          "label": "AIbase 官方新闻详情",
+          "url": "https://www.aibase.com/zh/news/43209"
+        },
+        {
+          "label": "AIbase 限免策略报道",
+          "url": "https://www.aibase.com/zh/news/43212"
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "categoryKey": "feature",
+      "categoryName": "AI 新功能速递",
+      "title": "Sand AI 正式开源 482B 音视频大模型 MAGI-2：16 步去噪直接输出 44.1kHz 立体声 720p 视频",
+      "difficulty": "🟡 低门槛配置",
+      "fact": "12 月 31 日，Sand AI 正式开源音视频生成大模型 **MAGI-2**，将总参数规模推至 **482B**（单次生成激活约 27B 参数）。模型采用 40 层扩散 Transformer 架构（含 36 层 256 选 8 MoE），将文本、视频与音频整合进同一时间轴序列，仅需 **16 步去噪**即可完成无引导采样，直接生成带 **44.1kHz 立体声**的 720p 音画同步视频（支持文生、图生及多模态参考）；开源社区已迅速跟进 FP8/NVFP4 量化方案，使 80GB 级显卡也能逐步跑通。",
+      "audience": "AI 视频创作者 / 短剧与广告导演 / 开源模型部署玩家",
+      "painPoint": "过去开源视频模型大多只有“默片”，配音、音效还得另找工具对齐，音画不同步导致成片质感大打折扣。",
+      "value": "“482B 开源巨无霸 + 原生 44.1kHz 立体声音画同出”，代表开源视频模型正式迈入原生音画一体阶段，适合做前沿效果展示与技术趋势解读。",
+      "titleSuggestions": [
+        "《482B 参数开源怪兽来了！MAGI-2 一次生成 720p 视频 + 44.1kHz 立体声，告别哑巴 AI 视频》",
+        "《开源视频模型卷疯了！Sand AI 发布 MAGI-2：16 步出片、音画同步，80G 显卡也能跑量化版？》"
+      ],
+      "hook": "以前用开源模型做视频还得自己配音对口型，昨晚刚开源的 482B 模型直接把 44.1kHz 立体声和画面一起吐出来了！",
+      "outline": "音画同步 Demo 震撼开场 → MAGI-2 核心架构亮点（482B MoE、16 步快速采样、统一时间轴） → 算力门槛与社区量化方案（vLLM-Omni / SGLang / FP8） → 商用授权红线提醒（CTA）。",
+      "gettingStarted": "模型权重与介绍已发布至 Hugging Face（`sand-ai/MAGI-2`），个人学习与非营利研究可免费使用；本地部署可关注 vLLM-Omni 与 SGLang 的多卡及 FP8 量化推理分支。",
+      "platformHeat": "AIbase 12 月 31 日重点报道，开源社区已迅速推出数十款量化与微调衍生版本。",
+      "sources": [
+        {
+          "label": "AIbase MAGI-2 深度解读",
+          "url": "https://www.aibase.com/zh/news/43216"
+        },
+        {
+          "label": "Hugging Face - sand-ai/MAGI-2",
+          "url": "https://huggingface.co/sand-ai/MAGI-2"
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "categoryKey": "feature",
+      "categoryName": "AI 新功能速递",
+      "title": "面壁智能开源 MiniCPM-o 5.5：端侧内存压至 7.58GiB，能边聊边查单还不断麦",
+      "difficulty": "🟡 低门槛配置",
+      "fact": "12 月 31 日，面壁智能 OpenBMB 开源面向原生全双工交互的全模态智能体模型 **MiniCPM-o 5.5**（35B-A3B MoE 架构，**Apache 2.0 协议**）。借助 `OmniAgent-Flow` 时间片复用机制，它能在后台调用工具（如查订单、改工单）的同时持续听、看、说并随时响应用户打断；经 Lookahead Expert Scheduling 2.0 与量化优化后，内存占用从 42.4GiB 骤降至 **7.58GiB**，可在 M4 iPad 流畅运行，并在 Omni-StreamingEval（76.6）、FDB v1.5（86.4）与 FDB v3（60.0）三项开源全双工基准夺冠。",
+      "audience": "端侧 AI 开发者 / AI 硬件与智能客服创业者 / 苹果生态折腾党",
+      "painPoint": "传统语音助手一查工具就卡壳沉默，且全模态模型体积动辄几十 GB，根本塞不进普通笔记本或平板端侧离线跑。",
+      "value": "“7.58GiB 在 iPad 上跑通 + 边查业务边自然插话 + Apache 2.0 可商用”，兼顾技术含金量与真实商业客服落地场景，GitHub 与国内资讯双端同时走红。",
+      "titleSuggestions": [
+        "《国产端侧模型杀疯了！MiniCPM-o 5.5 压到 7.58G 内存，在 iPad 上就能边听边看边查订单！》",
+        "《AI 客服终于不装死了！开源全双工模型 MiniCPM-o 5.5 实测：干活不断麦，随时可打断》"
+      ],
+      "hook": "你有没有被 AI 语音客服气死过——让它查个订单就彻底沉默？面壁刚开源的新模型，直接把 35B 全模态压到 7.5G 塞进 iPad，边干活边跟你聊天！",
+      "outline": "语音 AI 卡壳痛点引入 → MiniCPM-o 5.5 两大绝活（OmniAgent-Flow 干活不断麦 + 7.58GiB 极速瘦身） → 基准跑分与 M4 iPad 表现 → 个人与企业免费商用场景建议（CTA）。",
+      "gettingStarted": "代码与模型采用宽松的 Apache 2.0 协议，已开源在 GitHub（`OpenBMB/MiniCPM-o`）与 Hugging Face，配套 CPM-o Desktop 桌面协同框架可直接上手测试。",
+      "platformHeat": "AIbase 12 月 31 日头条榜前 3，同步登上 GitHub Trending（**28,031 Stars**，单日 +213）。",
+      "sources": [
+        {
+          "label": "AIbase 官方新闻详情",
+          "url": "https://www.aibase.com/zh/news/43215"
+        },
+        {
+          "label": "GitHub - OpenBMB/MiniCPM-o",
+          "url": "https://github.com/OpenBMB/MiniCPM-o"
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "categoryKey": "tool",
+      "categoryName": "新颖实用 AI 工具",
+      "title": "Unsloth Creative Studio：开源免费本地全能 AI 媒体工坊，一机包办生图、视频与音频",
+      "difficulty": "🟢 零代码小白即用",
+      "fact": "今日登上 Product Hunt 榜单第 2 名的 **Unsloth Creative Studio**，由知名开源大模型微调团队 Unsloth 打造。作为一款开源免费的本地桌面工具（支持 Mac、Windows、Linux），它把图像生成、视频生成与音频创作能力统一集成在一个本地工作台内，让用户直接调用本地硬件算力进行多媒体创作，彻底摆脱多个云端订阅平台割裂、按积分反复扣费的困扰。",
+      "audience": "自媒体创作者 / 设计师 / 注重隐私与成本的本地 AI 玩家",
+      "painPoint": "做一条内容往往要分别订阅生图、视频、配音三四个云端网站，不仅月费叠加昂贵，素材上传云端也缺乏隐私保障。",
+      "value": "自带 Unsloth 开源社区极佳口碑与“本地免费一站式多模态工作台”卖点，十分契合当下大家想省掉订阅费、把算力攥在自己电脑里的需求。",
+      "titleSuggestions": [
+        "《别再每月充好几份 AI 会员了！Unsloth 推出本地免费创意工坊，生图、视频、音频全搞定》",
+        "《今日 Product Hunt 爆火第 2 名！把开源生图+视频+音频装进一个桌面软件有多爽？》"
+      ],
+      "hook": "生图充一个会员、做视频再充一个、生成音频还要买点数？今天冲上海外榜第二的开源工具，直接让你在自己电脑上免费一站搞定！",
+      "outline": "盘点多平台订阅账单痛点 → Unsloth Creative Studio 核心界面与三合一能力介绍 → 本地硬件适配与适用人群 → 安装入口与避坑提示（CTA）。",
+      "gettingStarted": "通过 Product Hunt 页面跳转 Unsloth 官方桌面端发布页即可下载对应 macOS、Windows 或 Linux 安装包，按本地显存大小选择推荐模型即可开箱使用。",
+      "platformHeat": "Product Hunt 今日新品榜单 **Rank #2**。",
+      "sources": [
+        {
+          "label": "Product Hunt - Unsloth Creative Studio",
+          "url": "https://www.producthunt.com/products/unsloth"
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "categoryKey": "tool",
+      "categoryName": "新颖实用 AI 工具",
+      "title": "Stem Fission by Meta：MIT 协议开源音频分轨神器，一键拆出人声/鼓/贝斯并消除混响",
+      "difficulty": "🟢 零代码小白即用",
+      "fact": "今日登上 Product Hunt 榜单第 4 名的 **Stem Fission by Meta**，是 Meta AI 团队采用 **MIT 开源协议**发布的专业音频源分离模型。只需输入任意一首完整混音歌曲，它就能精准拆分为**人声（Vocals）、鼓点（Drums）、贝斯（Bass）及其他乐器（Other）**四条独立音轨，同时还附带一个专门用于去除孤立人声混响（De-reverb）的辅助模型，让干净伴奏提取与音频二创变得零门槛。",
+      "audience": "短视频剪辑师 / 音乐翻唱与混音博主 / 播客与 AI 音频创作者",
+      "painPoint": "传统伴奏提取网站要么按分钟收费、要么切出来的人声带着浓重回声和底噪，二创剪辑音质惨不忍睹。",
+      "value": "“Meta 出品 + MIT 开源免费 + 四轨分离带去混响”，1 分钟就能做出惊艳的“原曲 vs 拆出干声”听感对比视频，完播率与工具收藏率极高。",
+      "titleSuggestions": [
+        "《剪辑师狂喜！Meta 开源音轨分离神器 Stem Fission，一键抠出超干净无混响人声和伴奏》",
+        "《还花钱买伴奏提取工具？今天刚火的 Meta MIT 开源模型，把一首歌完美拆成 4 条独立音轨！》"
+      ],
+      "hook": "剪视频想用一段纯伴奏或干声，提取完却全是刺耳杂音和混响？Meta 刚刚开源了一个神级模型，一秒把歌拆得干干净净！",
+      "outline": "对比常见抠人声工具的糊音痛点 → Stem Fission 四轨分离 + 去混响实测效果演示 → 短视频配乐/翻唱/AI 翻唱训练三大高频用法 → 开源获取途径（CTA）。",
+      "gettingStarted": "模型与代码已通过 MIT 协议开源发布，可通过 Product Hunt 页面直达 Hugging Face 与开源仓库，支持本地脚本批量处理音频文件。",
+      "platformHeat": "Product Hunt 今日新品榜单 **Rank #4**。",
+      "sources": [
+        {
+          "label": "Product Hunt - Stem Fission by Meta",
+          "url": "https://www.producthunt.com/products/meta"
+        }
+      ]
+    },
+    {
+      "order": 6,
+      "categoryKey": "tool",
+      "categoryName": "新颖实用 AI 工具",
+      "title": "0security：开源 AI 安全 Agent，自动扫描并直接动手修补代码漏洞",
+      "difficulty": "🟡 低门槛配置",
+      "fact": "今日登上 Product Hunt 榜单第 3 名的 **0security**，是一款专注代码与 AI 应用安全的开源 Agent 工具包。与只会在终端里报一串警告的传统扫描器不同，它能主动深入代码库、第三方依赖与 AI Agent 配置，不仅找出安全漏洞并生成攻击复现验证，还能直接在 Pull Request 或本地终端中自动产出修复代码，把安全审计直接融入日常开发流。",
+      "audience": "Vibe Coding 独立开发者 / 小型创业团队 / 全栈工程师",
+      "painPoint": "用 AI 几小时手搓出网站或 SaaS 后不敢直接上线，生怕被黑客抓到 API Key 泄露、越权或注入漏洞，但又请不起专业安全工程师。",
+      "value": "精准切中“人人都能 Vibe Coding，但代码安全性堪忧”的最大隐患，适合做成“上线前必跑一次的安全体检”教程，极受独立开发者群体欢迎。",
+      "titleSuggestions": [
+        "《用 AI 写的代码敢直接上线吗？这个开源安全 Agent 自己找漏洞、自己提交修复 PR！》",
+        "《Vibe Coding 必备最后一道防线！Product Hunt 今日第 3 名 0security 实测：给你的代码做黑客级体检》"
+      ],
+      "hook": "你用 AI 一晚上搓出来的网页应用，真的敢直接收款上线吗？今天冲上海外热榜的开源工具，专门帮 AI 写的代码查漏补缺！",
+      "outline": "展示 Vibe Coding 上线翻车常见隐患 → 引入 0security“发现+验证+自动修补”闭环能力 → 本地终端/PR 实战演示 → 上线前自查清单（CTA）。",
+      "gettingStarted": "可通过 Product Hunt 主页前往其开源仓库，按指引集成至 GitHub PR 工作流或本地开发终端，在发版前对核心仓库执行自动化扫描与修复。",
+      "platformHeat": "Product Hunt 今日新品榜单 **Rank #3**。",
+      "sources": [
+        {
+          "label": "Product Hunt - 0security",
+          "url": "https://www.producthunt.com/products/0security"
+        }
+      ]
+    },
+    {
+      "order": 7,
+      "categoryKey": "tip",
+      "categoryName": "实用 AI 提效技巧",
+      "title": "Gemini 免费版 7 大保姆级隐藏用法：换上 Helium 新模型每 5 小时回血，设个“暗号”让它专挑毛病",
+      "difficulty": "🟢 零代码小白即用",
+      "fact": "两天前 YouTube 频道“可波 AI 白话”发布的实测教程播放量已破 **10.1 万**。视频揭示 Gemini 换上 **Helium** 新模型后免费版已足够日常高频使用——实测从早用到午额度仍剩近半且**每 5 小时自动补满**，并总结出 7 大高效玩法：日常任务排程、Notebook 资料库、Canvas 做互动小工具（生成网页前会自行截图检查排版）、一句话改图时务必加上“**主体不要变**”，以及在“个性化智慧服务”里设置**5 句内给结论的固定指令**和**触发暗号（如在问题前加“马铃薯”，立刻切换成挑刺模式帮审加薪或方案漏洞）**。",
+      "audience": "不想多花订阅费的普通用户 / 职场办公族 / 行政运营与自由职业者",
+      "painPoint": "觉得 AI 回复动辄两页废话看不下去、改图老把主角改走样，或者纠结到底要不要每月掏几十上百块续费付费版。",
+      "value": "实操细节极其好抄（尤其是“5 小时回血机制”、“改图防变形口诀”和“马铃薯暗号挑刺法”），全是普通人今天打开电脑就能立刻用上的干货。",
+      "titleSuggestions": [
+        "《先别急着花钱续费 AI！Gemini 免费版这 7 个隐藏用法，每 5 小时满血复活一次》",
+        "《AI 回复太啰嗦还老顺着你夸？教你在设置里加一个“暗号”，一秒切换毒舌挑刺模式！》"
+      ],
+      "hook": "每次问 AI 都给你回两页长篇大论，想改张图连主体都给你换掉？先别急着掏钱买会员，这 7 个免费技巧够你用一整年！",
+      "outline": "打破免费版偏见（Helium 模型能力与每 5 小时回血实测） → 精选 3 个最炸裂技巧演示（Canvas 自我纠错做工具、一句话改图锁主体、“马铃薯”暗号设定） → 什么时候才需要付费的判断标准（CTA）。",
+      "gettingStarted": "打开 Gemini 左下角「设置」→「个性化智慧服务」→「给 Gemini 的指令」，新增“先讲结论，5 句以内用白话讲完”，再加一条“若句首出现指定暗号（如：马铃薯），专门挑我方案里没想清楚的毛病”。",
+      "platformHeat": "YouTube 发布 2 天播放量突破 **101,230 次**，评论区大量用户表示实测有效。",
+      "sources": [
+        {
+          "label": "YouTube - 可波 AI 白话实测",
+          "url": "https://www.youtube.com/watch?v=KdUXdlMGMV4"
+        }
+      ]
+    },
+    {
+      "order": 8,
+      "categoryKey": "tip",
+      "categoryName": "实用 AI 提效技巧",
+      "title": "新年订阅断舍离：6 个顶级 AI 工具其实个个“偏科”，按场景组合比瞎买全套省 70%",
+      "difficulty": "🟢 零代码小白即用",
+      "fact": "12 月 30 日小红书博主“三九未来制造”发布的《6个顶级AI工具怎么选？其实个个都偏科》两天内斩获 **1.1 万点赞、1.3 万收藏**；同期 YouTube 视频《2027 AI 订阅全攻略！6 大方案实测》也获得 **7.5 万+ 播放**。在 2027 年伊始，大量用户面对 ChatGPT、Claude、Gemini、Grok、DeepSeek 与 Meta Muse 等工具陷入选择困难。高赞内容的核心共识在于：不存在“全能唯一神”，必须按**深度写作与代码、免费日常检索、生图审美、本土办公限免**拆分选型，避免重复付费。",
+      "audience": "AI 初学者 / 正在整理新年软件订阅预算的职场人 / 自媒体创作者",
+      "painPoint": "各大平台宣传天花乱坠，小白很容易跟风买一堆用不上的高级会员，结果每月白白扣掉好几百块。",
+      "value": "元旦当天（1 月 1 日）天然契合“2027 AI 订阅消费降级/精准选型”的节点情绪，高收藏属性已经由小红书 1.3 万收藏和 YouTube 7.5 万播放充分验证。",
+      "titleSuggestions": [
+        "《2027 新年第一省！实测 6 大顶级 AI 工具，其实个个都“偏科”，千万别再交冤枉钱！》",
+        "《1.3 万人收藏的 AI 选型清单：写文案、写代码、做图到底该留哪一个？一篇看懂》"
+      ],
+      "hook": "2027 年第一天，先检查一下你上个月又给哪几个 AI 自动续费了！其实顶级 AI 个个都偏科，看懂这张分工表直接帮你省下 70% 订阅费！",
+      "outline": "新年查账单共鸣切入 → 6 大主流 AI 真实“偏科”画像对比 → 零元党 / 轻度办公党 / 重度创作者三档最佳组合方案 → 互动投票（你留了哪几个）。",
+      "gettingStarted": "先列举自己每周真正高频发生的 2~3 类任务（如长文写作、代码辅助或日常检索），优先用好免费额度（如 Gemini 免费版或 WorkBuddy 限免），只为最卡脖子的那 1 个主战场景付费。",
+      "platformHeat": "小红书 12 月 30 日笔记获 **11,252 点赞、13,251 收藏**；YouTube 同主题长测获 **75,802 次观看**。",
+      "sources": [
+        {
+          "label": "小红书万赞高收藏笔记",
+          "url": "https://www.xiaohongshu.com/search_result/6b34d65a000000000a03c21e?xsec_token=ABjqh-aWtLZFG000W0bLvmEO490VjW0QJfJ2r6xTVUl18=&xsec_source="
+        },
+        {
+          "label": "YouTube 2027 订阅全攻略",
+          "url": "https://www.youtube.com/watch?v=kcaeyx5ibpw"
+        }
+      ]
+    },
+    {
+      "order": 9,
+      "categoryKey": "tip",
+      "categoryName": "实用 AI 提效技巧",
+      "title": "10 分钟给多个 AI 搭“共用大脑（Agent Brain）”+ Orca 实战技巧：换模型不失忆，越用越顺手",
+      "difficulty": "🟡 低门槛配置",
+      "fact": "针对多 Agent 工具切换痛点，抖音博主“我是邵黑瘦”发布的《我给几个 AI 搭了个共用大脑》获 **1.4 万点赞**，展示了如何用 10 分钟构建一套跨工具通用的 `Agent Brain`（统一记忆与工作规范），彻底告别“账号没了或换个新 Agent 就要从零调教”的噩梦；与此同时，小红书昨日（12 月 31 日）发布的《6条把 Orca 越用越顺手的经验分享》也凭借高密度社区实操经验收获近两万浏览与 **393 收藏（收藏数是点赞数 2 倍+）**。",
+      "audience": "同时使用多个 AI 工具的高阶玩家 / 自媒体与一人公司创业者 / Agent 工作流爱好者",
+      "painPoint": "平台规则说变就变、模型隔几天就波动，一旦某个主力账号受限或切换新 Agent，之前调教了几个月的个人偏好和业务上下文全部清零。",
+      "value": "把“多 AI 共脑方法论”与“新锐 Agent 顺手技巧”结合，尤其是近期平台封控与模型稳定性争议频出，教用户把核心记忆抽离出来掌握在自己手里，干货感极强。",
+      "titleSuggestions": [
+        "《别把记忆锁死在单一平台！10 分钟给你的所有 AI 搭一个“共用大脑”，换号也不失忆！》",
+        "《为什么别人家的 Agent 越来越聪明，你的却像天天失忆？这套“Agent 共脑”结构抄走就能用》"
+      ],
+      "hook": "最怕的不是 AI 偶尔变笨，而是哪天账号突然没了或者想换个模型，你调教了半年的“工作搭子”瞬间变成陌生人！",
+      "outline": "多平台迁移失忆痛点引入 → 10 分钟搭建 Agent Brain 的核心目录与 Prompt 结构 → 结合 Orca 等新工具的日常提效习惯 → 总结“模型是流水的兵，本地记忆才是铁打的资产”（CTA）。",
+      "gettingStarted": "在本地维护一份标准化的个人工作上下文（身份背景、文风偏好、项目台账、常用 Skills 规范），无论接入 Claude、Codex 还是 Orca，开新会话时统一挂载读取即可实现“记忆秒继承”。",
+      "platformHeat": "抖音实操视频获 **14,000 点赞**；小红书 Orca 经验贴发布当日即获近 2 万曝光、**393 收藏 / 188 点赞**。",
+      "sources": [
+        {
+          "label": "抖音 Agent 共脑原视频",
+          "url": "https://www.douyin.com/video/7721651562589932850"
+        },
+        {
+          "label": "小红书 Orca 实战分享",
+          "url": "https://www.xiaohongshu.com/search_result/6b35b0ae00000000150248a5?xsec_token=ABnpuAlOGTX7cp0UniBwsK1iegpJKhmtQJ_bzj7QkVXNc=&xsec_source="
+        }
+      ]
+    },
+    {
+      "order": 10,
+      "categoryKey": "agent",
+      "categoryName": "AI 编程与 Agent 落地",
+      "title": "Agent Sprite Forge 登顶 GitHub 第 1：一套 Skills 让 AI 自动做 8 种画风游戏，无需 API Key",
+      "difficulty": "🟡 低门槛配置",
+      "fact": "今日登顶 GitHub Trending 总榜 **Rank #1** 的开源项目 **0x0funky/agent-sprite-forge**（累计 **15,922 Stars**，单日新增 **+1,260 Stars**），提供了一套专为 **Claude Code、Codex、Grok 与 Antigravity** 设计的 Agent Skills。它把一句话需求直接转化为风格统一的 2D 游戏角色、招式帧动画、地图甚至完整可玩网页游戏（支持 8-bit、16-bit、HD-2D、水墨等 8 种画风），只需一个 AI 订阅即可运行而**无需额外 API Key**；项目还附带作者团队用该工作流制作的免费双 Boss 试玩网页游戏《HUNDRED BONES》。这与 36氪昨日热议的《2027年，很可能是AI游戏元年？》高度契合。",
+      "audience": "独立游戏开发者 / Vibe Coding 玩家 / AI 视觉与创意技术博主",
+      "painPoint": "用 AI 写游戏逻辑早就很顺了，但一到角色贴图、攻击动作帧和场景美术一致性就彻底崩坏，找不到成套可用的免费管线。",
+      "value": "“8 种画风同一场打斗对比 + 网页直接能玩的 Boss 战 + 无需 API Key”，拥有现成顶级视频素材，在短视频与科技图文平台天然具备百万级传播潜质。",
+      "titleSuggestions": [
+        "《1.5 万星登顶 GitHub 第一！这套 Agent Skill 让 AI 一句话做出 8 种画风 2D 游戏，还不用 API Key》",
+        "《2027 真是 AI 游戏元年？实测今日榜首神器 Agent Sprite Forge，角色动作和 Boss 战全包了！》"
+      ],
+      "hook": "用 AI 写游戏代码早就不是新闻了，难的是怎么让主角和 Boss 动作丝滑、画风统一！今天登顶 GitHub 第一的神器直接把整套美术和游戏打包做出来了！",
+      "outline": "展示 8 种画风同屏切换战斗名场面 → 拆解 Agent Sprite Forge 如何通过 Skills 联动 AI 导演与绘制 → 试玩网页版《HUNDRED BONES》感受成片质量 → 非程序员如何快速上手做小游戏（CTA）。",
+      "gettingStarted": "无需申请生图 API Key，按照 GitHub 仓库 Quickstart 将 Skills 接入你常用的 Claude Code、Codex 或 Antigravity，用自然语言指定游戏风格与角色动作即可生成。",
+      "platformHeat": "GitHub Trending 今日总榜 **Rank #1**（**15,922 Stars**，1,288 Forks，单日暴涨 **+1,260 Stars**）；36氪《2027 AI游戏元年》同日热议。",
+      "sources": [
+        {
+          "label": "GitHub - 0x0funky/agent-sprite-forge",
+          "url": "https://github.com/0x0funky/agent-sprite-forge"
+        },
+        {
+          "label": "36氪 - 2027年AI游戏元年分析",
+          "url": "https://36kr.com/p/4135869922961152?f=rss"
+        }
+      ]
+    },
+    {
+      "order": 11,
+      "categoryKey": "agent",
+      "categoryName": "AI 编程与 Agent 落地",
+      "title": "Render Anything (`raea`) 开源走红：让 AI 在本地 GPU 写代码渲染广告与 4K 视频，改价 7.9 秒出 12 版",
+      "difficulty": "🟡 低门槛配置",
+      "fact": "登上今日 GitHub Trending **Rank #7** 的开源引擎 **shinyobjectz/raea**（累计 **9,539 Stars**，单日新增 **+318 Stars**），定位为“用你自己的 GPU 渲染一切（视频、动态图形、3D 与游戏）”。它把 TypeScript（Solid + Three.js）封装成 AI Agent 可直接操控的本地剪辑渲染引擎，支持**按口播文本剪辑（无需死抠时间码）**、**网页端逐帧点选批注修改**，以及广告矩阵最核心的**“一处修改、多版本共享片段缓存”**——官方基准显示，批量制作 12 条不同尺寸/开头的 4K 广告仅需 36.5 秒，统一修改价格重渲染只需 **7.9 秒**。",
+      "audience": "信息流广告投手 / 矩阵短视频团队 / 自动化视频 SaaS 开发者",
+      "painPoint": "投流或矩阵号经常要把同一条广告改 20 个不同开头、3 种画面比例和不同促销价格，传统剪辑渲染动辄十几分钟，改一个字全重来。",
+      "value": "把“可编程视频剪辑”从纯代码炫技拉进真金白银的商业广告矩阵场景，“按台词剪辑 + 改价格 7.9 秒重出 12 版”的量化反差极强，极易吸引 B 端和副业变现群体。",
+      "titleSuggestions": [
+        "《做 12 条广告只要 36 秒、改价格 7.9 秒全重渲！这个开源 AI 渲染引擎让剪辑软件慌了》",
+        "《直接按台词剪视频！GitHub 热榜神器 raea：让 Claude Code 用你本地显卡批产 4K 动效广告》"
+      ],
+      "hook": "投广告最崩溃的是改一个价格就要把 12 个尺寸的视频全重新导出十几分钟！刚火起来的开源引擎，让 AI 用本地显卡 7.9 秒全部搞定！",
+      "outline": "批量改片慢痛点引入 → 拆解 raea 四大杀手锏（按文字剪辑、浏览器指哪改哪、共享片段缓存秒级重渲、代码驱动 3D 动效） → 一句命令安装演示 → 商业接单与矩阵号应用场景总结（CTA）。",
+      "gettingStarted": "引擎完全免费且无需注册账号，Mac（Apple Silicon）与 Linux 可通过一行 `curl -fsSL https://raea.io/install | sh` 安装（Windows 支持 PowerShell），配合自带 Skill 即可让 Claude Code 或 Codex 直接调用。",
+      "platformHeat": "GitHub Trending **Rank #7**（**9,539 Stars**，684 Forks，单日新增 **+318 Stars**）。",
+      "sources": [
+        {
+          "label": "GitHub - shinyobjectz/raea",
+          "url": "https://github.com/shinyobjectz/raea"
+        }
+      ]
+    },
+    {
+      "order": 12,
+      "categoryKey": "agent",
+      "categoryName": "AI 编程与 Agent 落地",
+      "title": "36 万星开源工程 Skills 哲学与“全球程序员 MITNC 反击 Anthropic”风波",
+      "difficulty": "🔴 进阶开发 / 架构思维",
+      "fact": "跨年之际，开发者社区围绕“Agent 自主权与开源主权”爆发两起标志性事件：一方面，TypeScript 名师 Matt Pocock 开源的工程级技能库 **mattpocock/skills** 今日稳居 GitHub Trending **Rank #2**（累计 **363,584 Stars**，单日新增 **+1,489 Stars**），直言反对“重型编排框架接管流程导致失控”，推崇**小巧、可编辑、任何模型通用的工程 Skills**；另一方面，12 月 31 日 AIbase 与 36氪同步报道，**Anthropic 桌面端因悄悄收集用户硬件/VPN 信息引发众怒后紧急停用**，加上其限制外部模型训练引发的**全球程序员推出 MITNC（MIT + No Claude）协议抵制潮**，倒逼开发者加速将工作流从绑定单一厂商转向可迁移的自有 Skills 资产。",
+      "audience": "Coding Agent 深度开发者 / 技术团队负责人 / 关注 AI 开源生态的创作者",
+      "painPoint": "既担心过于复杂的 Agent 框架让工程失控修不了 Bug，又担心深度绑定某家闭源大模型客户端后会遭遇隐私越界、条款卡脖子或暗中降智。",
+      "value": "将“36 万星 GitHub 顶级工程实战库”与“Anthropic 隐私信任危机 + MITNC 协议反击”这两大元旦期间最具话题度的行业事件深度串联，既有技术架构深度又有吃瓜与反思流量。",
+      "titleSuggestions": [
+        "《36 万星工程师为何弃用重型 Agent 框架？看懂“小而美 Skills”与全球程序员反击 Anthropic 的底层逻辑》",
+        "《桌宠变间谍、MITNC 抵制潮爆发！跨年夜 AI 编程圈的最大教训：别把工作流锁死在一家模型上》"
+      ],
+      "hook": "一边是 Anthropic 刚因为桌面端悄悄收集电脑信息被迫道歉停用、全球程序员拉黑抵制，另一边 GitHub 上一套不绑定任何模型的极简 Skills 狂揽 36 万星！",
+      "outline": "跨年大瓜切入（Anthropic 桌面端隐私风波 + 全球程序员 MITNC 抵制潮） → 为什么越是资深工程师越拒绝被重型框架和单一厂商锁死 → 拆解 Matt Pocock 36 万星 Skills 的三大设计哲学 → 给每位开发者的自保与迁移建议（CTA）。",
+      "gettingStarted": "可通过 `mattpocock/skills` 仓库 30 秒安装至 Claude Code、Codex 或 GitHub Copilot，建议将团队高频工程规范沉淀为独立可编辑的 `SKILL.md` 文件，保持跨模型随时切换的主动权。",
+      "platformHeat": "GitHub Trending **Rank #2**（**363,584 Stars**，单日新增 **+1,489 Stars**）；AIbase（12 月 31 日）与 36氪《8点1氪》同步重磅报道。",
+      "sources": [
+        {
+          "label": "GitHub - mattpocock/skills",
+          "url": "https://github.com/mattpocock/skills"
+        },
+        {
+          "label": "AIbase Anthropic 桌面端风波报道",
+          "url": "https://www.aibase.com/zh/news/43214"
+        },
+        {
+          "label": "36氪 8点1氪热议汇总",
+          "url": "https://36kr.com/p/4135387000366600?f=rss"
+        }
+      ]
+    }
+  ]
+}

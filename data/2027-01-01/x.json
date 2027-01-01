@@ -1,0 +1,130 @@
+{
+  "date": "2027-01-01",
+  "generatedAt": "2027-01-01 08:01 CST",
+  "streams": [
+    {
+      "key": "following",
+      "title": "Following 关注流精选",
+      "totalScanned": 54,
+      "timeSpan": "2026-12-31 01:03 UTC ~ 23:59 UTC（北京时间 12-31 09:03 ~ 01-01 07:59，60 条扫描中近 24 小时 54 条）",
+      "overviewIntro": "近 24 小时关注流围绕 Grok 5 Beta 突袭发布、Codex 隐私遥测 Bug 澄清以及多 Agent 工程协同展开：",
+      "themes": [
+        {
+          "title": "Grok 5 Beta 发布与工程口碑飙升",
+          "detail": "SpaceXSI 发布 Grok 5 Beta，Artificial Analysis 综合智能指数从上一代 Grok 4.7 的 34 分升至 60 分（逼近 Opus 5.6 的 65 分、Fable 5.2 的 62 分和 GPT-6.3 Astra 的 61 分，略超 Gemini 4 Neon 的 59 分）；API 标价输入 $2 / 输出 $6 每百万 Token（测试期半价，256K 起翻倍，1M 长上下文后续 3 倍），可在 Grok Build（原 Cursor）及 Ultra 体验或申请邀请；`@poteto` 宣布首次将日常主力与 Swarm 集群切换至 Grok 5，并展示零依赖纯代码实时 60fps+ 自研 3D 引擎及多项游戏/城市重建案例。"
+        },
+        {
+          "title": "Codex 隐私漏洞澄清与本地上下文卫生",
+          "detail": "OpenAI Codex 负责人 `@thsottiaux` 公开说明关闭训练开关时服务端严格未用于模型训练，但承认 6 月上线的 Codex app 存在遥测旁路 Bug——关闭 analytics 后每轮本地 Git diffs 仍通过独立路径发往服务端（未消费并已禁用丢弃），后续将审计并公布完整遥测清单；`@dotey` 则提醒定期清理 `~/.agents/skills`、`~/.claude/skills`、`~/.codex/skills` 中的冗余 Skill，避免持续占用上下文窗口。"
+        },
+        {
+          "title": "多 Agent 协议直连与国产生态进展",
+          "detail": "`@MinLiBuilds` 转发 `@Lonely__MH` 使用 `@Mirasim_ADE`（Mira）通过官方协议直连本机 Claude Code 与 Codex（不写 Hook、不改本地配置、保留本地会话记录），并联调 Gemini/Nano Banana 3/Omni 1.2 Flash/Lyria 3 制作短视频与手机端审批；此外还分享了中国电信纯昇腾 910C 训练并开源的 `Xing4.1-Flash`（285B 总参/17B 激活，原生 1M 上下文，Apache 2.0）及 5 万元民宿 AI 客服 FDE 商业案例；`@JinjingLiang` 转发 Orca `SOUL.md` 配置，`@OpenAIDevs` 转发 Astra + Blender 无视频模型出片与 M5Stack 硬件模拟器。"
+        },
+        {
+          "title": "个人品牌方法论与具身智能",
+          "detail": "`@MinLiBuilds` 完整译介 Dan Koe 年末长文《内向的人如何打造个人品牌》，拆解“观点树 + 3~4 套可复用结构 + 每天研究爆款钩子与微观结构 + 真人信任稀缺性”；`@dotey` 报道特斯拉放出 Optimus Gen 3 首段无遥控全自主两分半演示（草地踢足球 4-1、协作抬三人沙发、捡球失手后自我纠正恢复及货架理货）。"
+        }
+      ],
+      "picks": [
+        {
+          "handle": "@dotey",
+          "title": "定期清理本地多工具冗余 Skills，避免上下文膨胀",
+          "url": "https://x.com/dotey/status/2138787146429288904",
+          "summary": "提醒开发者定期检查 `~/.agents/skills`、`~/.claude/skills` 和 `~/.codex/skills` 三个目录，及时删除不再使用的多余 Skill，以免白白消耗模型上下文空间。",
+          "reason": "精准切中你长期研究的 Skills 架构取舍与上下文窗口精细化管理痛点；对同时重度使用 Claude Code 与 Codex CLI 的你具有直接的工程卫生指导意义。"
+        },
+        {
+          "handle": "@thsottiaux",
+          "title": "Codex App 关掉分析开关仍上报 Git Diffs 的 Bug 复盘",
+          "url": "https://x.com/thsottiaux/status/2138705110570336332",
+          "summary": "OpenAI Codex 负责人 Tibo 澄清：关闭训练开关时数据绝不用于训练；但 6 月上线的 Codex app 存在 Bug，Git diffs 走了独立于 analytics 开关之外的路径并在每轮后发送本地变更（服务端未消费且现已禁用并丢弃事件），团队正重构设置检查并将公布完整遥测清单。",
+          "reason": "高度契合你关注的工具权限边界、数据安全与 AI 编程工具真实可靠性；既是日常使用 Codex 必知的隐私边界提醒，也是极佳的“大厂配置漏洞与工程透明度”科普选题。"
+        },
+        {
+          "handle": "@dotey",
+          "title": "Grok 5 Beta 发布拆解：跑分坐标、阶梯定价与 Grok Build 入口",
+          "url": "https://x.com/dotey/status/2138774959824748988",
+          "summary": "梳理 SpaceXSI 发布的 Grok 5 Beta 核心信息：Artificial Analysis 综合指数从 34 跃升至 60（紧追 Opus 5.6 的 65、Fable 5.2 的 62、Astra 的 61，领先 Neon 的 59）；API 标价 $2/$6 每百万 Token（测试期半价，超 256K 翻倍，1M 开放后 3 倍），获邀后可在 Grok Build（原 Cursor）试用。",
+          "reason": "一次性给出横评坐标、长上下文阶梯计价规则与 Grok Build（原 Cursor）联动入口，概念与成本边界清晰无水分，方便你评估主力模型性价比并拆解给受众。"
+        },
+        {
+          "handle": "@poteto",
+          "title": "从 Claude/Neon 转向 Grok 5：一线重度工程用户的 Swarm 实战切换",
+          "url": "https://x.com/poteto/status/2138741377047372157",
+          "summary": "曾长期重度使用 Claude 并在数月前转向 Neon 的 @poteto 宣布，首次将日常主力开发模型与大规模 Swarm 集群切换至 Grok 5，并在私有项目实测中肯定了其沟通表达与高难度性能优化编码能力（同日还发布了零依赖纯代码实时 60fps+ 自研 3D 引擎演示）。",
+          "reason": "来自高并发 PR“软件工厂”实践者的一手工程迁移信号，比官方跑分更具真实参考价值，适合你追踪一线 AI 编程主力模型的口碑演进。"
+        },
+        {
+          "handle": "@MinLiBuilds",
+          "title": "协议直连本地 Claude Code/Codex 的多 Agent 协同与自媒体工作流",
+          "url": "https://x.com/MinLiBuilds/status/2138661788162183175",
+          "summary": "转发 @Lonely__MH 实测，展示通过 Mira（`@Mirasim_ADE`）以各家官方协议直连本机 Claude Code 与 Codex（不写 Hook、不改配置文件、会话留存本地），结合内置 62 平台数据结构化能力，串联 Gemini、Nano Banana 3、Omni 1.2 Flash 与 Lyria 3 并行制作短视频并在手机端完成人类审批。",
+          "reason": "既体现了“不污染本地配置”的干净多 Agent 编排和 Human-in-the-Loop 审批机制，又直接对应你“工具链串联生产短视频、降低创作门槛”的自媒体提效方向。"
+        }
+      ]
+    },
+    {
+      "key": "foryou",
+      "title": "For You 算法流精选",
+      "totalScanned": 48,
+      "timeSpan": "2026-12-31 00:14 UTC ~ 23:11 UTC（北京时间 12-31 08:14 ~ 01-01 07:11，60 条扫描中近 24 小时 48 条）",
+      "overviewIntro": "除同步反映 Grok 5 Beta 刷屏与 Codex Git diffs 澄清外，算法流还涌现了大量硬核软件工厂架构、同题成本对比与创作避坑一线反馈：",
+      "themes": [
+        {
+          "title": "软件工厂与 Agent Harness 工程化",
+          "detail": "`@connect24h` 转发 `@libhhv` 对 `@poteto` 通宵「软件工厂」7 步配置与 7 个开源仓库的长文拆解（不写代码的主管 Bot `Matcha`、`pstack` 60 个免费 Skill、`how`、Verific/Playwright/Bombadil“无证不合”、错题固化为 167 条 Lint 规则）；同时开发者也暴露了多 Agent IDE 的实际痛点——`@xmglab` 吐槽 Orca 污染 Codex 会话列表，`@ZinkLu2` 为做 UI 减法自写轻量客户端，`@wangjiankang9` 探讨 Antigravity 与 Codex CLI 如何通过 MCP/CLI 联动而不爆上下文。"
+        },
+        {
+          "title": "旗舰模型实测边界与账单横评",
+          "detail": "`@appllamaio` 给出同提示词 + `/goal` 下的耗时与美元账单实测（Grok 5 9m/$7、GPT-6.3 Astra 7m/$38、Opus 5.6 18m/$12）；`@Asher_0210` 对比同一 Opus 5.6 在 Claude Code 桌面端与终端版上的产出差距；`@jankrom123` 展示 Astra 6.3 从零写的 C++ 局部时间控制物理光追游戏引擎；`@fishing_kiyogon` 利用 Codex 重置窗口 24 小时纯代码批量生成百余 3D 角色资产。"
+        },
+        {
+          "title": "视频/建站 Skill 与自媒体内容架构",
+          "detail": "`@akuai33` 转发开源 `ffmpeg-skill 5.6.0`（Rust+FFmpeg 本地运行，19 项剪辑能力集成并支持 Remotion/HyperFrames 帧级联动）；`@cheery9998` 拆解用“剧本分镜 Skill + 人物三视图 Skill”替代提示词抽卡做短片；`@Lonely__MH` 转发 `@AllenZhanai` 抖音零露脸 AI 起号 Skill，`@zarazhangrui` 晒出 48 小时重做 20+ 网站，`@mazhangui` 提炼 Dan Koe“智识签名 + 7 种角度”内容框架。"
+        },
+        {
+          "title": "平台合规预警与跨端实战技巧",
+          "detail": "`@Mashiro_0619` 预警 OpenAI 收紧非支持地区使用/支付/访问服务封号条款；`@tutuMochi` 转发 Gemini Express Mode 免绑卡免费 90 天 API 攻略；`@cgnot996` 实测 Skydive 联动 macOS iPhone 镜像安全操作手机微信（规避 PC 微信风控）；`@ckbrox13` 提示 Google Antigravity 可用 `/learn` 固化个人设计偏好。"
+        }
+      ],
+      "picks": [
+        {
+          "handle": "@connect24h",
+          "title": "@poteto 通宵「软件工厂」完整 7 步配置与 7 大开源仓库拆解",
+          "url": "https://x.com/connect24h/status/2138469667970924649",
+          "summary": "转发 @libhhv 对 @poteto 公开软件工厂配置的系统拆解：以不写代码的主管 Bot（Matcha）统筹专职 Bot，配套 `pstack`（60 个免费 Skill）和 `how`，建立五态流转与 Verific + Playwright 录屏 + Bombadil 破坏性测试的“无证不合”机制，并将历史 Bug 固化为 167 条 Lint 规则防止 Agent 抄错（团队月合并 PR 809→10,926，回滚率约 1/200）。",
+          "reason": "与你深耕的 Harness Engineering、PLAN.md 驱动、自动化验证信号及“计划→执行→审查→沉淀”闭环高度同频，无论是工程借鉴还是自媒体深度拆解都极具含金量。"
+        },
+        {
+          "handle": "@akuai33",
+          "title": "开源 `ffmpeg-skill 5.6.0`：19 类剪辑技能整合与 Remotion 帧级联动",
+          "url": "https://x.com/akuai33/status/2138532902073995739",
+          "summary": "转发 @naka_1717 介绍的 MIT 开源工具 `ffmpeg-skill 5.6.0`（`npx ffmpeg-skill@5.6.0 setup`），基于 Rust 与 FFmpeg 本地执行、基础剪辑无需 API Key，将口误剔除、混音、字幕、OCR 等 19 项能力合为单一 Skill，并可输出精确发声时间戳与帧范围直接驱动 Remotion 与 HyperFrames。",
+          "reason": "直接服务于你用 Claude Code / Codex 结合 Remotion 制作短视频的生产流，同时也是一份零门槛、易复现的“AI 本地自动化剪辑”实操教程好选题。"
+        },
+        {
+          "handle": "@appllamaio",
+          "title": "同提示词 + `/goal` 账单实测：Grok 5 vs GPT-6.3 Astra vs Opus 5.6",
+          "url": "https://x.com/appllamaio/status/2138761093787054350",
+          "summary": "引用 @jaimintf 的同题视觉/前端生成对比，列出三个模型在相同提示词与 `/goal` 模式下的实测耗时与花费：Grok 5 用时 9 分钟花费 $7，GPT-6.3 Astra 用时 7 分钟花费 $38，Claude Opus 5.6 用时 18 分钟花费 $12。",
+          "reason": "用具体的时间与美元账单打破“唯跑分论”，既能帮你权衡日常编码模型成本，也很适合作为自媒体“打破 AI 信息差：旗舰模型真实账单对比”的硬核论据。"
+        },
+        {
+          "handle": "@Asher_0210",
+          "title": "同模型不同壳？Claude Code 桌面端与终端版产出差异实测",
+          "url": "https://x.com/Asher_0210/status/2138477937720725972",
+          "summary": "展示同一任务下同为 Opus 5.6 驱动的 Claude Code 桌面端与终端（CLI）版产出对比，两者效果差距明显（被作者调侃像免费版与付费版），凸显客户端 Harness 封装与上下文组织对最终效果的决定性影响。",
+          "reason": "非常契合你对 Claude Code 内部机制、客户端与 CLI 生态差异的研究，也天然适合做成一期“为什么同样是 Opus 5.6，换个界面效果差这么多”的小白避坑科普。"
+        },
+        {
+          "handle": "@Mashiro_0619",
+          "title": "OpenAI 收紧非支持地区使用、支付与代理服务封号规则",
+          "url": "https://x.com/Mashiro_0619/status/2138584784670781852",
+          "summary": "梳理 OpenAI 最新非支持地区使用说明：在非支持地区使用 ChatGPT 或 API、向非支持地区提供访问服务、以及使用非支持地区支付方式均面临封号或禁用风险，提醒国内用户及开发者留意账号与业务合规边界。",
+          "reason": "直接印证你“国内部署项目优先选择 Mastra 等模型解耦方案”的架构判断，同时也是帮自媒体新手读者避开封号与中转踩坑的重要实用情报。"
+        }
+      ]
+    }
+  ]
+}
