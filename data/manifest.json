@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "latest": "2027-01-01",
-  "totalIssues": 18,
-  "updatedAt": "2027-01-01T00:03:50Z",
+  "latest": "2027-01-02",
+  "totalIssues": 19,
+  "updatedAt": "2027-01-02T00:04:26Z",
   "dates": [
     {
       "date": "2026-12-15",
@@ -236,6 +236,19 @@
         "trends": 12,
         "x": 10,
         "release": 1
+      }
+    },
+    {
+      "date": "2027-01-02",
+      "sections": {
+        "trends": true,
+        "x": true,
+        "release": true
+      },
+      "counts": {
+        "trends": 12,
+        "x": 10,
+        "release": 0
       }
     }
   ]

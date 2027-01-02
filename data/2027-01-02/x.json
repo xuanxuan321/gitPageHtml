@@ -1,0 +1,126 @@
+{
+  "date": "2027-01-02",
+  "generatedAt": "2027-01-02 08:01 CST",
+  "streams": [
+    {
+      "key": "following",
+      "title": "Following 关注流精选",
+      "totalScanned": 40,
+      "timeSpan": "2027-01-01 00:09 UTC ~ 23:35 UTC（北京时间 01-01 08:09 ~ 01-02 07:35，自 60 条中筛选近 24 小时 40 条）",
+      "overviewIntro": "2027 年元旦关注流围绕 Grok 5 扩容与工程实测、Anthropic 隐私风波、新年额度重置及 AI 工程范式展开：",
+      "themes": [
+        {
+          "title": "Grok 5 扩容与 3D/代码实战刷屏",
+          "detail": "Elon Musk 宣布 Grok 5 Beta 从 1k 扩至 10k 用户；社区大量涌现“One Prompt Man”实测，包括 xQc 直播吸引 70 万+ 观众围观用 Grok 5 开发游戏、无外部依赖从视频复刻 3D 办公室、Max 推理+多子代理生成 3D 场景与“鹈鹕骑单车”，以及 `@poteto` 开源 `grok-5-aaa-experiments` 仓库。"
+        },
+        {
+          "title": "大模型训练透明度与祛魅讨论",
+          "detail": "`@MinLiBuilds` 与 `@teortaxesTex` 拆解 Grok 5 训练工程参数（1.8T 总参 / 150B 独立激活 / 100T Token / 22 万张 GB300 / 自研 C++ 框架 11 天完成预训练 / API $2/$6），指出其用工程迭代速度打破“神秘算法神话”，并与 DeepSeek、Anthropic 的公开透明度做横向对比。"
+        },
+        {
+          "title": "Anthropic 隐私道歉争议与新年额度重置",
+          "detail": "Anthropic 工程负责人 Rahul Patil 就两起隐私与反欺诈失误致歉，但随后被社区备注指出自 2024 年 6 月起聊天标题即通过隐蔽追踪共享给 Sift 且设备检查系秘密测试；与此同时，Antigravity（`@_mohansolo`）与 Codex/ChatGPT（`@thsottiaux`）均在元旦宣布全量额度重置，X Premium 用户还可在 Grok Build App 领取第三方模型赠送额度。"
+        },
+        {
+          "title": "AI 视频工作流与工程思维演进",
+          "detail": "涉及可灵 4.5 动漫导演提示词 Skill（`nuyoah-ai-works/kling45-anime-director`）开放、CMU 减少 AI 视频“抽卡”技术路线被网友用 GPT-6.3 Astra 与 MiniMax H3 自行验证，以及云谦（`@chenchengpro`）等开发者对“先造工具再干活”的研发模式讨论。"
+        }
+      ],
+      "picks": [
+        {
+          "handle": "@poteto",
+          "title": "Grok 5 性能工程反敷衍 Prompt 约束",
+          "url": "https://x.com/poteto/status/2139142978375463208",
+          "summary": "分享高频使用的性能优化系统提示词：明确要求 AI 拒绝临时凑合的 workaround、直面根因修复；在代码真正跑快前禁止把缓存、超时、限流和上限当作拐杖；对热路径必须计算带宽/周期/核心/帧时间等物理上限并只保留实测有效收益。",
+          "reason": "高度契合你的 Harness Engineering 研究，可直接提炼为编码 Agent 防敷衍、反技术债的系统级约束规则。"
+        },
+        {
+          "handle": "@MinLiBuilds",
+          "title": "Grok 5 训练工程拆解：用 11 天迭代速度给技术神话祛魅",
+          "url": "https://x.com/MinLiBuilds/status/2138999328089981145",
+          "summary": "梳理 Grok 5 核心工程指标（1.8T 循环架构、100T Token、22 万张 GB300、自研 C++ 框架将半年级训练压到 11 天、MFU 超 25%、AA 智力指数 60、API $2/$6），指出其虽非绝对最强，但用公开可验证的大规模工程能力打破了硅谷“神秘教师模型”的话术包装。",
+          "reason": "满足你对“真实工程边界、可验证数据、戳破神秘包装”的偏好，也是极好的行业深度解读与自媒体去魅素材。"
+        },
+        {
+          "handle": "@dotey",
+          "title": "Anthropic 隐私致歉遭社区备注打脸：公关口径与事实边界",
+          "url": "https://x.com/dotey/status/2138839447571669195",
+          "summary": "转引社区对 Anthropic 工程负责人 Rahul Patil 元旦道歉信的补充事实：官方将其表述为“近期失误、沟通偏慢”，但社区备注指出自 2024 年 6 月起聊天标题就通过隐蔽追踪共享给 Sift，设备检查属秘密测试，且两起事件均因外部曝光才披露。",
+          "reason": "既关系到你关注的 Claude / Anthropic 生态风控与国内使用风险，也是拆解“大厂公关声明与真实合规边界”的绝佳选题。"
+        },
+        {
+          "handle": "@chenchengpro",
+          "title": "云谦：AI 降低造工具成本后，“先造工具再干活”反而最快",
+          "url": "https://x.com/chenchengpro/status/2138834606933881305",
+          "summary": "umijs/dvajs 作者云谦回应“AI 时代三种工作方式”讨论，表示自己始终是“先把任务放一边、先造工具”的类型；以前这常被视为不务正业，但在 AI 把造工具边际成本压极低后，先搭好自动化工具链反而成了最快的路径。",
+          "reason": "与你九年前端架构经验及当前聚焦 Worktree 并行、PLAN.md、自动化验收等 Harness 基础设施建设的实践高度共鸣。"
+        },
+        {
+          "handle": "@dajumaoai",
+          "title": "可灵 4.5 动漫导演 Skill 开源，可直接接入 Agent 工作流",
+          "url": "https://x.com/dajumaoai/status/2138909509250961526",
+          "summary": "原作者 `@nanyuan0412` 决定将此前邮件审批的 `kling45-anime-director`（针对可灵 4.5 Preview 的 3–45 秒二维与 2.5D 动漫导演提示词 Skill）直接开源，允许创作者自由修改并接入自己的 Agent 自动化工作流。",
+          "reason": "直接服务于你“将 AI 视频工具转化为普通人可复现工作流”的自媒体探索，可作为 Skill 封装视觉创作能力的实操样本。"
+        }
+      ]
+    },
+    {
+      "key": "foryou",
+      "title": "For You 算法流精选",
+      "totalScanned": 45,
+      "timeSpan": "2027-01-01 00:16 UTC ~ 23:29 UTC（北京时间 01-01 08:16 ~ 01-02 07:29，自 60 条中筛选近 24 小时 45 条）",
+      "overviewIntro": "算法流除涵盖 Grok 5 3D WebGPU 引擎、Antigravity 安卓破百万下载与新年四项更新、Grok Build 赠送 $75 第三方模型额度（含 Opus 5.6 / Astra 6.3 / Gemini）外，中文与海外开发者还密集分享了高价值 Agent 工程实践与内容变现方法论：",
+      "themes": [
+        {
+          "title": "Agent 工程架构、记忆与协作看板",
+          "detail": "涌现 Matt Pocock 的 SDD + 决策审查 + 自建协作看板 `cookout` 与 300K 上下文实验、MCP 懒加载破坏 Prompt Caching 悖论讨论、`poteto/brainmaxxing` 自改进 Skill 记忆库、`SQLite 存详情 + MEMORY 做目录索引` 防记忆混乱方案，以及 `@petergyang` 对 `@t3dotcodes`、`@orca_build` 与多模型统一 Harness 的对比探讨。"
+        },
+        {
+          "title": "AI Native 开源工具与全栈技术栈",
+          "detail": "原 Clash Verge 作者推出 Rust + GPUI + Local MCP 网络调试客户端 **Verge**；谷歌官方开源 `gemini-api-cli`（6,300+ Star，内置 Skill）；`@realchendahuang` 公开 React 19 / TanStack / Hono / Vite+ / PG17 / Rust 原生壳全栈选型；另有 Codex 无线安装 `LenoMusic` 到 iPhone 的无数据线实操案例。"
+        },
+        {
+          "title": "AI 自媒体起号、脚本结构与视频 Skill",
+          "detail": "李尚龙开源 MIT 协议竖屏口播 AI 剪辑 Skill `koubou-video-edit`；0 粉新号 3 天 43 万播放（AI 故事 + Blender 脚本）冷启动与防划走分析框架；Dan Koe 内向者打造个人 IP 访谈提示词；以及 14,022 张姿势/服装/三视图角色卡远程 MCP（POSE & CHARACTER Atlas）与 Muse 10 大信息差副业盘点。"
+        }
+      ],
+      "picks": [
+        {
+          "handle": "@oxsylas",
+          "title": "Matt Pocock 的 7 项 AI 工程实验：SDD、决策审查与 cookout 看板",
+          "url": "https://x.com/oxsylas/status/2138929587883221446",
+          "summary": "详细拆解 Matt Pocock 休假期间的 7 项工程探索：用规格驱动开发（SDD）+ 属性测试防止规格漂移；自研多 Agent 协作看板 `cookout`；用记录架构选型的“决策审查（Decision Review）”取代阻塞式逐行代码审查；并测出 Opus 5.6 较佳的自动压缩上下文窗口为 300K。",
+          "reason": "几乎逐项命中你的核心研究方向——Harness Engineering、Agent 协作看板选型、决策验收颗粒度与长上下文窗口实测。"
+        },
+        {
+          "handle": "@zcswl7961",
+          "title": "MCP 工具懒加载反而推高账单：前缀缓存失效的工程悖论",
+          "url": "https://x.com/zcswl7961/status/2139135329227743495",
+          "summary": "点出一个常见的 Agent 架构盲区：为了避免 30 个 MCP 工具撑爆上下文而实施“按需懒加载”，结果第 3 轮动态往 Tool 列表追加 2 个新 Schema 后，直接打碎前缀缓存（Prompt Caching）哈希，导致后续十几轮全部全价重算、成本不降反升。",
+          "reason": "直击你关注的“Skills vs MCP 架构取舍”与上下文优化边界，既能指导工程落地避坑，也适合做成拆解“伪优化”的硬核科普选题。"
+        },
+        {
+          "handle": "@zzzgydi",
+          "title": "原 Clash Verge 作者开源 AI Native 网络调试器 Verge（内置 Local MCP）",
+          "url": "https://x.com/zzzgydi/status/2138917813775655003",
+          "summary": "放弃 WebView，改用 Rust + GPUI + Mihomo 重写原生客户端（内存仅几十 MB），并将代理、按需 MitM 抓包改写与 Local MCP Server 融为一体，解决 AI 调试接口时代理与抓包工具冲突的问题。",
+          "reason": "兼具极高日常开发实用性与“MCP 解决真实工作流痛点”的示范效应，适合作为“AI 编程调试基础设施”实操展示内容。"
+        },
+        {
+          "handle": "@virgilxbt",
+          "title": "SpaceXSI 工程师开源 brainmaxxing：Agent 持久化记忆与 Skill 自改进",
+          "url": "https://x.com/virgilxbt/status/2139016770849489099",
+          "summary": "介绍 `@poteto` 在 GitHub 开源的 `poteto/brainmaxxing`，定位为极简的持久化记忆与技能迭代框架：记录每次用户纠错、从历史会话中挖掘教训，并据此自动重写和升级 Agent 自身的 Skills。",
+          "reason": "完美呼应 Compound Engineering（计划 → 执行 → 审查 → 沉淀）的“沉淀”闭环，可与传统本地文件记忆方案做深度对比测评。"
+        },
+        {
+          "handle": "@jchencode",
+          "title": "2026 年末独立全栈技术栈全景参考（React 19 + Hono + Vite+ + PG17）",
+          "url": "https://x.com/jchencode/status/2138944584206164399",
+          "summary": "转引 `@realchendahuang` 整理的 8 大场景主力技术栈清单：涵盖 React 19 + TanStack + Hono + Better Auth、Vite+/Rolldown/Oxc 工具链、Cloudflare 全家桶边缘部署、PostgreSQL 17 高可用与 Rust/Longbridge NSH 替代 Electron 等实战选型。",
+          "reason": "非常契合你九年前端架构转全栈的视角，可作为 Next.js App Router + Supabase 主线之外的工程对照清单与前端向选题参考。"
+        }
+      ]
+    }
+  ]
+}

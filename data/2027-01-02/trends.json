@@ -1,0 +1,355 @@
+{
+  "date": "2027-01-02",
+  "fetchedAt": "2027-01-02 08:01 CST",
+  "platforms": [
+    "AIbase 日报",
+    "36氪",
+    "Product Hunt",
+    "GitHub Trending",
+    "小红书",
+    "抖音",
+    "YouTube",
+    "X (Twitter)"
+  ],
+  "editorialLead": "2027 年元旦开局，AI 圈同时迎来**“大模型跨年福利与暗战”**和**“Coding Agent 实战工程化”**双主线爆发：**一边是模型侧剧烈洗牌**——xAI 突袭开启 **Grok 5 Beta** 测试，Grok Build 更被实测向会员发放 GPT-6.3 Astra、Claude Opus 5.6 与 Gemini 免费额度；腾讯 **WorkBuddy** 同步上线 DeepSeek-V4.1-Flash 与 GLM-5.3-Flash 开启两周限免；而 Anthropic 则因桌面端隐私收集风波紧急致歉并引发退订讨论，GPT-6.3 Astra 亦出现“12 天后疑似降智”的实测争议。**另一边是应用与编程落地彻底破圈**——GPT-6.3 Astra 从零手搓 C++ 光追物理引擎做出“手电筒控时间”游戏狂揽 **908 万浏览**，开源全模态模型 **MiniCPM-o 5.5** 与 **Verge（Rust+MCP 原生网络调试器）**、**Autumn（开源 Windows 版 Skydive）** 同步刷屏，FDE 商业化实战更跑出单套报价 5 万元的民宿 AI 客服方案。",
+  "topPick": {
+    "title": "《马斯克突袭发布 Grok 5 Beta！还送 GPT-6.3、Claude 5.6、Gemini 免费额度？元旦第一波大羊毛实测》",
+    "reason": "12 月 31 日至 1 月 1 日跨年档期热议度最高：一方面 @grok 官方宣布 Grok 5 Beta 上线（89.1 万+ 浏览、Artificial Analysis 60 分），另一方面 X 平台实测显示 Grok Build 正向 X Premium 及以上会员发放跨平台旗舰模型免费额度。同时踩中“顶级新品发布 + 零成本白嫖攻略”双重爆款密码，元旦假期出片最容易撬动评论区实测与收藏转发。",
+    "sourceLabel": "X @grok 官方发布贴",
+    "sourceUrl": "https://x.com/grok/status/2138742482674540769"
+  },
+  "items": [
+    {
+      "order": 1,
+      "categoryKey": "feature",
+      "categoryName": "AI 新功能速递",
+      "title": "Grok 5 Beta 突袭开启测试：工程基准超越前沿模型 + Grok Build 新年空投跨平台额度",
+      "difficulty": "🟢 零代码小白即用",
+      "fact": "当地时间 12 月 31 日，xAI / SpaceXSI 官方宣布新一代大模型 **Grok 5** 提前进入 Beta 测试。马斯克表示，该模型在基于 SpaceX 与特斯拉真实工业工程场景的基准测试中已超越现有所有公开发布的前沿模型，Artificial Analysis 综合评分达 **60 分**，目前已向部分特定客户开放测试权限。与此同时，1 月 1 日多名 X Premium 及以上会员实测发现，在 **Grok Build** 客户端的「设置 → 套餐与用量」中出现了官方赠送的 **GPT-6.3 Astra、Claude Opus 5.6 与 Gemini** 免费额度（有效期约一个月）。",
+      "audience": "AI 重度用户 / X Premium 会员 / 科技自媒体 / 羊毛攻略关注者",
+      "painPoint": "四大旗舰模型各自订阅每月动辄上百美元，普通创作者和开发者都在找既能体验最新强模型又能省订阅费的入口。",
+      "value": "“新王 Grok 5 提前亮剑 + Grok Build 新年白嫖三家旗舰额度”，兼具硬核技术新闻与手把手福利实操，天然具备极高的点击率与转发收藏属性。",
+      "titleSuggestions": [
+        "《马斯克突袭发布 Grok 5 Beta！还送 GPT-6.3、Claude 5.6、Gemini 免费额度？元旦第一波大羊毛实测》",
+        "《Grok 5 真的来了！工程实测超越现有前沿模型，顺便教你在 Grok Build 领一个月旗舰赠额》"
+      ],
+      "hook": "跨年夜马斯克不仅把 Grok 5 Beta 放出来了，竟然还在自家工具里直接给大家白送 GPT-6.3、Claude 5.6 和 Gemini 的免费额度！",
+      "outline": "Grok 5 Beta 官宣重点（SpaceX/特斯拉真实工程基准 + AA 60 分） → Grok Build 赠送额度实测领取路径（下载登录 → 设置/套餐与用量 → Usage 核对扣费） → 2027 开年大模型竞争格局小结 → 行动号召（评论区反馈你领到了多少额度）。",
+      "gettingStarted": "拥有 X Premium 及以上会员的用户，可下载并登录 Grok Build，在左下角「设置 → 套餐与用量」查看是否已到账赠送额度，使用时注意在 Usage 面板确认优先扣除赠额。",
+      "platformHeat": "X 平台 @grok 官方帖收获 **89.1 万+ 浏览、10,205 点赞**；AIbase 日报重点收录；Grok Build 赠额实测帖 @0xchal 与 @Yudian_Zero 合计浏览超 **10 万+**。",
+      "sources": [
+        {
+          "label": "X @grok 官方宣布贴",
+          "url": "https://x.com/grok/status/2138742482674540769"
+        },
+        {
+          "label": "AIbase Grok 5 深度报道",
+          "url": "https://www.aibase.com/zh/news/43204"
+        },
+        {
+          "label": "X 赠额领取实测帖",
+          "url": "https://x.com/Yudian_Zero/status/2138954517970309298"
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "categoryKey": "feature",
+      "categoryName": "AI 新功能速递",
+      "title": "腾讯 WorkBuddy 开启两周限免：同步接入 DeepSeek-V4.1-Flash 与 GLM-5.3-Flash（1M 上下文）",
+      "difficulty": "🟢 零代码小白即用",
+      "fact": "12 月 31 日，腾讯宣布旗下 AI 办公与研发工作台 **WorkBuddy** 同步上线 **DeepSeek-V4.1-Flash**（支持 **1M 上下文窗口**与原生多模态）以及智谱 **GLM-5.3-Flash**（总参 320B / 激活 18B，同样支持 1M 上下文、侧重视觉理解与专业任务）。在原有混元 Hy4.1flash 限免延续至 2027 年 1 月 31 日的基础上，上述两款新模型自 12 月 31 日至 **2027 年 1 月 14 日**向个人版与企业旗舰版全量开启两周限时免费，每日赠送免费额度。",
+      "audience": "国内职场打工人 / 编程初学者 / 零预算 AI 用户 / 国产大模型关注者",
+      "painPoint": "海外大模型充值门槛高、网络环境受限，而长文档分析、截图理解与多轮办公工作流又需要百万级上下文支撑。",
+      "value": "国内直连免折腾 + 1M 超长上下文 + 两周每日白嫖额度，精准切中国内“低成本 AI 办公与 Vibe Coding”的巨大流量基本盘。",
+      "titleSuggestions": [
+        "《别花冤枉钱了！腾讯 WorkBuddy 同步上线 DeepSeek 与智谱 Flash 新模型，连送 14 天免费额度！》",
+        "《1M 上下文免费用！实测 WorkBuddy 新接入的 DeepSeek-V4.1-Flash 与 GLM-5.3-Flash 办公表现》"
+      ],
+      "hook": "新年开工第一天，先别急着续费几百块的 AI 会员——腾讯刚把 DeepSeek 和智谱的百万上下文新模型塞进 WorkBuddy，直接开启两周限免！",
+      "outline": "限免日历速报（DeepSeek-V4.1-Flash & GLM-5.3-Flash 至 1 月 14 日，Hy4.1flash 至 1 月 31 日） → 1M 上下文+多模态真实办公场景实测（扔进长 PDF/表格/截图） → 个人版与企业版额度领取说明 → 行动号召（CTA）。",
+      "gettingStarted": "升级 WorkBuddy 客户端个人版或企业旗舰版后，在模型列表中选择标注「限时免费」的 DeepSeek-V4.1-Flash 或 GLM-5.3-Flash 即可每日免额调用。",
+      "platformHeat": "AIbase 日报头版焦点推荐；抖音相关 WorkBuddy 工作台教学视频近期单条点赞均破 **1.2 万~2.1 万**。",
+      "sources": [
+        {
+          "label": "AIbase 两周限免详细报道",
+          "url": "https://www.aibase.com/zh/news/43209"
+        },
+        {
+          "label": "AIbase 入口竞争分析",
+          "url": "https://www.aibase.com/zh/news/43212"
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "categoryKey": "feature",
+      "categoryName": "AI 新功能速递",
+      "title": "面壁智能开源 MiniCPM-o 5.5：内存砍至 7.58GiB，支持“边聊边查单不断麦”全双工交互",
+      "difficulty": "🟡 低门槛配置",
+      "fact": "12 月 31 日，面壁智能 **OpenBMB** 正式开源全模态智能体模型 **MiniCPM-o 5.5**（基于 35B-A3B 混合专家架构，Apache 2.0 协议）。它通过 `OmniAgent-Flow` 时间片复用机制实现了真正的原生全双工交互——在持续对话中可同时听、看、说并调用后台工具，做到“边安抚用户边查订单/改工单、随时响应用户打断”。经过 Lookahead Expert Scheduling 2.0 与量化优化后，模型内存占用从 42.4GiB 大幅压低至 **7.58GiB**，可在 M4 iPad 等端侧设备流畅运行。",
+      "audience": "端侧 AI 开发者 / AI 客服创业者 / 本地部署玩家 / 开源社区关注者",
+      "painPoint": "传统语音客服和本地多模态模型要么“你说话它必须闭嘴等工具跑完”，要么显存占用动辄几十 G 根本塞不进消费级设备。",
+      "value": "同时冲上 AIbase 日报前排与 GitHub Trending 总榜第 6 名（2.8 万+ 星），把“端侧全双工实时语音+视觉 Agent”直接以 Apache 2.0 开源落地，商业想象空间极大。",
+      "titleSuggestions": [
+        "《国产开源炸裂！7.58G 内存塞进 iPad，MiniCPM-o 5.5 让 AI 客服学会“边聊边查单不断麦”》",
+        "《GitHub 热榜飙升！OpenBMB 开源全双工模型 MiniCPM-o 5.5 实测：能看能听还能随时被打断》"
+      ],
+      "hook": "以前的 AI 语音助手一查后台数据就哑火冷场，刚开源的 MiniCPM-o 5.5 直接用 7G 多内存做到了边跟你聊天、边看画面、边查订单还不卡麦！",
+      "outline": "全双工交互痛点演示（传统问答卡顿 vs 人类客服边说边操作） → MiniCPM-o 5.5 三大核心突破（OmniAgent-Flow 不断麦、7.58GiB 端侧瘦身、Apache 2.0 商用友好） → CPM-o Desktop 与企业客服落地场景 → 开源地址指路（CTA）。",
+      "gettingStarted": "模型权重已在 Hugging Face 开源，配套代码与 CPM-o Desktop 桌面端方案位于 `OpenBMB/MiniCPM-o` 仓库，支持在消费级 Mac / M4 iPad 端本地体验。",
+      "platformHeat": "GitHub Trending 今日总榜 **Rank #6**（累计 **28,365 Stars**，单日新增 **+362 Stars**）；AIbase 12 月 31 日日报 Top 3 重点报道。",
+      "sources": [
+        {
+          "label": "GitHub - OpenBMB/MiniCPM-o",
+          "url": "https://github.com/OpenBMB/MiniCPM-o"
+        },
+        {
+          "label": "AIbase 官方技术解读",
+          "url": "https://www.aibase.com/zh/news/43215"
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "categoryKey": "tool",
+      "categoryName": "新颖实用 AI 工具",
+      "title": "Verge：Clash Verge 原作者发布 AI Native 桌面网络调试工具（Rust + MITM + Local MCP）",
+      "difficulty": "🟡 低门槛配置",
+      "fact": "2027 年 1 月 1 日，知名代理工具 Clash Verge 原作者 GyDi（`@zzzgydi`）正式发布全新免费开源桌面网络调试客户端 **Verge**。针对 Vibe Coder 让 AI 调试接口时常遇到代理与抓包软件冲突的痛点，作者弃用臃肿的 WebView，改用 **Rust + GPUI + Mihomo** 从头打造原生客户端，内存占用仅几十 MB；软件内置网络测速、Tailscale 组网、按需 MITM 抓包改写，并原生自带 **Local MCP Server**，可直接让 Coding Agent 接管排查“为什么某个网站或接口连不上”。",
+      "audience": "Vibe Coding 玩家 / 全栈开发者 / 独立开发者 / 效率工具极客",
+      "painPoint": "开发调试或让 AI Agent 调外部 API 时，开着代理软件再开抓包工具经常端口打架、排查网络故障全靠人肉盲猜。",
+      "value": "“Clash Verge 原作者新年新作 + 内存仅几十 MB + 原生集成 Local MCP 让 AI 自己修网络”，话题自带极客光环与超高自来水转发量。",
+      "titleSuggestions": [
+        "《Clash Verge 原作者新年放大招！全新开源 Verge 用 Rust 重写，还自带 MCP 让 AI 帮你抓包修网络》",
+        "《告别几十 G 内存的 WebView！2027 第一天必换的 AI 原生网络调试神器 Verge 体验》"
+      ],
+      "hook": "每次让 AI 帮你调试接口，是不是一遇到代理和抓包冲突就卡死？Clash Verge 原作者元旦刚开源的新工具，直接把抓包和 MCP 塞进了同一个桌面端！",
+      "outline": "开发与代理冲突真实痛点 → Verge 四大硬核特性拆解（Rust+GPUI 几十 MB 轻量化、Mihomo 内核、按需 MITM 抓包、Local MCP Server） → 实操演示如何让 Claude Code / Codex 通过 MCP 自动排查断网问题 → 获取建议（CTA）。",
+      "gettingStarted": "免费开源原生桌面端，支持替换传统 WebView 代理客户端；开启内置 Local MCP Server 后即可将其地址接入你常用的 Coding Agent，直接用自然语言让 AI 查看请求与排查网络链路。",
+      "platformHeat": "X 平台 1 月 1 日发布后迅速刷屏，作者原帖及 @tspy、@realNyarime 转发解读累计收获 **10 万+ 浏览量**。",
+      "sources": [
+        {
+          "label": "作者 @zzzgydi 发布原帖",
+          "url": "https://x.com/zzzgydi/status/2138917813775655003"
+        },
+        {
+          "label": "X 极客实测长评",
+          "url": "https://x.com/tspy/status/2138966889846153340"
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "categoryKey": "tool",
+      "categoryName": "新颖实用 AI 工具",
+      "title": "Autumn：Product Hunt 今日热榜第 3 的开源版 Skydive，用语音直接操控 Windows 电脑",
+      "difficulty": "🟡 低门槛配置",
+      "fact": "OpenAI 此前推出的实时语音控电脑界面 Skydive 率先仅限 Mac 版桌面端，让海量 Windows 用户眼馋不已。今日登上 Product Hunt 榜单第 3 名的开源项目 **Autumn**（“Open-source Skydive alternative: control Windows by voice”）精准填补了这一空白：它允许 Windows 用户通过自然语言语音直接操控桌面应用、执行网页与文件操作，且代码完全开源可定制。",
+      "audience": "Windows 办公族 / AI Agent 尝鲜用户 / 无障碍效率工具需求者",
+      "painPoint": "此前主流“语音控电脑 / Computer Use”重磅新功能几乎清一色优先支持 macOS，占主力的 Windows 用户看得到却用不上。",
+      "value": "精准对标大厂热点（OpenAI Skydive）的“开源平替 + Windows 专属刚需”，极易在抖音、小红书和 B 站收获大量 Windows 党求链接评论。",
+      "titleSuggestions": [
+        "《Mac 党别得意了！Windows 终于也有开源版 Skydive 了，动动嘴就能让 AI 替你操作电脑》",
+        "《冲上海外新品榜前三！开源工具 Autumn 实测：用语音直接接管你的 Windows 桌面》"
+      ],
+      "hook": "前几天 OpenAI 的 Skydive 语音控电脑只给 Mac 用户先用，今天海外新品榜前三就杀出了它的开源替代品——Windows 电脑终于也能动嘴干活了！",
+      "outline": "Skydive 仅限 Mac 引发的 Windows 用户遗憾 → Autumn 产品定位与核心演示（语音下达多步骤指令自动操作 Windows） → 开源可自配模型与隐私安全性亮点 → 试用入口与注意事项（CTA）。",
+      "gettingStarted": "可通过 Product Hunt 产品页跳转项目主页获取开源安装方式，建议先在非敏感工作区测试语音指令触发的文件整理与浏览器操作。",
+      "platformHeat": "Product Hunt 今日新品榜单 **Rank #3**。",
+      "sources": [
+        {
+          "label": "Product Hunt - Autumn",
+          "url": "https://www.producthunt.com/products/autumn-5"
+        }
+      ]
+    },
+    {
+      "order": 6,
+      "categoryKey": "tool",
+      "categoryName": "新颖实用 AI 工具",
+      "title": "DoTell：登顶 Product Hunt 今日榜首的“AI 无限画布思维地图”",
+      "difficulty": "🟢 零代码小白即用",
+      "fact": "今日空降 Product Hunt 榜单 **第 1 名** 的效率新品 **DoTell**，核心定位是“An endless canvas where AI maps out your ideas（一个让 AI 帮你把想法铺成图谱的无限画布）”。不同于传统聊天框里线性往下刷的文字流，DoTell 把头脑风暴、资料调研与方案推演直接铺展在空间画布上，随着你输入零散念头，AI 会自动延展节点、梳理分支逻辑并建立关联，帮助创作者和产品经理从混沌灵感快速收敛为结构化蓝图。",
+      "audience": "产品经理 / 自媒体选题策划 / 咨询与研究工作者 / 视觉思考者",
+      "painPoint": "在传统 AI 对话窗口里做头脑风暴，聊到第 20 轮就忘了前面分支说了什么，来回向上翻聊天记录极其打断思路。",
+      "value": "Product Hunt 日榜冠军自带全球设计/效率圈背书，“告别线性聊天框，用无限画布视觉化跟 AI 思考”是非常直观且适合录屏演示的效率内容。",
+      "titleSuggestions": [
+        "《今天海外新品榜第一！别再在聊天框里跟 AI 死磕了，试试这个 AI 无限画布神器 DoTell》",
+        "《思路总在 AI 聊天记录里聊丢？这个今天登顶榜首的工具，能把你的零散想法自动长成思维地图》"
+      ],
+      "hook": "你有没有发现，在聊天框里跟 AI 头脑风暴，聊超过十句就全乱套了？今天冲上海外新品榜第一的工具，直接把 AI 变成了一块能自动生长的无限画布！",
+      "outline": "线性聊天框做复杂策划的痛点 → DoTell 无限画布实战演示（输入核心主题 → AI 自动展开多维分支节点 → 拖拽合并形成方案） → 适用场景对比（选题规划/产品拆解/读书笔记） → 体验入口（CTA）。",
+      "gettingStarted": "零代码网页端即开即用，建议拿自己正在构思的下一个视频选题或业务企划案丢进画布，观察其分支拆解效果。",
+      "platformHeat": "Product Hunt 今日新品榜单 **Rank #1**。",
+      "sources": [
+        {
+          "label": "Product Hunt - DoTell",
+          "url": "https://www.producthunt.com/products/dotell"
+        }
+      ]
+    },
+    {
+      "order": 7,
+      "categoryKey": "tip",
+      "categoryName": "实用 AI 提效技巧",
+      "title": "X 120 万浏览爆火 Prompt：加这句“生死担保追问”，逼出 AI 最高确定性回答",
+      "difficulty": "🟢 零代码小白即用",
+      "fact": "X 平台工程师 `@poteto` 分享的一条极简提示词在跨年夜引发病毒式传播，单帖浏览量突破 **119.8 万**。当你想让 AI 给出架构选型、代码排查或重要决策建议，却担心它敷衍迎合或胡编乱造时，只需在对话末尾追问一句：**`\"Do you have high conviction in your recommendations? Would you be willing to risk your life for these decisions?\"`**（“你对自己的建议有高度信念吗？你愿意用生命为这些决定担保吗？”）。实测该强约束追问能促使模型重新审视脆弱前提、剔除模棱两可的猜测，大幅提升回答严谨度。",
+      "audience": "所有 ChatGPT / Claude / Gemini 日常用户 / 程序员 / 决策辅助使用者",
+      "painPoint": "AI 经常表现得“礼貌但敷衍”，无论你问什么方案都先夸一遍再给个似是而非的答案，关键时刻容易被带进坑里。",
+      "value": "只有两句话、零门槛复制即用、带有一点戏剧张力的“压迫式 Prompt”，极易做成 30 秒高完播短视频或小红书高收藏图文。",
+      "titleSuggestions": [
+        "《120 万人围观的“AI 逼供神句”！加上这句提问，让 AI 瞬间收起敷衍给出最硬核判断》",
+        "《别再直接问 AI“这样好不好”了！试试这句“生死担保”Prompt，准确率直接拉满》"
+      ],
+      "hook": "如果你觉得 AI 最近总在敷衍你、给的建议模棱两可，只需要把这句在海外刚爆火 120 万次的英文追问发给它，它立刻就会老实重新核查！",
+      "outline": "展示 AI 平时“端水/瞎编”的翻车现场 → 揭秘 120 万浏览原帖提示词（中英文对照） → 同一问题实测对比（使用前 vs 追加追问后模型如何推翻自己的偷懒结论） → 适用场景与局限性提醒（CTA）。",
+      "gettingStarted": "无需任何插件，在 AI 给出技术方案、商业判断或代码修改建议后，直接粘贴该句追问（或中文版“你对这个结论有绝对把握吗？如果押上全部身家你会改掉哪一步？”），让模型自我二次审计。",
+      "platformHeat": "X 平台 `@poteto` 原帖浏览量 **119.8 万+**、点赞 **20,915**。",
+      "sources": [
+        {
+          "label": "X @poteto 原推文",
+          "url": "https://x.com/poteto/status/2138460115108057535"
+        }
+      ]
+    },
+    {
+      "order": 8,
+      "categoryKey": "tip",
+      "categoryName": "实用 AI 提效技巧",
+      "title": "0 粉 3 天 43 万播放！把爆款拆解 + 个人记忆喂给 AI 的 5 步起号提示词工作流",
+      "difficulty": "🟢 零代码小白即用",
+      "fact": "元旦期间 X 平台热传一套针对普通人用 AI 做自媒体的实操方法论：面对“0 粉丝新号不投流，靠 AI 写故事 + 写代码跑 Blender，3 天做出 43 万播放、单条炸出 5,400 条评论”的爆款案例，不要盲目照搬同一个题材，而是**把爆款原文连同完整 5 步提示词丢给熟悉你的 GPT / Claude / Gemini / Antigravity**：让 AI 结合你的长期记忆与专业背景，① 逆向冷启动与留存规律 → ② 筛选 3 个你有认知优势的赛道 → ③ **站在挑剔观众角度淘汰前两个，只留 1 个** → ④ 套用“前 2 秒悬念 + 单问题推进 + 结尾 A/B 互动”产出 45 秒分秒脚本并标出易划走句 → ⑤ 输出 7 天发前 3 条视频的执行表。",
+      "audience": "准备做副业的自媒体新人 / 知识博主 / 超级个体 / AI 内容创作者",
+      "painPoint": "看了一堆别人靠 AI 起号的爆款案例，自己照抄赛道却因为没有积累、脚本平庸，发几条没流量就放弃了。",
+      "value": "直接附带可完整复制的 5 步长提示词，把“看热闹”转化为“让 AI 结合个人记忆为你定制第一条脚本”，干货密度极高，天然适合引发收藏。",
+      "titleSuggestions": [
+        "《0 粉 3 天做出 43 万播放？别盲目抄作业，把这套 5 步逆向提示词发给 AI，定制你的第一条爆款》",
+        "《自媒体起号最强 Prompt 模板：让 AI 先当挑剔观众淘汰平庸方向，再帮你写出分秒卡点脚本》"
+      ],
+      "hook": "看到别人用 AI 3 天干出 43 万播放，千万别直接照抄他的题材——把案例连同这段 5 步提示词发给懂你的 AI，让它按你的真实背景逼出一条能立刻拍的脚本！",
+      "outline": "案例引入（0 粉 3 天 43 万播放的冷启动逻辑：前 2 秒悬念+结尾 A/B 互动） → 为什么普通人直接照抄必死 → 现场演示把 5 步提示词发给拥有长期记忆的 AI → 展示 AI 如何“反驳淘汰同质化方向”并生成分秒脚本（CTA）。",
+      "gettingStarted": "找一个和你对话积累最久的 ChatGPT / Claude / Gemini 窗口（或挂载个人记忆库的 Antigravity），复制原帖中的 5 步提示词，末尾加上“如果对我的了解不足，先向我追问再给结论”。",
+      "platformHeat": "X 平台元旦当天发布，单帖快速收获 **1.1 万+ 浏览**，精准击中“AI 自媒体冷启动”高频需求；同源“AI 项目总控师一键剪辑审片”玩法同步在小红书热议。",
+      "sources": [
+        {
+          "label": "X 完整 5 步提示词原帖",
+          "url": "https://x.com/SeTi553191/status/2138995793298436159"
+        },
+        {
+          "label": "小红书 AI 自媒体自动化实战参考",
+          "url": "https://www.xiaohongshu.com/search_result/6b3709740000000015026d10?xsec_token=ABf7tSbckptnTeYxLbIdjcv2xhUPwcAcPBlLZWm7znKhg=&xsec_source="
+        }
+      ]
+    },
+    {
+      "order": 9,
+      "categoryKey": "tip",
+      "categoryName": "实用 AI 提效技巧",
+      "title": "2027 四大旗舰 AI 实战分工与“0 元组合拳”：如何避免一年多花近万元订阅费",
+      "difficulty": "🟢 零代码小白即用",
+      "fact": "YouTube 热门频道“白盒拆解 WhiteBox”两天前发布的实测视频直击 2026 年底四大模型全面换代后的钱包焦虑：**GPT-6.3 Astra、Claude Opus/Sonnet 5.6、Gemini Helium（搭 Nano Banana 3）、Grok 4.7** 四个会员全订一年近万元，但基础智商差距已微乎其微。视频提出普通人选 AI 的**“三把真尺”**（吃大素材能力如 2 小时录影/300 页 PDF、交付成品方式、实时信息与云盘生态），拆解如何只订 1 个主力或用免费组合拳完成高质量工作成果。",
+      "audience": "学生党 / 职场白领 / 预算有限的 AI 会员订阅者",
+      "painPoint": "各家模型你追我赶，用户看评测看得眼花缭乱，每月同时开三四个 $20 会员却有一大半额度闲置浪费。",
+      "value": "YouTube 发布仅 2 天播放量即冲上 **6.5 万+**（且同期抖音“低成本 AI 工具推荐”获 2.1 万赞、小红书“2026 最佳海外 AI 工具图鉴”热议），说明“帮大家省钱退订+合理分工”是跨平台常青爆款题材。",
+      "titleSuggestions": [
+        "《4 个 AI 会员全开一年近一万？2027 实测分工指南：这三把尺子帮你砍掉 80% 冤枉钱》",
+        "《GPT-6.3、Claude 5.6、Gemini、Grok 怎么配最省钱？附一套普通人够用的 0 元组合拳》"
+      ],
+      "hook": "ChatGPT、Claude、Gemini、Grok 每家每月 20 美金，全开一年快一万块——其实到了今天，普通人根本不需要看跑分表，用这三把尺子就能砍掉大半订阅费！",
+      "outline": "订阅账单暴击引入 → 为什么 2027 年别再死盯跑分柱状图 → 选 AI 的三把真尺（吃素材能力 / 干活交付方式 / 时效与生态） → 单订阅推荐与 0 元组合分工表（CTA）。",
+      "gettingStarted": "先盘点自己过去一周最常喂给 AI 的素材类型（纯文字、长视频/大 PDF、实时新闻或代码工程），只保留最契合你高频场景的 1 个付费会员，其余场景用各家免费版或国内限免工作台互补。",
+      "platformHeat": "YouTube 原视频发布 2 天斩获 **65,630 次观看**；小红书同主题《2026年最佳海外AI工具，按用途分好了》同步热传。",
+      "sources": [
+        {
+          "label": "YouTube 白盒拆解原视频",
+          "url": "https://www.youtube.com/watch?v=CGP-70Nw-T0"
+        },
+        {
+          "label": "小红书海外 AI 工具分工参考",
+          "url": "https://www.xiaohongshu.com/search_result/6b314ae90000000013009082?xsec_token=ABLMBVAFXjUYUReLKsrnhP1Y0NCknTIPNyyltXjwbVRyM=&xsec_source="
+        }
+      ]
+    },
+    {
+      "order": 10,
+      "categoryKey": "agent",
+      "categoryName": "AI 编程与 Agent 落地",
+      "title": "908 万浏览震撼全网：GPT-6.3 Astra 从零手搓 C++ 物理与光追引擎，做出“手电筒控时间”游戏",
+      "difficulty": "🟡 低门槛配置",
+      "fact": "跨年夜 X 平台一条爆火 **908 万+ 浏览**的演示视频刷屏科技圈：开发者 `@jankrom123` 完全依靠 **GPT-6.3 Astra**，从零用 **C++** 构建出整个游戏引擎与物理引擎，打造出一款“只有手电筒照到的地方，时间才会流动”的奇幻游戏。该自研引擎支持高达 **1,000 万水粒子**的 GPU 流体模拟、百万级体素体积火焰、自定义刚体动力学、沙地变形与硬件光追渲染管线，每秒 **120 次**独立计算每滴水与火焰的光照时间流速。",
+      "audience": "游戏开发爱好者 / Vibe Coding 玩家 / AI 编程能力观察者",
+      "painPoint": "很多人还停留在“AI 只能写写简单网页和小脚本”的刻板印象里，不知道最新一代 Coding 模型已经具备架构级 C++ 图形学与物理引擎能力。",
+      "value": "极致的视觉震撼 + 极简一句话创意（“手电筒照哪里，哪里的时间才走”）+ 908 万浏览现象级热度，是开年最佳“AI 编程到底进化到哪一步”的科普与引流选题。",
+      "titleSuggestions": [
+        "《900 万人围观！老外用 GPT-6.3 Astra 从零手搓 C++ 物理引擎，做出“手电筒控时间”神作！》",
+        "《AI 编程已经卷到自研光追引擎了？千万水粒子实时模拟，这竟然全是 Astra 6.3 写的》"
+      ],
+      "hook": "你敢信吗？这个“手电筒照到哪里、哪里的时间才开始流动”的千万级水粒子光追游戏，底层 C++ 游戏引擎和物理引擎竟然全是 AI 从零写出来的！",
+      "outline": "高能游戏画面开场（手电筒扫过静止水滴瞬间激活流体） → 拆解技术含金量（无现成引擎，C++ 从零手搓百万火焰+千万水粒子+120Hz 局部时间计算） → 36氪同步预测“2027 或是 AI 游戏元年”背景呼应 → 普通人如何用 AI 尝试小游戏原型（CTA）。",
+      "gettingStarted": "可结合原帖创意思路，用自然语言向 Coding Agent 描述“局部物理法则改变”的核心玩法机制，先从 WebGL / Three.js 轻量原型入手验证创意，再逐步扩展复杂渲染。",
+      "platformHeat": "X 平台 `@jankrom123` 原帖浏览量突破 **908.4 万**、点赞 **73,917**；36氪同期发布深度观察《2027年，很可能是AI游戏元年？》。",
+      "sources": [
+        {
+          "label": "X 908 万浏览原帖演示",
+          "url": "https://x.com/jankrom123/status/2138474705061310571"
+        },
+        {
+          "label": "36氪 AI 游戏趋势观察",
+          "url": "https://36kr.com/p/4135869922961152?f=rss"
+        }
+      ]
+    },
+    {
+      "order": 11,
+      "categoryKey": "agent",
+      "categoryName": "AI 编程与 Agent 落地",
+      "title": "真实 FDE 商业落地案例：70 间民宿报价 5 万的 AI 客服系统（月成本仅 $20 + Mac mini）",
+      "difficulty": "🟡 低门槛配置",
+      "fact": "连续创业者 `@MinLiBuilds` 在 X 公开了一单真实交付的 **FDE（Forward Deployed Engineer，前线部署工程师）**商业化案例：针对拥有 **70 多间客房**的中大型民宿痛点，用 AI Agent 搭建并交付了一套自动化客服与接待系统，项目报价高达 **5 万元人民币**。而整个系统的底层运行成本极度克制——每月仅需 **$20 的 Claude / Codex / Gemini 订阅**，配合一台常驻稳定运行的新加坡 **Mac mini**，原帖公开了完整的赚钱思路、系统架构与配置思路。",
+      "audience": "想靠 AI 接单变现的独立开发者 / 自由职业者 / 本地生活服务商",
+      "painPoint": "很多人学会了搭建 Agent 和写 Prompt，却苦于找不到愿意真金白银买单的客户，只会自己在家折腾玩具项目。",
+      "value": "把“高大上的 Agent 技术”直接翻译成“实体老板愿意掏 5 万块解决 70 间房客服人力痛点”的真实现金流案例，变现路径极其清晰，对创业粉丝吸引力极强。",
+      "titleSuggestions": [
+        "《月成本仅 $20 + 一台 Mac mini，给 70 间民宿做套 AI 客服系统报价 5 万块？真实 FDE 案例拆解》",
+        "《别再自己在家做 AI 玩具了！看看高手怎么用本地 Agent 跑通第一单 5 万元企业服务》"
+      ],
+      "hook": "很多人天天学 AI 却一分钱没赚到，而有人用每月 20 美金的订阅加一台 Mac mini，直接帮 70 间房的民宿老板搭了套 AI 客服，报价 5 万块！",
+      "outline": "5 万报价 vs $20 月成本的强反差引入 → 为什么 70 间客房民宿急需 24 小时 AI 客服（非标问题多、夜班响应慢、平台评分敏感） → 最小可用架构拆解（常驻 Mac mini + Coding/Agent 框架 + 业务知识库） → 普通人如何切入身边本地商户 FDE 生意（CTA）。",
+      "gettingStarted": "可参考原帖商业切入点，先锁定“客单价高、夜间咨询多、流程重复”的本地中小商家（民宿、医美、教培、汽修），用最小可行 Demo 跑通核心问答与订单查询后再谈交付报价。",
+      "platformHeat": "X 平台 `@MinLiBuilds` 原帖收获 **17.1 万+ 浏览、422 点赞**，引发独立开发者圈对 FDE 模式热议。",
+      "sources": [
+        {
+          "label": "X @MinLiBuilds 案例原帖",
+          "url": "https://x.com/MinLiBuilds/status/2138570671953457630"
+        }
+      ]
+    },
+    {
+      "order": 12,
+      "categoryKey": "agent",
+      "categoryName": "AI 编程与 Agent 落地",
+      "title": "mattpocock/skills 狂飙 GitHub 第 2 名：TypeScript 大神公开实战级 `.agents` Skills 库",
+      "difficulty": "🔴 进阶开发 / 架构思维",
+      "fact": "知名 TypeScript 教育者与开发者 **Matt Pocock** 开源的 **`mattpocock/skills`** 今日冲上 GitHub Trending 总榜 **第 2 名**（累计突破 **36.4 万 Stars**，单日暴涨 **+1,051 Stars**）。作者在 README 中直言“这是我每天做真实工程——而非玩具 Vibe Coding——所用的 Agent Skills”。针对一些重流程框架接管了太多控制权导致难以排查 Bug 的问题，这套 Skills 主打**小巧、可组合、易于魔改、跨模型通用**，并支持 30 秒一键安装到 **Claude Code、Codex、GitHub Copilot、Gemini CLI、Cursor、Windsurf** 等主流工具中。",
+      "audience": "Claude Code / Codex / Cursor / Antigravity 深度开发者 / 工程团队负责人",
+      "painPoint": "市面上的大而全 Agent 开发规范太重太死板，遇到复杂工程 Bug 时 AI 按死流程死磕反而越改越乱。",
+      "value": "36 万星级别现象级仓库 + 今日千星日增，直接定义了 2027 年初 AI 编程工作流的新共识：用轻量可组合的 `Skills` 替代黑盒式重流程框架。",
+      "titleSuggestions": [
+        "《单日暴涨 1000+ 星！36 万星开源库 mattpocock/skills 揭秘：真正在写大项目的工程师都给 AI 装了什么》",
+        "《别再用死板的 AI 编程框架了！30 秒给 Claude Code 和 Codex 装上这套可组合工程 Skills》"
+      ],
+      "hook": "如果你用 AI 写正经项目总觉得框架太死板、改 Bug 越改越乱，今天 GitHub 狂涨上千星的这套工程级 Skills 库，30 秒就能直接装进你的 Claude Code 和 Codex！",
+      "outline": "GitHub 36 万星热榜背景 → 作者为什么反对“接管全部控制权的重流程框架” → `mattpocock/skills` 设计哲学（小巧、可编辑、可组合、跨 Agent 兼容） → 一键安装命令与团队自定义改造建议（CTA）。",
+      "gettingStarted": "Claude Code 用户可直接执行 `claude plugin install mattpocock-skills@claude-plugins-official`，Codex 用户可执行 `codex plugin marketplace add mattpocock/skills`，其他工具支持 `npx skills@latest add mattpocock/skills` 30 秒完成接入。",
+      "platformHeat": "GitHub Trending 今日总榜 **Rank #2**，累计 **364,787 Stars**、30,849 Forks，单日新增 **+1,051 Stars**。",
+      "sources": [
+        {
+          "label": "GitHub - mattpocock/skills",
+          "url": "https://github.com/mattpocock/skills"
+        }
+      ]
+    }
+  ]
+}
